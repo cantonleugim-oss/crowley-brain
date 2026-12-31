@@ -14,7 +14,7 @@ O produto é o prompt, não a execução. O Predator é o notebook do usuário, 
 3. **Escolher a execução.** Leia [references/predator.md](references/predator.md) para saber que agentes, ferramentas e portões existem. Cite só o que está lá.
 4. **Escrever.** Siga [references/modelo.md](references/modelo.md). Corte seções que não se aplicam; não encha.
 5. **Revisar.** Releia como quem vai executar sem ter visto esta conversa e corrija até passar em tudo:
-   - A primeira linha é `/crowley` e o prompt se entende sozinho.
+   - A primeira linha é `/crowley` com um único modo, `PROJETO` está preenchido e o prompt se entende sozinho.
    - Cada entrega tem critério de aceite que um comando, medida ou inspeção pode reprovar.
    - Fatos têm fonte; suposições estão separadas; o que depende do projeto tem `[CONFERIR]`.
    - Diz o que não fazer e quando parar para perguntar.
@@ -29,4 +29,4 @@ Responda nesta ordem, sem mais nada:
 2. O prompt inteiro em um único bloco de código com cerca de quatro crases, tipo `text`.
 3. **Decisões suas**: só escolhas que o usuário talvez queira mudar, uma linha cada. Omita se não houver.
 
-Não execute a missão, não altere arquivos e não faça commit do prompt: este repositório é público.
+Não execute a missão, não altere arquivos e não faça commit do prompt: o repositório crowley-brain é público.

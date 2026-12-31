@@ -3,7 +3,9 @@
 Tamanho segue a missão: uma correção pontual cabe em 20 linhas; um produto ou sistema físico pode passar de 150.
 
 ```text
-/crowley MODO: execução
+/crowley MODO: <execução, ou análise se o pedido for plano, pesquisa ou opinião>
+
+PROJETO: <nome ou descrição da pasta que deve estar aberta; "pasta nova e vazia" se for do zero>
 
 ORIGEM: gerar-prompt, <data>. Confira os itens [CONFERIR] no projeto antes de alterar qualquer coisa.
 

@@ -1,6 +1,6 @@
 # O que existe no Predator
 
-Atualizado em 2026-12-31. Windows 11, Claude Code, PowerShell e Git Bash, Python 3.11, Node 26, Docker dentro do WSL, `gh` autenticado.
+Atualizado em 2026-12-31. Notebook Windows com Claude Code. Versões de ferramentas: peça para conferir lá.
 
 ## /crowley
 
@@ -29,7 +29,7 @@ Sem agente próprio ainda: SAP, tributação brasileira, foguetes, robótica, el
 ## Ferramentas
 
 - **build123d** (MCP): modelar, medir, validar e exportar CAD.
-- **CalculiX** (MCP): resolver decks `.inp`. Não há gerador de malha instalado: o prompt precisa prever como a malha será obtida.
+- **CalculiX** (MCP): resolver decks `.inp`. A malha sai do Gmsh (módulo Python), fora do MCP.
 - **brain** (MCP): busca na base local de documentação com fonte. Hoje cobre só CAD (ezdxf e build123d).
 - Código de terceiros só roda em contêiner sem acesso às pastas pessoais.
 
