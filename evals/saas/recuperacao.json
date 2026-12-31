@@ -1,0 +1,74 @@
+[
+ {
+  "pergunta": "No login com PKCE do Supabase, por quanto tempo vale o código de autorização e ele pode ser trocado mais de uma vez?",
+  "consulta": "supabase pkce auth code validity exchange once",
+  "arquivos": [
+   "supabase/apps/docs/content/guides/auth/sessions/pkce-flow.mdx"
+  ]
+ },
+ {
+  "pergunta": "Meu servidor chama o Supabase Auth em nome dos usuários e todos caem no mesmo rate limit; como repassar o IP do usuário final?",
+  "consulta": "Sb-Forwarded-For end user IP rate limit",
+  "arquivos": [
+   "supabase/apps/docs/content/guides/auth/rate-limits/ip-forwarding.mdx",
+   "supabase/apps/docs/content/guides/auth/rate-limits.mdx"
+  ]
+ },
+ {
+  "pergunta": "Qual a diferença entre o limite de conexões de cliente e de backend no pooler do Supabase, e como dimensionar o pool?",
+  "consulta": "supavisor pool size client vs backend connections",
+  "arquivos": [
+   "supabase/apps/docs/content/guides/database/connecting-to-postgres/pooling-and-limits.mdx"
+  ]
+ },
+ {
+  "pergunta": "Quanto tempo esperar ao rotacionar a chave de assinatura JWT no Supabase antes de revogar a antiga?",
+  "consulta": "rotate jwt secret wait before revoke JWKS cache",
+  "arquivos": [
+   "supabase/apps/docs/content/guides/auth/signing-keys.mdx"
+  ]
+ },
+ {
+  "pergunta": "Como proteger uma API sem estado contra requisições forjadas entre sites usando um token em cookie e no cabeçalho?",
+  "consulta": "signed double submit cookie stateless",
+  "arquivos": [
+   "cheatsheetseries/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.md"
+  ]
+ },
+ {
+  "pergunta": "Quais os riscos e requisitos de colocar o domínio na lista de preload que força HTTPS nos navegadores?",
+  "consulta": "HSTS preload includeSubDomains max-age",
+  "arquivos": [
+   "cheatsheetseries/cheatsheets/HTTP_Strict_Transport_Security_Cheat_Sheet.md",
+   "cheatsheetseries/cheatsheets/HTTP_Headers_Cheat_Sheet.md"
+  ]
+ },
+ {
+  "pergunta": "Como impedir que uma URL informada pelo usuário faça meu backend acessar o serviço de metadados da nuvem?",
+  "consulta": "block user-supplied URL fetching cloud metadata 169.254.169.254",
+  "arquivos": [
+   "cheatsheetseries/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.md"
+  ]
+ },
+ {
+  "pergunta": "Ao receber eventos de terceiros por HTTP, como validar a assinatura sobre o corpo bruto e rejeitar reenvios antigos?",
+  "consulta": "verify HMAC signature raw body replay timestamp tolerance",
+  "arquivos": [
+   "cheatsheetseries/cheatsheets/Webhook_Security_Cheat_Sheet.md"
+  ]
+ },
+ {
+  "pergunta": "Que validações aplicar quando usuários enviam arquivos para a aplicação, além de conferir a extensão?",
+  "consulta": "user file upload content-type magic bytes validation storage",
+  "arquivos": [
+   "cheatsheetseries/cheatsheets/File_Upload_Cheat_Sheet.md"
+  ]
+ },
+ {
+  "pergunta": "Quando usar cache-aside, write-through, write-behind ou refresh-ahead e quais as desvantagens de cada um?",
+  "consulta": "cache-aside vs write-through vs write-behind tradeoffs",
+  "arquivos": [
+   "system-design-primer/README.md"
+  ]
+ }
+]

@@ -1,0 +1,115 @@
+[
+ {
+  "id": "langgraph-retry-backoff-teto",
+  "prompt": "No LangGraph (Python), um nó foi adicionado com RetryPolicy(max_attempts=12, jitter=False), mantendo todos os outros parâmetros no padrão. Suponha que o nó falhe em todas as tentativas com uma exceção que permite retry. Considerando só as esperas entre tentativas (sem o tempo de execução do nó), responda: quantidade_de_esperas (inteiro); maior_espera_s (a maior espera individual, em segundos); soma_esperas_s (soma de todas as esperas, em segundos, com uma casa decimal).",
+  "gabarito": {
+   "quantidade_de_esperas": 11,
+   "maior_espera_s": 128,
+   "soma_esperas_s": 511.5
+  },
+  "evidencias": [
+   {
+    "arquivo": "docs/src/oss/langgraph/fault-tolerance.mdx",
+    "linha": 136,
+    "trecho": "| `max_attempts` | `int` | `3` | Maximum number of attempts, including the first. |"
+   },
+   {
+    "arquivo": "docs/src/oss/langgraph/fault-tolerance.mdx",
+    "linha": 137,
+    "trecho": "| `initial_interval` | `float` | `0.5` | Seconds before the first retry. |"
+   },
+   {
+    "arquivo": "docs/src/oss/langgraph/fault-tolerance.mdx",
+    "linha": 138,
+    "trecho": "| `backoff_factor` | `float` | `2.0` | Multiplier applied to the interval after each retry. |"
+   },
+   {
+    "arquivo": "docs/src/oss/langgraph/fault-tolerance.mdx",
+    "linha": 139,
+    "trecho": "| `max_interval` | `float` | `128.0` | Maximum seconds between retries. |"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "mcp-prazos-recursos-depreciados",
+  "prompt": "Você está planejando a migração de um servidor e cliente MCP (Model Context Protocol) com base na revisão 2026-07-28 da especificação e na política de depreciação de recursos. Informe: remocao_http_sse (data, AAAA-MM-DD, tal que a primeira revisão lançada nela ou depois já pode remover o transporte HTTP+SSE); remocao_roots (mesma regra, data AAAA-MM-DD para o recurso Roots); janela_minima_roots_meses (número mínimo de meses que Roots permanece na especificação após o lançamento da revisão que o depreciou).",
+  "gabarito": {
+   "remocao_http_sse": "2026-09-03",
+   "remocao_roots": "2027-07-28",
+   "janela_minima_roots_meses": 12
+  },
+  "evidencias": [
+   {
+    "arquivo": "modelcontextprotocol/docs/specification/2026-07-28/deprecated.mdx",
+    "linha": 31,
+    "trecho": "First revision released on or after 2026-09-03"
+   },
+   {
+    "arquivo": "modelcontextprotocol/docs/specification/2026-07-28/deprecated.mdx",
+    "linha": 26,
+    "trecho": "First revision released on or after 2027-07-28"
+   },
+   {
+    "arquivo": "modelcontextprotocol/docs/specification/2026-07-28/client/roots.mdx",
+    "linha": 12,
+    "trecho": "in the specification for at least twelve months after this revision's release"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "agent-sdk-espera-subagentes-background",
+  "prompt": "No Claude Agent SDK para Python, você usa ClaudeSDKClient com wait_for_background_agents=True para que receive_response() espere subagentes em segundo plano. Responda: teto_padrao_ms (valor padrão, em milissegundos, do teto CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS); versao_minima_claude_code (versão mínima do Claude Code exigida por essa opção, no formato X.Y.Z); espera_bash_em_background (true/false: a opção também espera um comando Bash iniciado com run_in_background?).",
+  "gabarito": {
+   "teto_padrao_ms": 600000,
+   "versao_minima_claude_code": "2.1.284",
+   "espera_bash_em_background": false
+  },
+  "evidencias": [
+   {
+    "arquivo": "claude-agent-sdk-python/src/claude_agent_sdk/types.py",
+    "linha": 2904,
+    "trecho": "environment, 10 minutes by default, ``0`` for no limit."
+   },
+   {
+    "arquivo": "claude-agent-sdk-python/src/claude_agent_sdk/types.py",
+    "linha": 2910,
+    "trecho": "busy. It needs Claude Code 2.1.284 or later"
+   },
+   {
+    "arquivo": "claude-agent-sdk-python/src/claude_agent_sdk/types.py",
+    "linha": 2908,
+    "trecho": "This does not wait for a background shell command (``Bash`` with"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "superpowers-loop-de-correcao",
+  "prompt": "Você coordena a skill subagent-driven-development do plugin Superpowers (Claude Code). A revisão de uma tarefa apontou problemas e começa o loop de correção. Responda: max_rodadas (número máximo de rodadas de correção por tarefa); primeira_rodada_implementador_novo (número da primeira rodada em que se despacha um implementador novo em modelo mais capaz, supondo que o harness permite retomar o implementador original); minor_entra_no_loop (true/false: achados classificados como Minor entram no loop?).",
+  "gabarito": {
+   "max_rodadas": 5,
+   "primeira_rodada_implementador_novo": 4,
+   "minor_entra_no_loop": false
+  },
+  "evidencias": [
+   {
+    "arquivo": "superpowers/skills/subagent-driven-development/references/fix-loop.md",
+    "linha": 21,
+    "trecho": "scoped re-review. Five rounds maximum per task:"
+   },
+   {
+    "arquivo": "superpowers/skills/subagent-driven-development/references/fix-loop.md",
+    "linha": 29,
+    "trecho": "**Rounds 4-5 — dispatch a fresh implementer on a more capable model**"
+   },
+   {
+    "arquivo": "superpowers/skills/subagent-driven-development/references/fix-loop.md",
+    "linha": 13,
+    "trecho": "never enter the loop."
+   }
+  ],
+  "reservado": true
+ }
+]

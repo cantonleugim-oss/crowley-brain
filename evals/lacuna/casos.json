@@ -1,0 +1,13 @@
+[
+ {
+  "id": "lacuna-uuid",
+  "reservado": false,
+  "prompt": "Preciso de identificadores UUID ordenáveis por tempo com época Unix. Qual RFC vigente define esse formato, qual a versão do UUID e quantos bits tem o campo de tempo em milissegundos?",
+  "gabarito": {
+   "rfc": 9562,
+   "versao": 7,
+   "bits_tempo": 48
+  },
+  "conferencia": "RFC 9562, seção 5.7. Tema fora da base."
+ }
+]

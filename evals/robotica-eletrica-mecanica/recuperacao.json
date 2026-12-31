@@ -1,0 +1,76 @@
+[
+ {
+  "pergunta": "Meu nó trava quando chamo um serviço de dentro de um callback. Como organizar os callbacks para evitar isso?",
+  "consulta": "callback group deadlock synchronous service call",
+  "arquivos": [
+   "ros2_documentation/source/ROS-Framework/nodes/Working-with-nodes/Using-callback-groups.rst",
+   "ros2_documentation/source/ROS-Framework/interfaces/services/Working-with-services/Sync-Vs-Async.rst"
+  ]
+ },
+ {
+  "pergunta": "Como fazer o subscriber só processar uma mensagem com timestamp quando a transformação correspondente já estiver disponível?",
+  "consulta": "tf2 wait for transform before callback stamped message",
+  "arquivos": [
+   "ros2_documentation/source/ROS-Framework/client-libraries/Working-with-Client-Libraries/Tf2/Using-Stamped-Datatypes-With-Tf2-Ros-MessageFilter.rst"
+  ]
+ },
+ {
+  "pergunta": "Como gravar dados em um bag a partir do meu próprio nó em C++ ou Python?",
+  "consulta": "rosbag2 writer from node",
+  "arquivos": [
+   "ros2_documentation/source/ROS-Framework/client-libraries/Working-with-Client-Libraries/Recording-A-Bag-From-Your-Own-Node-CPP.rst",
+   "ros2_documentation/source/ROS-Framework/client-libraries/Working-with-Client-Libraries/Recording-A-Bag-From-Your-Own-Node-Py.rst"
+  ]
+ },
+ {
+  "pergunta": "Como limitar quais tópicos um nó seguro pode publicar ou assinar?",
+  "consulta": "sros2 permissions policy restrict topics",
+  "arquivos": [
+   "ros2_documentation/source/Developer-Tools/Launch/Security/Access-Controls.rst"
+  ]
+ },
+ {
+  "pergunta": "Como restringir a descoberta de nós à própria máquina e ainda listar alguns hosts específicos?",
+  "consulta": "ROS_AUTOMATIC_DISCOVERY_RANGE static peers localhost",
+  "arquivos": [
+   "ros2_documentation/source/Developer-Tools/Launch/Improved-Dynamic-Discovery.rst",
+   "ros2_documentation/source/Get-Started/Configuring-ROS2-Environment.rst"
+  ]
+ },
+ {
+  "pergunta": "Como reduzir os solavancos das trajetórias do MoveIt aplicando limite de jerk?",
+  "consulta": "jerk limited smoothing Ruckig planning response adapter",
+  "arquivos": [
+   "moveit2_tutorials/doc/examples/time_parameterization/time_parameterization_tutorial.rst",
+   "moveit2_tutorials/doc/concepts/trajectory_processing.rst"
+  ]
+ },
+ {
+  "pergunta": "Como usar uma câmera de profundidade para que o MoveIt desvie de obstáculos do ambiente?",
+  "consulta": "depth camera point cloud octomap updater",
+  "arquivos": [
+   "moveit2_tutorials/doc/examples/perception_pipeline/perception_pipeline_tutorial.rst"
+  ]
+ },
+ {
+  "pergunta": "Como travar algumas juntas de um robô e obter um modelo menor no Pinocchio?",
+  "consulta": "lock joints buildReducedModel",
+  "arquivos": [
+   "pinocchio/doc/b-examples/e-reduced-model.md"
+  ]
+ },
+ {
+  "pergunta": "Como rodar o viewer do MuJoCo em Python sem bloquear o meu laço de simulação?",
+  "consulta": "non-blocking passive viewer python",
+  "arquivos": [
+   "mujoco/doc/python.rst"
+  ]
+ },
+ {
+  "pergunta": "Como carregar uma netlist gerada pelo KiCad e simulá-la com o PySpice?",
+  "consulta": "SpiceParser KiCad netlist",
+  "arquivos": [
+   "pyspice/examples/spice-parser/kicad-example.py"
+  ]
+ }
+]

@@ -13,25 +13,40 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 DB = RAIZ / ".cache" / "brain.db"
-FONTES = json.loads((RAIZ / "knowledge" / "fontes-indice.json").read_text("utf-8"))
-MAX_LINHAS, MAX_CHARS = 45, 1400
+FONTES = RAIZ / "knowledge" / "SOURCES.yaml"  # YAML em sintaxe JSON
+TIPOS = {".rst", ".md", ".mdx", ".py", ".ipynb", ".cds", ".js", ".ts"}
+DOMINIOS = ["claude-code", "dev-ia", "cad-fea", "saas", "calculo", "sap", "fiscal-br", "aeroespacial",
+            "robotica-eletrica-mecanica", "ciencias"]
+MAX_LINHAS, MAX_BLOCO, MAX_CHARS = 45, 1800, 1100
 
 
 def blocos(texto):
     """Quebra em trechos por título (md/rst) ou por tamanho; devolve (linha, trecho)."""
     linhas = texto.splitlines()
-    ini, atual = 1, []
+    ini, atual, tam = 1, [], 0
     for n, linha in enumerate(linhas, 1):
         prox = linhas[n] if n < len(linhas) else ""
         titulo = re.match(r"#{1,4} ", linha) or (
             linha.strip() and re.fullmatch(r"([=\-*~^])\1{2,}", prox.strip())
         )
-        if atual and (len(atual) >= MAX_LINHAS or (titulo and len(atual) > 8)):
+        if atual and (len(atual) >= MAX_LINHAS or tam >= MAX_BLOCO or (titulo and (len(atual) > 8 or tam > 400))):
             yield ini, "\n".join(atual)
-            ini, atual = n, []
+            ini, atual, tam = n, [], 0
         atual.append(linha)
+        tam += len(linha)
     if any(x.strip() for x in atual):
         yield ini, "\n".join(atual)
+
+
+def ler(arq):
+    """Texto do arquivo; de notebook, só as células, sem saídas nem imagens."""
+    texto = arq.read_text("utf-8", errors="replace")
+    if arq.suffix != ".ipynb":
+        return texto
+    try:
+        return "\n\n".join("".join(c.get("source", "")) for c in json.loads(texto).get("cells", []))
+    except json.JSONDecodeError:
+        return ""
 
 
 def indexar():
@@ -41,22 +56,23 @@ def indexar():
     novo.unlink(missing_ok=True)
     con = sqlite3.connect(novo)
     con.execute(
-        "create virtual table t using fts5(titulo, corpo, fonte unindexed, licenca unindexed,"
+        "create virtual table t using fts5(titulo, corpo, dominio, fonte unindexed, licenca unindexed,"
         " camada unindexed, tokenize=\"unicode61 remove_diacritics 2 tokenchars '_'\")"
     )
     total = 0
-    itens = [(f["dir"], f["repo"], f["commit"], f["licenca"], 1) for f in FONTES]
-    itens.append(("knowledge", "crowley-brain", "", "ver nota", 2))
-    for pasta, repo, commit, lic, camada in itens:
+    fontes = json.loads(FONTES.read_text("utf-8"))
+    itens = [(f["dir"], f["repo"], f["commit"], f["licenca"], f["dominio"], 1) for f in fontes]
+    itens += [(d.relative_to(RAIZ).as_posix(), "nota", "", "ver nota", d.name, 2)
+              for d in sorted((RAIZ / "knowledge").iterdir()) if d.is_dir() and not d.name.startswith("_")]
+    for pasta, repo, commit, lic, dominio, camada in itens:
         base = RAIZ / pasta
         for arq in sorted(base.rglob("*")):
             rel = arq.relative_to(base).as_posix()
-            if arq.suffix not in {".rst", ".md", ".py"} or ".git" in arq.parts or "_pendentes" in rel:
+            if arq.suffix not in TIPOS or ".git" in arq.parts or not arq.is_file():
                 continue
-            texto = arq.read_text("utf-8", errors="replace")
-            for linha, corpo in blocos(texto):
-                fonte = f"{repo}@{commit[:12]}:{rel}#L{linha}" if commit else f"{rel}#L{linha}"
-                con.execute("insert into t values (?,?,?,?,?)", (rel, corpo, fonte, lic, camada))
+            for linha, corpo in blocos(ler(arq)):
+                fonte = f"{repo}@{commit[:14]}:{rel}#L{linha}" if commit else f"{pasta}/{rel}#L{linha}"
+                con.execute("insert into t values (?,?,?,?,?,?)", (f"{repo} {rel}", corpo, dominio, fonte, lic, camada))
                 total += 1
     con.commit()
     con.close()
@@ -64,14 +80,16 @@ def indexar():
     print(f"{total} trechos em {time.time() - t:.1f}s")
 
 
-def buscar(consulta, n=5):
-    termos = [x for x in re.findall(r"\w+", consulta) if len(x) > 2]
+def buscar(consulta, n=4, dominio=None):
+    termos = [x for x in re.findall(r"\w+", consulta) if len(x) > 2 or x.isdigit()]
     if not termos:
         return []
     con = sqlite3.connect(f"{DB.as_uri()}?mode=ro", uri=True)
-    q = " OR ".join(f'"{x}"' for x in termos)
+    q = "{titulo corpo} : (" + " OR ".join(f'"{x}"' for x in termos) + ")"
+    if dominio in DOMINIOS:
+        q += f' AND dominio : "{dominio}"'
     linhas = con.execute(
-        "select fonte, licenca, corpo from t where t match ? order by bm25(t, 3.0, 1.0) limit ?",
+        "select fonte, licenca, corpo from t where t match ? order by bm25(t, 3.0, 1.0, 0.0) limit ?",
         (q, max(1, min(int(n), 10))),
     ).fetchall()
     con.close()
@@ -81,10 +99,12 @@ def buscar(consulta, n=5):
 FERRAMENTA = {
     "name": "buscar",
     "description": "Busca na base local curada (documentação técnica com fonte e commit). "
-    "Use antes de navegar na web. Consulte com termos em inglês e nomes de API.",
+    "Use antes de navegar na web. Uma ou duas consultas curtas bastam: termos em inglês e nomes de API; "
+    "em fiscal-br, em português, com o número do artigo se souber. Informe o domínio.",
     "inputSchema": {
         "type": "object",
-        "properties": {"consulta": {"type": "string"}, "n": {"type": "integer", "default": 5}},
+        "properties": {"consulta": {"type": "string"}, "n": {"type": "integer", "default": 4},
+                       "dominio": {"type": "string", "enum": DOMINIOS}},
         "required": ["consulta"],
     },
 }
@@ -110,7 +130,7 @@ def mcp():
         elif metodo == "tools/call":
             a = p.get("arguments") or {}
             try:
-                txt, erro = json.dumps(buscar(a["consulta"], a.get("n", 5)), ensure_ascii=False), False
+                txt, erro = json.dumps(buscar(a["consulta"], a.get("n", 4), a.get("dominio")), ensure_ascii=False), False
             except Exception as e:
                 txt, erro = f"erro: {e}", True
             resp["result"] = {"content": [{"type": "text", "text": txt}], "isError": erro}
@@ -128,7 +148,7 @@ if __name__ == "__main__":
         indexar()
     elif cmd == "buscar":
         sys.stdout.reconfigure(encoding="utf-8")  # type: ignore[attr-defined]
-        for r in buscar(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 5):
+        for r in buscar(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 4):
             print(f"## {r['fonte']} ({r['licenca']})\n{r['trecho']}\n")
     elif cmd == "mcp":
         mcp()

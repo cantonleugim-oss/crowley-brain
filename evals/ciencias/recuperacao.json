@@ -1,0 +1,76 @@
+[
+ {
+  "pergunta": "Como calcular o poder calorífico inferior e superior de um combustível no Cantera?",
+  "consulta": "cantera compute LHV HHV fuel",
+  "arquivos": [
+   "cantera/doc/sphinx/userguide/heating-value.md"
+  ]
+ },
+ {
+  "pergunta": "Quais critérios controlam o refinamento de malha nas chamas 1D do Cantera?",
+  "consulta": "1D flame grid refinement ratio slope curve prune",
+  "arquivos": [
+   "cantera/doc/sphinx/reference/onedim/grid-refinement.md"
+  ]
+ },
+ {
+  "pergunta": "Como converter um mecanismo no formato Chemkin para o YAML do Cantera?",
+  "consulta": "convert chemkin mechanism to yaml",
+  "arquivos": [
+   "cantera/doc/sphinx/userguide/ck2yaml-tutorial.md",
+   "cantera/doc/sphinx/yaml/ck2yaml.md"
+  ]
+ },
+ {
+  "pergunta": "Como usar passo de tempo adaptativo numa simulação do OpenMM?",
+  "consulta": "openmm variable time step integrator error tolerance",
+  "arquivos": [
+   "openmm/docs-source/usersguide/application/02_running_sims.rst",
+   "openmm/docs-source/usersguide/theory/04_integrators.rst"
+  ]
+ },
+ {
+  "pergunta": "Como definir sítios virtuais (partículas sem massa calculadas a partir de outras) no OpenMM?",
+  "consulta": "openmm virtual site definition",
+  "arquivos": [
+   "openmm/docs-source/usersguide/theory/05_other_features.rst",
+   "openmm/docs-source/usersguide/application/06_creating_ffs.rst"
+  ]
+ },
+ {
+  "pergunta": "Que promessas de compatibilidade o Cirq faz para circuitos serializados em JSON entre versões?",
+  "consulta": "cirq serialized JSON backwards compatibility major version",
+  "arquivos": [
+   "cirq/docs/dev/versions.md"
+  ]
+ },
+ {
+  "pergunta": "Quais são as restrições de conectividade entre qubits nos dispositivos Pasqal no Cirq?",
+  "consulta": "pasqal device control radius connectivity",
+  "arquivos": [
+   "cirq/docs/hardware/pasqal/devices.md"
+  ]
+ },
+ {
+  "pergunta": "Como submeter um job Slurm que pede uma ou mais QPUs como recurso?",
+  "consulta": "slurm sbatch request QPU resource",
+  "arquivos": [
+   "documentation/docs/guides/slurm-plugin.mdx",
+   "documentation/docs/guides/slurm-hpc-ux.mdx"
+  ]
+ },
+ {
+  "pergunta": "Como tratar um argumento como constante de compilação em um circuito compilado com qjit no PennyLane?",
+  "consulta": "qjit static_argnums compile-time constant",
+  "arquivos": [
+   "pennylane/doc/introduction/sharp_bits.rst"
+  ]
+ },
+ {
+  "pergunta": "Quais regras o RDKit usa para decidir se um anel ou sistema fundido é aromático?",
+  "consulta": "rdkit aromaticity model 4n+2 fused rings",
+  "arquivos": [
+   "rdkit/Docs/Book/RDKit_Book.rst"
+  ]
+ }
+]

@@ -1,6 +1,6 @@
 """Roda casos de eval com `claude -p` e corrige de forma determinística.
 
-  python evals/rodar.py evals/piloto/casos.json antes|depois [repetições]
+  python evals/rodar.py antes|depois [domínio ...]
 
 "antes" e "depois" usam o mesmo modelo, prompt e ferramentas; "depois" só acrescenta a busca local.
 Sem ferramentas de arquivo ou shell, para o modelo não alcançar os gabaritos.
@@ -17,7 +17,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-MODELO, PARALELO, TETO_USD, LIMITE_S = "sonnet", 9, "1.50", 240
+MODELO, PARALELO, TETO_USD, LIMITE_S = "sonnet", 14, "1.50", 240
 
 
 def igual(esperado, obtido):
@@ -77,22 +77,21 @@ def rodar(caso, fase, rep, vazio):
 
 
 def main():
-    arq, fase = Path(sys.argv[1]), sys.argv[2]
+    fase, reps = sys.argv[1], 3
     assert fase in ("antes", "depois")
-    reps = int(sys.argv[3]) if len(sys.argv) > 3 else 3
-    casos = json.loads(arq.read_text("utf-8"))
-    with tempfile.TemporaryDirectory() as vazio, ThreadPoolExecutor(PARALELO) as ex:
-        fut = [ex.submit(rodar, c, fase, i, vazio) for i in range(reps) for c in casos]
-        res = [f.result() for f in fut]
-    arq.with_name(f"resultado-{fase}.json").write_text(json.dumps(res, indent=1, ensure_ascii=False), "utf-8")
-    print("caso | acerto média (mín-máx) | tokens entrada | tokens saída | seg | US$ equiv. | erros")
-    for c in casos:
-        g = [r for r in res if r["caso"] == c["id"]]
-        m = lambda k: st.mean([r.get(k) or 0 for r in g])
-        ac = [r["acerto"] for r in g]
-        print(f"{c['id']} | {m('acerto'):.2f} ({min(ac):.2f}-{max(ac):.2f}) | {m('tok_entrada'):.0f} |"
-              f" {m('tok_saida'):.0f} | {m('seg'):.0f} | {m('usd'):.3f} | {[r['erro'] for r in g if r.get('erro')]}")
-    print(f"total US$ equiv.: {sum(r.get('usd') or 0 for r in res):.2f}")
+    dominios = sys.argv[2:] or sorted(p.parent.name for p in (RAIZ / "evals").glob("*/casos.json") if p.parent.name != "piloto")
+    casos = {d: json.loads((RAIZ / "evals" / d / "casos.json").read_text("utf-8")) for d in dominios}
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as vazio, ThreadPoolExecutor(PARALELO) as ex:
+        fut = {d: [ex.submit(rodar, c, fase, i, vazio) for i in range(reps) for c in cs] for d, cs in casos.items()}
+        res = {d: [f.result() for f in fs] for d, fs in fut.items()}
+    print("domínio | acerto (por repetição) | tokens entrada | seg | US$ | erros")
+    for d, r in res.items():
+        (RAIZ / "evals" / d / f"resultado-{fase}.json").write_text(json.dumps(r, indent=1, ensure_ascii=False), "utf-8", newline="\n")
+        m = lambda k: st.mean([x.get(k) or 0 for x in r])
+        por_rep = [round(st.mean([x["acerto"] for x in r if x["rep"] == i]), 2) for i in range(reps)]
+        print(f"{d} | {m('acerto'):.2f} {por_rep} | {m('tok_entrada'):.0f} | {m('seg'):.0f} | {m('usd'):.3f} | "
+              f"{sum(bool(x.get('erro')) for x in r)}")
+    print(f"total US$ {sum(x.get('usd') or 0 for r in res.values() for x in r):.2f}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,134 @@
+[
+ {
+  "id": "basilisk-gate-visibilidade-optica",
+  "prompt": "No Basilisk, estou usando o módulo GroundOpticalVisibility (groundOpticalVisibility) para liberar um telescópio. Todas as quatro entradas estão conectadas e geometricamente válidas, cada uma com idade de exatamente 1,0 s. Nessa atualização, a elevação do Sol na estação é -15°, a separação estação-centrada entre alvo e Sol é 35° e a fração do disco solar não ocultada no alvo é 0,985. Responda com: device_status_padrao (inteiro 0 ou 1: deviceStatus publicado sem chamar nenhum setter); device_status_limiar_iluminacao_zero (inteiro 0 ou 1: deviceStatus se a única mudança for setMinIlluminationFraction(0.0)); fracao_iluminacao_minima_padrao (número, adimensional: valor inicial do limiar).",
+  "gabarito": {
+   "device_status_padrao": 0,
+   "device_status_limiar_iluminacao_zero": 1,
+   "fracao_iluminacao_minima_padrao": 0.99
+  },
+  "evidencias": [
+   {
+    "arquivo": "basilisk/src/simulation/environment/groundOpticalVisibility/groundOpticalVisibility.rst",
+    "linha": 56,
+    "trecho": "of the solar disk as seen from the target, initially 0.99 [-]."
+   },
+   {
+    "arquivo": "basilisk/src/simulation/environment/groundOpticalVisibility/groundOpticalVisibility.rst",
+    "linha": 57,
+    "trecho": "Calling ``setMinIlluminationFraction(0.0)`` disables this threshold."
+   },
+   {
+    "arquivo": "basilisk/src/simulation/environment/groundOpticalVisibility/groundOpticalVisibility.rst",
+    "linha": 58,
+    "trecho": "* ``getMaxInputAge()`` returns the inclusive maximum age of each input, initially 1.0 s."
+   },
+   {
+    "arquivo": "basilisk/src/simulation/environment/groundOpticalVisibility/groundOpticalVisibility.rst",
+    "linha": 52,
+    "trecho": "radians, initially equivalent to -12 degrees."
+   },
+   {
+    "arquivo": "basilisk/src/simulation/environment/groundOpticalVisibility/groundOpticalVisibility.rst",
+    "linha": 54,
+    "trecho": "between target and Sun in radians, initially equivalent to 30 degrees."
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "rocketpy-assinatura-gatilho-paraquedas",
+  "prompt": "No RocketPy, vou passar a add_parachute um gatilho personalizado def gatilho(pressure, height, state_vector, imu), com exatamente quatro argumentos e o quarto chamado imu, esperando receber nele as acelerações. Responda com: objeto_recebido_no_quarto_argumento (um identificador: u_dot ou sensors); indice_az_em_u_dot (inteiro, índice base zero da aceleração vertical az no vetor u_dot).",
+  "gabarito": {
+   "objeto_recebido_no_quarto_argumento": "sensors",
+   "indice_az_em_u_dot": 5
+  },
+  "evidencias": [
+   {
+    "arquivo": "rocketpy/docs/user/parachute_triggers.rst",
+    "linha": 36,
+    "trecho": "any other name receives the ``sensors`` list instead."
+   },
+   {
+    "arquivo": "rocketpy/docs/user/parachute_triggers.rst",
+    "linha": 40,
+    "trecho": "``u_dot`` is ``[vx, vy, vz, ax, ay, az, ...]``."
+   },
+   {
+    "arquivo": "rocketpy/docs/user/parachute_triggers.rst",
+    "linha": 132,
+    "trecho": "ax, ay, az = u_dot[3], u_dot[4], u_dot[5]"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "coolprop-tabelas-bicubicas-dimensionamento",
+  "prompt": "Estou dimensionando o uso do backend tabular BICUBIC&HEOS do CoolProp. Vou mudar a grade do padrão para TABULAR_NX=800 e TABULAR_NY=400, e definir MAXIMUM_TABLE_DIRECTORY_SIZE_IN_GB=4.0. Responda com: fator_memoria_e_tempo (número: quantas vezes memória e tempo de construção crescem em relação à grade padrão, pela lei de escala documentada); tamanho_diretorio_que_gera_erro_gb (número, em GB: tamanho do diretório de tabelas a partir do qual o CoolProp aborta com erro); resolucoes_mantidas_em_disco_por_fluido (inteiro).",
+  "gabarito": {
+   "fator_memoria_e_tempo": 8,
+   "tamanho_diretorio_que_gera_erro_gb": 6,
+   "resolucoes_mantidas_em_disco_por_fluido": 1
+  },
+  "evidencias": [
+   {
+    "arquivo": "coolprop/Web/coolprop/Tabular.rst",
+    "linha": 48,
+    "trecho": "The default grid is :math:`200 \\times 200` cells."
+   },
+   {
+    "arquivo": "coolprop/Web/coolprop/Tabular.rst",
+    "linha": 56,
+    "trecho": "Memory and build time scale as :math:`\\mathcal{O}(N_x N_y)`."
+   },
+   {
+    "arquivo": "coolprop/Web/coolprop/Tabular.rst",
+    "linha": 29,
+    "trecho": "By default, CoolProp will warn when this directory is greater than 1 GB in size, and error out at 1.5 x (1.0 GB)."
+   },
+   {
+    "arquivo": "coolprop/Web/coolprop/Tabular.rst",
+    "linha": 56,
+    "trecho": "The on-disk cache keeps only the most recently written resolution per fluid"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "python-control-nyquist-padroes",
+  "prompt": "No python-control, sem alterar nenhum config.defaults, preciso documentar como o diagrama de Nyquist trata um polo no eixo imaginário. Responda com: raio_indentacao (número: valor padrão de nyquist.indent_radius); direcao_indentacao (um identificador: right, left ou none, padrão de nyquist.indent_direction); deslocamento_absoluto_curva (número: o acréscimo ou decréscimo de magnitude aplicado às partes escaladas para evitar sobreposição entre a curva principal e a espelhada, calculado a partir dos padrões de nyquist.max_curve_offset e nyquist.max_curve_magnitude).",
+  "gabarito": {
+   "raio_indentacao": 0.0001,
+   "direcao_indentacao": "right",
+   "deslocamento_absoluto_curva": 0.4
+  },
+  "evidencias": [
+   {
+    "arquivo": "python-control/doc/config.rst",
+    "linha": 428,
+    "trecho": ":value: 0.0001"
+   },
+   {
+    "arquivo": "python-control/doc/config.rst",
+    "linha": 414,
+    "trecho": ":value: 'right'"
+   },
+   {
+    "arquivo": "python-control/doc/config.rst",
+    "linha": 437,
+    "trecho": ":value: 20"
+   },
+   {
+    "arquivo": "python-control/doc/config.rst",
+    "linha": 445,
+    "trecho": ":value: 0.02"
+   },
+   {
+    "arquivo": "python-control/doc/config.rst",
+    "linha": 448,
+    "trecho": ":func:`nyquist_plot`, increase/decrease the magnitude by this fraction"
+   }
+  ],
+  "reservado": true
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "id": "ibm-quantum-migracao-ru",
+  "prompt": "Estou migrando uma integração com a API IBM Quantum Compute, dos campos de uso baseados em tempo para resource units (RUs). Preciso saber: (1) o valor mínimo do header IBM-API-Version exigido para essa migração; (2) em que unidade de tempo vinha o campo antigo `usage` de GET /v1/analytics/usage; (3) ao criar uma instância no Open Plan pela Resource Controller API sem enviar limite, o limite padrão equivale em RUs a quantos minutos. Responda em JSON com as chaves versao_minima_api (string AAAA-MM-DD), unidade_usage_antigo (\"s\", \"ms\" ou \"ns\") e limite_padrao_minutos (inteiro).",
+  "gabarito": {
+   "versao_minima_api": "2026-04-15",
+   "unidade_usage_antigo": "ms",
+   "limite_padrao_minutos": 10
+  },
+  "evidencias": [
+   {
+    "arquivo": "documentation/docs/guides/migrate-to-resource-units.mdx",
+    "linha": 36,
+    "trecho": "The `IBM-API-Version` header value must be `2026-04-15` or a later supported API version."
+   },
+   {
+    "arquivo": "documentation/docs/guides/migrate-to-resource-units.mdx",
+    "linha": 173,
+    "trecho": "The old analytics usage fields are in milliseconds, not seconds."
+   },
+   {
+    "arquivo": "documentation/docs/guides/migrate-to-resource-units.mdx",
+    "linha": 160,
+    "trecho": "If you do not send a limit on the Open Plan, the default is the RU equivalent of 10 minutes."
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "cantera-terceiro-corpo",
+  "prompt": "Num mecanismo YAML do Cantera (3.1 ou posterior), uma reação three-body com M tem `efficiencies: {H2: 2.0, H2O: 6.0, AR: 0.7}` e não define `default-efficiency`. A mistura tem frações molares H2 0,20, H2O 0,10, AR 0,30, N2 0,25 e O2 0,15. (1) Qual é a razão [M]efetivo/[M]total dessa reação? (2) O mecanismo também tem a mesma reação escrita com N2 como terceiro corpo explícito, com a eficiência de N2 na reação com M diferente de zero e sem marcar duplicate. Sem configurar nada na fase, o Cantera emite um aviso ou levanta um erro? Responda em JSON com as chaves razao_m_efetivo (número, 2 casas decimais) e comportamento_padrao (\"aviso\" ou \"erro\").",
+  "gabarito": {
+   "razao_m_efetivo": 1.61,
+   "comportamento_padrao": "aviso"
+  },
+  "evidencias": [
+   {
+    "arquivo": "cantera/doc/sphinx/yaml/reactions.md",
+    "linha": 159,
+    "trecho": "Defaults to 1.0."
+   },
+   {
+    "arquivo": "cantera/doc/sphinx/yaml/reactions.md",
+    "linha": 261,
+    "trecho": "warnings instead of raising errors by default."
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "rdkit-padroes-cartucho-estereo",
+  "prompt": "Vou documentar os padrões que meu serviço herda do RDKit. Informe, sem nenhuma configuração alterada: (1) o raio padrão da função morganbv_fp do cartucho PostgreSQL do RDKit; (2) o valor padrão de rdkit.tanimoto_threshold nesse cartucho; (3) se a percepção de estereoquímica legada (useLegacyStereoPerception) vem ligada quando a variável de ambiente correspondente não está definida. Responda em JSON com as chaves raio_morgan_padrao (inteiro), limiar_tanimoto_padrao (número) e estereo_legado_ligado (booleano).",
+  "gabarito": {
+   "raio_morgan_padrao": 2,
+   "limiar_tanimoto_padrao": 0.5,
+   "estereo_legado_ligado": true
+  },
+  "evidencias": [
+   {
+    "arquivo": "rdkit/Docs/Book/Cartridge.md",
+    "linha": 596,
+    "trecho": "morganbv\\_fp(mol,int default 2)"
+   },
+   {
+    "arquivo": "rdkit/Docs/Book/Cartridge.md",
+    "linha": 412,
+    "trecho": "By default, the minimum similarity returned with a similarity search is 0.5."
+   },
+   {
+    "arquivo": "rdkit/Docs/Book/RDKit_Book.rst",
+    "linha": 3167,
+    "trecho": "The default value is ``true`` unless the environment variable"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "pennylane-045-migracao-id",
+  "prompt": "Estou atualizando código para PennyLane 0.45. (1) Eu usava qp.RX(x, wires=0, id=\"x0\") para marcar a porta de codificação de entrada usada por circuit_spectrum; qual função substitui esse uso? (2) Em qp.ops.MidMeasure, qual é o novo nome do argumento `id`? (3) Em que versão está prevista a remoção de qp.workflow.get_transform_program? Responda em JSON com as chaves funcao_marcacao (nome qualificado começando por qp., sem parênteses), argumento_midmeasure (identificador) e versao_remocao (string no formato 0.NN).",
+  "gabarito": {
+   "funcao_marcacao": "qp.fourier.mark",
+   "argumento_midmeasure": "meas_uid",
+   "versao_remocao": "0.46"
+  },
+  "evidencias": [
+   {
+    "arquivo": "pennylane/doc/releases/changelog-0.45.0.md",
+    "linha": 1245,
+    "trecho": "qp.fourier.mark(qp.RX(0.5, wires=0), \"x0\")"
+   },
+   {
+    "arquivo": "pennylane/doc/releases/changelog-0.45.0.md",
+    "linha": 1212,
+    "trecho": "has been renamed to ``meas_uid``."
+   },
+   {
+    "arquivo": "pennylane/doc/releases/changelog-0.45.0.md",
+    "linha": 1201,
+    "trecho": "removed in v0.46. Instead, please use the improved"
+   }
+  ],
+  "reservado": true
+ }
+]

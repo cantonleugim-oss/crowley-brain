@@ -1,0 +1,131 @@
+[
+ {
+  "id": "lc227-multa-importacao",
+  "prompt": "Sou analista fiscal e preciso estimar uma multa do IBS/CBS conforme a LC 214/2025, já com as alterações da LC 227/2026. Em uma operação de importação, com valor total de R$ 1.500.000,00 no documento fiscal, a fiscalização constatou que três informações necessárias ao controle fiscal foram omitidas sobre um mesmo bem: identificação de um responsável pela operação, destinação econômica e país de origem. A empresa participa do Programa Nacional de Conformidade Tributária e vai pagar integralmente dentro do prazo de impugnação. Use a UPF no valor fixado na própria lei, sem atualização, e não considere reincidência nem juros. Informe: multa_antes_reducao (multa aplicável antes de reduções de pagamento, em reais, só o número) e multa_a_pagar (valor a recolher após a redução cabível, em reais, só o número).",
+  "gabarito": {
+   "multa_antes_reducao": 15000,
+   "multa_a_pagar": 6000
+  },
+  "evidencias": [
+   {
+    "arquivo": "web-lc-227-2026/texto.md",
+    "linha": 2599,
+    "trecho": "Unidade Padrão Fiscal dos Tributos sobre Bens e Serviços (UPF), no valor de R$ 200,00 (duzentos reais)"
+   },
+   {
+    "arquivo": "web-lc-227-2026/texto.md",
+    "linha": 2655,
+    "trecho": "XIX - omitir informação relativa a operações de importação ou exportação, ou prestá-la de forma inexata ou incompleta, desde que necessária à determinação do procedimento de controle fiscal: 100 (cem) UPF por informação;"
+   },
+   {
+    "arquivo": "web-lc-227-2026/texto.md",
+    "linha": 2674,
+    "trecho": "II - na ocorrência de mais de uma das infrações para o mesmo bem ou serviço, aplica-se a multa somente uma vez;"
+   },
+   {
+    "arquivo": "web-lc-227-2026/texto.md",
+    "linha": 2675,
+    "trecho": "o valor da multa não poderá ser superior a 1% (um por cento) do valor total da operação constante do documento fiscal correspondente, observado o limite inferior de 50 (cinquenta) UPF."
+   },
+   {
+    "arquivo": "web-lc-227-2026/texto.md",
+    "linha": 2683,
+    "trecho": "serão de, respectivamente, 60% (sessenta por cento), 50% (cinquenta por cento), 40% (quarenta por cento) e 30% (trinta por cento)"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "nt2025-002-diferimento-reducao",
+  "prompt": "Estou implementando o cálculo do IBS estadual no XML da NF-e (leiaute da NT 2025.002-RTC). Um item tem: vBC = 250000.00; pIBSUF = 0.1 (em percentual); grupo gRed com pRedAliq = 60 (percentual), sem redutor de compra governamental; grupo gDif com pDif = 30 (percentual); vDevTrib = 5.00; não há redução de base de cálculo. Aplicando as regras de validação da NT, informe: pAliqEfet (alíquota efetiva do IBS da UF, em percentual, número decimal), vDif (em reais, número) e vIBSUF (em reais, número).",
+  "gabarito": {
+   "pAliqEfet": 0.04,
+   "vDif": 30,
+   "vIBSUF": 65
+  },
+  "evidencias": [
+   {
+    "arquivo": "web-nt-2025-002-nfe-v1-61/texto.md",
+    "linha": 1136,
+    "trecho": "Alíquota efetiva, após aplicação da redução de"
+   },
+   {
+    "arquivo": "web-nt-2025-002-nfe-v1-61/texto.md",
+    "linha": 3089,
+    "trecho": "vDif = vBC x (pIBSUF / 100) x (pDif / 100)"
+   },
+   {
+    "arquivo": "web-nt-2025-002-nfe-v1-61/texto.md",
+    "linha": 3092,
+    "trecho": "alíquota utilizada deverá ser a tag Alíquota Efetiva (gIBSUF/gRed/pAliqEfet) ao invés"
+   },
+   {
+    "arquivo": "web-nt-2025-002-nfe-v1-61/texto.md",
+    "linha": 3187,
+    "trecho": "vIBSUF = ((gIBSCBS/vBC - vRedBCIBS) x (pAliqEfet / 100)) - vDif – vDevTrib"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "nfelib-nfeclient-padroes",
+  "prompt": "Uso a biblioteca Python nfelib (NfeClient, em nfelib.nfe.client.v4_0.nfe) para autorizar NF-e e preciso conhecer o comportamento padrão. Informe: ind_sinc_padrao (valor do indSinc enviado quando envia_documento é chamado sem informar ind_sinc: 0 ou 1); envio_sincrono_padrao (valor do atributo envio_sincrono quando não passado ao construtor: true ou false); espera_tmed_4 (segundos que o cliente aguarda antes de consultar o recibo quando a SEFAZ retorna tMed = 4, número decimal); espera_sem_tmed (segundos de espera quando o retorno não traz tMed, número).",
+  "gabarito": {
+   "ind_sinc_padrao": 1,
+   "envio_sincrono_padrao": false,
+   "espera_tmed_4": 5.2,
+   "espera_sem_tmed": 2
+  },
+  "evidencias": [
+   {
+    "arquivo": "nfelib/nfelib/nfe/client/v4_0/nfe.py",
+    "linha": 359,
+    "trecho": "ind_sinc: TenviNfeIndSinc = TenviNfeIndSinc.VALUE_1,"
+   },
+   {
+    "arquivo": "nfelib/nfelib/nfe/client/v4_0/nfe.py",
+    "linha": 234,
+    "trecho": "self.envio_sincrono = kwargs.pop(\"envio_sincrono\", False)"
+   },
+   {
+    "arquivo": "nfelib/nfelib/nfe/client/v4_0/nfe.py",
+    "linha": 949,
+    "trecho": "tempo_espera = max(1.0, tempo_medio * 1.3)"
+   },
+   {
+    "arquivo": "nfelib/nfelib/nfe/client/v4_0/nfe.py",
+    "linha": 965,
+    "trecho": "time.sleep(2.0)  # Default wait if tMed is missing"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "spednfe-sae-nfce-limites",
+  "prompt": "Vou usar a classe SAE da biblioteca PHP sped-nfe para recuperar os XMLs de NFC-e emitidas pelo meu CNPJ. Informe: dias_retroativos (período máximo de consulta retroativa, em dias, número); max_chaves (máximo de chaves por requisição de listagem, número); cstat_lista_incompleta (código cStat que indica que há mais resultados a paginar, número); tpamb_padrao (valor de tpAmb assumido como padrão: 1 ou 2).",
+  "gabarito": {
+   "dias_retroativos": 100,
+   "max_chaves": 2000,
+   "cstat_lista_incompleta": 101,
+   "tpamb_padrao": 2
+  },
+  "evidencias": [
+   {
+    "arquivo": "sped-nfe/docs/SAE.md",
+    "linha": 23,
+    "trecho": "O período máximo de consulta retroativa é de **100 dias**."
+   },
+   {
+    "arquivo": "sped-nfe/docs/SAE.md",
+    "linha": 24,
+    "trecho": "A listagem retorna no máximo **2000 chaves** por requisição. Quando há mais resultados, `cStat=101`"
+   },
+   {
+    "arquivo": "sped-nfe/docs/SAE.md",
+    "linha": 58,
+    "trecho": "`1` = Produção, `2` = Homologação (padrão)"
+   }
+  ],
+  "reservado": true
+ }
+]

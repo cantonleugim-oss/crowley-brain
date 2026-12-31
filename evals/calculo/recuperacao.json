@@ -1,0 +1,74 @@
+[
+ {
+  "pergunta": "Como faço para desserializar quantidades com unidades salvas em disco sem que elas caiam em outro registro?",
+  "consulta": "pint unpickle quantity application registry",
+  "arquivos": [
+   "pint/docs/advanced/serialization.rst",
+   "pint/docs/getting/pint-in-your-projects.rst"
+  ]
+ },
+ {
+  "pergunta": "Como decorar uma função que só aceita números puros para que ela receba e devolva grandezas com unidades?",
+  "consulta": "pint wraps decorator function units",
+  "arquivos": [
+   "pint/docs/advanced/wrapping.rst"
+  ]
+ },
+ {
+  "pergunta": "Como converter comprimento de onda em frequência, se as dimensões são diferentes?",
+  "consulta": "wavelength to frequency conversion spectroscopy context",
+  "arquivos": [
+   "pint/docs/user/contexts.rst"
+  ]
+ },
+ {
+  "pergunta": "Como descobrir os grupos adimensionais de um problema físico a partir das variáveis envolvidas?",
+  "consulta": "dimensionless groups from variables pi theorem",
+  "arquivos": [
+   "pint/docs/advanced/pitheorem.rst"
+  ]
+ },
+ {
+  "pergunta": "Como ajustar uma curva suave a dados ruidosos com spline e controlar o grau de suavização?",
+  "consulta": "noisy data smoothing spline lam parameter",
+  "arquivos": [
+   "scipy/doc/source/tutorial/interpolate/smoothing_splines.rst"
+  ]
+ },
+ {
+  "pergunta": "Como gerar pontos de baixa discrepância para integração por Monte Carlo sem perder as propriedades de equilíbrio?",
+  "consulta": "Sobol low discrepancy sampling balance properties",
+  "arquivos": [
+   "scipy/doc/source/tutorial/stats/quasi_monte_carlo.rst"
+  ]
+ },
+ {
+  "pergunta": "É seguro chamar funções do SciPy a partir de várias threads no Python sem GIL?",
+  "consulta": "scipy free-threaded thread safety",
+  "arquivos": [
+   "scipy/doc/source/tutorial/thread_safety.rst",
+   "scipy/doc/source/tutorial/parallel_execution.rst"
+  ]
+ },
+ {
+  "pergunta": "Como calcular os caminhos mínimos entre nós de um grafo representado por matriz esparsa?",
+  "consulta": "sparse matrix graph shortest path",
+  "arquivos": [
+   "scipy/doc/source/tutorial/csgraph.rst"
+  ]
+ },
+ {
+  "pergunta": "Como encontrar todas as soluções inteiras de uma equação com várias incógnitas de forma simbólica?",
+  "consulta": "sympy integer solutions of equation",
+  "arquivos": [
+   "sympy/doc/src/guides/solving/solve-diophantine-equation.md"
+  ]
+ },
+ {
+  "pergunta": "Como criar arrays NumPy em que cada elemento tem uma incerteza e fazer contas vetorizadas com eles?",
+  "consulta": "numpy array with uncertainties vectorized math",
+  "arquivos": [
+   "uncertainties/doc/numpy_guide.rst"
+  ]
+ }
+]

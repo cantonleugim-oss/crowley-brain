@@ -1,0 +1,90 @@
+[
+ {
+  "id": "supabase-pgnet-fila-webhooks",
+  "prompt": "No Supabase, um job precisa enfileirar de uma só vez 90.000 chamadas net.http_post (extensão pg_net), sem passar o argumento de timeout e sem mudar nenhuma configuração da extensão. Considerando a taxa máxima de requisições para a qual a extensão é documentada, responda:\n- timeout_padrao_ms: o timeout padrão de cada requisição, em milissegundos (número inteiro);\n- tempo_minimo_minutos: o tempo mínimo para processar as 90.000 chamadas nessa taxa máxima, em minutos (número decimal com ponto);\n- retencao_respostas_horas: por quantas horas, por padrão, as respostas ficam armazenadas (número inteiro).",
+  "gabarito": {
+   "timeout_padrao_ms": 2000,
+   "tempo_minimo_minutos": 7.5,
+   "retencao_respostas_horas": 6
+  },
+  "evidencias": [
+   {
+    "arquivo": "supabase/apps/docs/content/guides/database/extensions/pg_net.mdx",
+    "linha": 103,
+    "trecho": "timeout_milliseconds int default 2000"
+   },
+   {
+    "arquivo": "supabase/apps/docs/content/guides/database/extensions/pg_net.mdx",
+    "linha": 292,
+    "trecho": "The extension is configured to reliably execute up to 200 requests per second. The response messages are stored for only 6 hours"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "supabase-auth-http-hook-retry",
+  "prompt": "Você implementa um HTTP Hook do Supabase Auth e quer que, em sobrecarga temporária, o Auth tente chamar o endpoint de novo ao receber 429 ou 503. Responda:\n- max_retentativas: número máximo de novas tentativas (inteiro);\n- orcamento_total_segundos: tempo total disponível para a invocação inteira do webhook, contando as retentativas, em segundos (inteiro);\n- cabecalho_obrigatorio: nome do cabeçalho HTTP que a resposta precisa trazer, não vazio, para ser tratada como passível de retentativa (só o nome, em minúsculas).",
+  "gabarito": {
+   "max_retentativas": 3,
+   "orcamento_total_segundos": 5,
+   "cabecalho_obrigatorio": "retry-after"
+  },
+  "evidencias": [
+   {
+    "arquivo": "supabase/apps/docs/content/guides/auth/auth-hooks.mdx",
+    "linha": 334,
+    "trecho": "HTTP Hooks will attempt up to three retries with a back-off of two seconds. We have a time budget of 5s for the entire webhook invocation, including retry requests."
+   },
+   {
+    "arquivo": "supabase/apps/docs/content/guides/auth/auth-hooks.mdx",
+    "linha": 345,
+    "trecho": "Return a retry-able error by attaching a appropriate status code (`429`, `503`) and a non-empty `retry-after` header"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "owasp-hash-senha-parametros",
+  "prompt": "Segundo as recomendações atuais da OWASP para armazenamento de senhas, defina os parâmetros de dois serviços. Serviço A usa Argon2id, só pode gastar 12 MiB de memória por hash e usa paralelismo 1. Serviço B precisa de conformidade FIPS-140 e usará PBKDF2 com HMAC-SHA-512. Responda:\n- argon2_iteracoes: valor mínimo de t no serviço A (inteiro);\n- argon2_m_kib: valor do parâmetro m no serviço A, em KiB (inteiro);\n- pbkdf2_iteracoes: número de iterações recomendado no serviço B (inteiro, sem separador de milhar).",
+  "gabarito": {
+   "argon2_iteracoes": 3,
+   "argon2_m_kib": 12288,
+   "pbkdf2_iteracoes": 220000
+  },
+  "evidencias": [
+   {
+    "arquivo": "cheatsheetseries/cheatsheets/Password_Storage_Cheat_Sheet.md",
+    "linha": 114,
+    "trecho": "- m=12288 (12 MiB), t=3, p=1"
+   },
+   {
+    "arquivo": "cheatsheetseries/cheatsheets/Password_Storage_Cheat_Sheet.md",
+    "linha": 170,
+    "trecho": "- PBKDF2-HMAC-SHA512: 220,000 iterations"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "owasp-politica-tamanho-senha",
+  "prompt": "Você vai escrever a política de tamanho de senha de um SaaS conforme a orientação atual da OWASP para autenticação (alinhada ao NIST SP 800-63B-4). Há contas que entram só com senha e contas em que a senha é sempre usada junto com outro fator. Responda, em número de caracteres (inteiros):\n- minimo_so_senha: mínimo exigido quando a senha pode ser usada sozinha;\n- minimo_com_mfa: menor mínimo aceitável quando a senha é sempre usada com outro fator;\n- piso_do_limite_maximo: o menor valor que o limite máximo de tamanho da senha pode ter.",
+  "gabarito": {
+   "minimo_so_senha": 15,
+   "minimo_com_mfa": 8,
+   "piso_do_limite_maximo": 64
+  },
+  "evidencias": [
+   {
+    "arquivo": "cheatsheetseries/cheatsheets/Authentication_Cheat_Sheet.md",
+    "linha": 35,
+    "trecho": "Require a **minimum of 15 characters** if the password can be used on its own. A minimum of **8 characters** is acceptable only when the password is always used with another factor"
+   },
+   {
+    "arquivo": "cheatsheetseries/cheatsheets/Authentication_Cheat_Sheet.md",
+    "linha": 36,
+    "trecho": "Set the **maximum length to at least 64 characters** to allow passphrases"
+   }
+  ],
+  "reservado": true
+ }
+]

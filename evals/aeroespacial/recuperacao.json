@@ -1,0 +1,74 @@
+[
+ {
+  "pergunta": "Como reconstruir a atmosfera de um lançamento passado sem arquivo externo, e a partir de quando há dados de níveis de pressão?",
+  "consulta": "past launch historical forecast pressure levels",
+  "arquivos": [
+   "rocketpy/docs/user/environment/1-atm-models/open_meteo.rst"
+  ]
+ },
+ {
+  "pergunta": "Qual a faixa de pressão e temperatura em que as propriedades de ar úmido são válidas?",
+  "consulta": "moist air property valid pressure temperature range",
+  "arquivos": [
+   "coolprop/Web/fluid_properties/HumidAir.rst"
+  ]
+ },
+ {
+  "pergunta": "Como marcar uma função ou atributo como obsoleto com data de remoção em um módulo do Basilisk?",
+  "consulta": "mark function deprecated removal date",
+  "arquivos": [
+   "basilisk/docs/source/Support/Developer/deprecatingCode.rst"
+  ]
+ },
+ {
+  "pergunta": "Quais parâmetros controlam tolerâncias, passo máximo e duração da integração de um voo?",
+  "consulta": "integration tolerance max time step flight",
+  "arquivos": [
+   "rocketpy/docs/user/flight.rst"
+  ]
+ },
+ {
+  "pergunta": "Onde o CEA procura as bibliotecas de dados termodinâmicos e de transporte, e como gerá-las?",
+  "consulta": "thermo trans library search order",
+  "arquivos": [
+   "cea/README.md",
+   "cea/docs/source/faq.rst",
+   "cea/docs/source/installation.rst"
+  ]
+ },
+ {
+  "pergunta": "Como impor continuidade de estados e tempo entre fases de uma trajetória no Dymos?",
+  "consulta": "phase linkage continuity constraint between phases",
+  "arquivos": [
+   "dymos/docs/dymos_book/features/trajectories/trajectories.ipynb"
+  ]
+ },
+ {
+  "pergunta": "Como gerar uma trajetória entre dois estados usando planicidade diferencial?",
+  "consulta": "differentially flat point to point trajectory generation",
+  "arquivos": [
+   "python-control/doc/flatsys.rst"
+  ]
+ },
+ {
+  "pergunta": "Como montar um estimador ótimo (filtro de Kalman) como sistema de entrada e saída a partir das covariâncias de ruído?",
+  "consulta": "Kalman estimator io system noise covariance",
+  "arquivos": [
+   "python-control/doc/stochastic.rst"
+  ]
+ },
+ {
+  "pergunta": "Que tipos de tanque existem para motores líquidos e híbridos e que dados cada um exige?",
+  "consulta": "propellant tank mass flow rate ullage level based",
+  "arquivos": [
+   "rocketpy/docs/user/motors/tanks.rst"
+  ]
+ },
+ {
+  "pergunta": "Como definir a época usada pelo modelo atmosférico NRLMSISE-00 no Basilisk?",
+  "consulta": "NRLMSISE epoch day of year setting",
+  "arquivos": [
+   "basilisk/src/simulation/environment/MsisAtmosphere/msisAtmosphere.rst"
+  ]
+ }
+]

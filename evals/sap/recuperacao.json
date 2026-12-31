@@ -1,0 +1,80 @@
+[
+ {
+  "pergunta": "Depois de quanto tempo de inatividade outro usuário pode assumir um rascunho bloqueado no CAP, e como configurar isso?",
+  "consulta": "CAP draft lock timeout configuration",
+  "arquivos": [
+   "capire/guides/uis/fiori.md",
+   "capire/node.js/fiori.md",
+   "capire/java/fiori-drafts.md"
+  ]
+ },
+ {
+  "pergunta": "Como aumentar o tempo de espera de uma chamada a um serviço remoto no CAP Node.js?",
+  "consulta": "cds.RemoteService request timeout",
+  "arquivos": [
+   "capire/node.js/remote-services.md"
+  ]
+ },
+ {
+  "pergunta": "Por quanto tempo ficam disponíveis os logs de um deploy MTA no Cloud Foundry?",
+  "consulta": "MTA operation logs retention Cloud Foundry",
+  "arquivos": [
+   "btp-cloud-platform/docs/30-development/mta-operations-history-and-logs-c55d858.md",
+   "btp-cloud-platform/docs/30-development/frequently-asked-questions-6062ecc.md",
+   "btp-cloud-platform/docs/30-development/troubleshooting-3530af7.md",
+   "btp-cloud-platform/docs/50-administration-and-ops/multitarget-application-commands-for-the-cloud-foundry-environment-65ddb1b.md"
+  ]
+ },
+ {
+  "pergunta": "Que TTL devo usar no cache das chaves de verificação de token considerando a rotação de chaves?",
+  "consulta": "token verification key cache TTL rotation",
+  "arquivos": [
+   "btp-cloud-platform/docs/30-development/best-practices-when-handling-access-tokens-8d39ef3.md"
+  ]
+ },
+ {
+  "pergunta": "O que acontece com a conta trial do BTP se eu ficar muito tempo sem fazer login?",
+  "consulta": "BTP trial account suspended inactivity",
+  "arquivos": [
+   "btp-cloud-platform/docs/10-concepts/trial-accounts-and-free-tier-046f127.md"
+  ]
+ },
+ {
+  "pergunta": "Como definir por quantos dias um envio de e-mail fica guardado no ambiente ABAP antes de ser apagado?",
+  "consulta": "ABAP environment mail expiry days",
+  "arquivos": [
+   "btp-cloud-platform/docs/30-development/configuration-of-the-system-email-outbound-26f9400.md"
+  ]
+ },
+ {
+  "pergunta": "Como agrupar linhas de uma tabela interna em ABAP e obter a quantidade de membros de cada grupo?",
+  "consulta": "LOOP AT GROUP BY GROUP SIZE",
+  "arquivos": [
+   "abap-cheat-sheets/11_Internal_Tables_Grouping.md",
+   "abap-cheat-sheets/01_Internal_Tables.md",
+   "abap-cheat-sheets/05_Constructor_Expressions.md"
+  ]
+ },
+ {
+  "pergunta": "Como dimensionar o pool de conexões por tenant numa aplicação CAP Java multitenant?",
+  "consulta": "CAP Java multitenancy connection pool per tenant",
+  "arquivos": [
+   "capire/java/multitenancy.md",
+   "capire/java/multitenancy-classic.md"
+  ]
+ },
+ {
+  "pergunta": "Qual é o atraso máximo aceitável para fazer uma revisão de código ABAP?",
+  "consulta": "ABAP code review speed maximum delay",
+  "arquivos": [
+   "styleguides/abap-code-review/ABAPCodeReview.md"
+  ]
+ },
+ {
+  "pergunta": "No exemplo de viagens da SAP, como os campos ficam editáveis ou somente leitura conforme o status da viagem?",
+  "consulta": "Fiori FieldControl by travel status sflight",
+  "arquivos": [
+   "cap-sflight/app/travel_processor/field-control.cds"
+  ]
+ }
+]

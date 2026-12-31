@@ -1,0 +1,76 @@
+[
+ {
+  "pergunta": "Qual percentual de CBS e de IBS é devolvido às famílias de baixa renda (cashback) na compra de botijão de gás e nos demais casos?",
+  "consulta": "percentual de devolução cashback CBS IBS botijão",
+  "arquivos": [
+   "web-lc-214-2025/texto.md"
+  ]
+ },
+ {
+  "pergunta": "Em que proporção as alíquotas de ICMS e ISS vão sendo reduzidas entre 2029 e 2032?",
+  "consulta": "redução gradual alíquotas ICMS ISS 2029 a 2032",
+  "arquivos": [
+   "web-ec-132-2023/texto.md"
+  ]
+ },
+ {
+  "pergunta": "O que acontece se eu emitir um EPEC em contingência e não vincular a nota depois, e qual é o prazo?",
+  "consulta": "EPEC não vinculado bloqueio prazo",
+  "arquivos": [
+   "sped-nfe/docs/Contingency.md",
+   "sped-nfe/docs/metodos/EPECNFCe_SP.md"
+  ]
+ },
+ {
+  "pergunta": "De quanto em quanto tempo posso consultar a distribuição de documentos destinados ao meu CNPJ sem ser bloqueado por consumo indevido?",
+  "consulta": "intervalo entre buscas NSU DistDFe bloqueio",
+  "arquivos": [
+   "sped-nfe/docs/metodos/DistDFe.md"
+  ]
+ },
+ {
+  "pergunta": "No Odoo, qual certificado uma filial sem certificado próprio usa e com quantos dias de antecedência vem o aviso de vencimento?",
+  "consulta": "certificado A1 filial matriz alerta de expiração",
+  "arquivos": [
+   "l10n-brazil/l10n_br_fiscal_certificate/readme/USAGE.md",
+   "l10n-brazil/l10n_br_fiscal_certificate/README.rst"
+  ]
+ },
+ {
+  "pergunta": "Como validar o formato de uma chave de acesso quando o CNPJ é alfanumérico?",
+  "consulta": "alphanumeric CNPJ access key regex",
+  "arquivos": [
+   "nfelib/nfelib/utils/identifiers.py"
+  ]
+ },
+ {
+  "pergunta": "Como transmitir uma DPS para a NFS-e nacional em Python e em que formato ela é empacotada?",
+  "consulta": "send DPS REST ADN client gzip base64 mTLS",
+  "arquivos": [
+   "nfelib/README.md",
+   "nfelib/nfelib/nfse/client/v1_0/nfse.py"
+  ]
+ },
+ {
+  "pergunta": "Como preencher automaticamente os dados de um parceiro a partir do CNPJ no Odoo, e qual provedor tem limite de três consultas por minuto?",
+  "consulta": "consulta CNPJ parceiro receitaws serpro provedor",
+  "arquivos": [
+   "l10n-brazil/l10n_br_cnpj_search/readme/CONFIGURE.md",
+   "l10n-brazil/l10n_br_cnpj_search/README.rst"
+  ]
+ },
+ {
+  "pergunta": "Por quanto tempo o Presidente do Comitê Gestor do IBS exerce a função e de onde ele é escolhido?",
+  "consulta": "mandato presidente CGIBS eleição Conselho Superior",
+  "arquivos": [
+   "web-lc-227-2026/texto.md"
+  ]
+ },
+ {
+  "pergunta": "Quantos dias o destinatário tem para registrar a manifestação sobre uma NF-e e até quando pode retificá-la?",
+  "consulta": "prazo manifestação do destinatário retificação dias",
+  "arquivos": [
+   "sped-nfe/docs/metodos/PrazoManifestacao.md"
+  ]
+ }
+]

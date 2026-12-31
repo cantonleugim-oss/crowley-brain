@@ -1,0 +1,74 @@
+[
+ {
+  "pergunta": "Como abrir um arquivo DWG em Python para ler e editar as entidades?",
+  "consulta": "read DWG file python ODA converter",
+  "arquivos": [
+   "ezdxf/docs/source/addons/odafc.rst"
+  ]
+ },
+ {
+  "pergunta": "Um DXF vindo de fonte duvidosa não carrega por erro de estrutura. Como carregar e reparar?",
+  "consulta": "load corrupted DXF repair audit",
+  "arquivos": [
+   "ezdxf/docs/source/drawing/recover.rst",
+   "ezdxf/docs/source/usage_for_beginners.rst"
+  ]
+ },
+ {
+  "pergunta": "Como criar um viewport no paperspace com uma escala definida, por exemplo 1:5?",
+  "consulta": "paperspace viewport scale view_height",
+  "arquivos": [
+   "ezdxf/docs/source/tutorials/psp_viewports.rst"
+  ]
+ },
+ {
+  "pergunta": "Ao inserir um bloco desenhado em centímetros num modelspace em metros, a conversão é automática?",
+  "consulta": "block insert unit conversion scaling factor",
+  "arquivos": [
+   "ezdxf/docs/source/concepts/units.rst"
+  ]
+ },
+ {
+  "pergunta": "Como distribuir automaticamente várias peças sobre a mesa de impressão sem sobreposição no código CAD?",
+  "consulta": "arrange multiple parts without overlap pack",
+  "arquivos": [
+   "build123d/docs/how_to/packing.rst"
+  ]
+ },
+ {
+  "pergunta": "Como montar uma dobradiça entre duas peças e definir o ângulo de abertura no build123d?",
+  "consulta": "hinge revolute joint connect angle",
+  "arquivos": [
+   "build123d/docs/how_to/joints.rst",
+   "build123d/docs/tutorials/hinged_box.rst"
+  ]
+ },
+ {
+  "pergunta": "Como subtrair um objeto filho do objeto pai quando difference() não alcança a hierarquia no OpenSCAD?",
+  "consulta": "BOSL2 diff tag remove child from parent",
+  "arquivos": [
+   "bosl2/tutorials/Attachment-Tags.md"
+  ]
+ },
+ {
+  "pergunta": "Como gerar um sólido que transita entre seções 2D diferentes empilhadas?",
+  "consulta": "loft between 2D profiles skin()",
+  "arquivos": [
+   "bosl2/tutorials/Skinning.md"
+  ]
+ },
+ {
+  "pergunta": "Como deixar a costura da parede externa menos visível usando uma emenda em rampa?",
+  "consulta": "scarf seam settings hide z seam",
+  "arquivos": [
+   "orcaslicer_wiki/print_settings/quality/quality_settings_seam.md"
+  ]
+ },
+ {
+  "pergunta": "Como calibrar a quantidade de filamento extrudado quando o topo da peça sai com falhas ou excesso?",
+  "consulta": "extrusion multiplier calibration over under extrusion",
+  "arquivos": [
+   "orcaslicer_wiki/calibration/flow_ratio_calib.md"
+  ]
+ }
+]

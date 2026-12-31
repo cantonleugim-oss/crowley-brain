@@ -1,0 +1,98 @@
+[
+ {
+  "id": "scipy-rk45-passo-rejeitado",
+  "prompt": "Estou depurando o controle de passo do scipy.integrate.solve_ivp com method='RK45' (código atual do SciPy). Cenário: uma tentativa de passo com h = 0.1 resulta em norma de erro escalada igual a 3125 e é rejeitada. A nova tentativa do mesmo passo é aceita, com norma de erro 1e-10. Nenhum limite de max_step ou de passo mínimo interfere. Separadamente, passei rtol=1e-16. Responda em JSON com: h_retentativa (tamanho de h usado na nova tentativa, número decimal); h_proximo (h proposto para o passo seguinte ao aceito, número decimal); rtol_efetivo (rtol que o solver realmente usa, em notação científica com 3 algarismos significativos).",
+  "gabarito": {
+   "h_retentativa": 0.02,
+   "h_proximo": 0.02,
+   "rtol_efetivo": 2.22e-14
+  },
+  "evidencias": [
+   {
+    "arquivo": "scipy/scipy/integrate/_ivp/rk.py",
+    "linha": 11,
+    "trecho": "MIN_FACTOR = 0.2  # Minimum allowed decrease in a step size."
+   },
+   {
+    "arquivo": "scipy/scipy/integrate/_ivp/rk.py",
+    "linha": 158,
+    "trecho": "factor = min(1, factor)"
+   },
+   {
+    "arquivo": "scipy/scipy/integrate/_ivp/common.py",
+    "linha": 52,
+    "trecho": "rtol = np.maximum(rtol, 100 * EPS)"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "scipy-root-scalar-metodo-automatico",
+  "prompt": "No scipy.optimize.root_scalar, não passo o argumento method. Quero saber qual solver é escolhido em três chamadas: (A) com bracket=[0, 3], x0=0.2 e fprime callable; (B) só com x0=0.2, sem bracket, x1 ou derivadas; (C) com x0=0.2 e x1=0.5, sem bracket ou derivadas. Responda em JSON com as chaves metodo_a, metodo_b e metodo_c, cada uma com o nome do método em minúsculas, como aceito pelo parâmetro method.",
+  "gabarito": {
+   "metodo_a": "brentq",
+   "metodo_b": "newton",
+   "metodo_c": "secant"
+  },
+  "evidencias": [
+   {
+    "arquivo": "scipy/scipy/optimize/_root_scalar.py",
+    "linha": 259,
+    "trecho": "method = 'brentq'"
+   },
+   {
+    "arquivo": "scipy/scipy/optimize/_root_scalar.py",
+    "linha": 269,
+    "trecho": "method = 'newton'"
+   },
+   {
+    "arquivo": "scipy/scipy/optimize/_root_scalar.py",
+    "linha": 267,
+    "trecho": "method = 'secant'"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "pint-autoconvert-ordem-operacoes",
+  "prompt": "Uso Pint com ureg = UnitRegistry(autoconvert_offset_to_baseunit=True) e T = ureg.Quantity(40, ureg.degC). Calculo a = 2 * T e depois b = a * ureg.m (nesta ordem). Responda em JSON com: magnitude_a (magnitude de a, na unidade em que o Pint a devolve, número) e magnitude_b (magnitude de b, na unidade em que o Pint a devolve, número com 2 casas decimais).",
+  "gabarito": {
+   "magnitude_a": 80,
+   "magnitude_b": 353.15
+  },
+  "evidencias": [
+   {
+    "arquivo": "pint/docs/user/nonmult.rst",
+    "linha": 130,
+    "trecho": "* Multiplication of a quantity with a single offset unit with order +1 by"
+   },
+   {
+    "arquivo": "pint/docs/user/nonmult.rst",
+    "linha": 142,
+    "trecho": "will convert the quantities with offset units automatically to the"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "uncertainties-std-score-atalho",
+  "prompt": "Com o pacote Python uncertainties, tenho x = ufloat(10.00, 0.04) e um valor de referência 9.90. Responda em JSON com: escore (o resultado de x.std_score(9.90), número com o sinal correto, 1 casa decimal) e texto_curto (a string exata produzida por '{:.1uS}'.format(x)).",
+  "gabarito": {
+   "escore": -2.5,
+   "texto_curto": "10.00(4)"
+  },
+  "evidencias": [
+   {
+    "arquivo": "uncertainties/doc/user_guide.rst",
+    "linha": 669,
+    "trecho": ">>> print(x.std_score(0.17))"
+   },
+   {
+    "arquivo": "uncertainties/doc/formatting.rst",
+    "linha": 113,
+    "trecho": ">>> print('{:+.1uS}'.format(x))  # Sign, 1 digit for the uncertainty, shorthand"
+   }
+  ],
+  "reservado": true
+ }
+]

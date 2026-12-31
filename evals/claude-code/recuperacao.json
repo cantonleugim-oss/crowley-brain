@@ -1,0 +1,85 @@
+[
+ {
+  "pergunta": "Como o cliente MCP deve encerrar um servidor que roda via stdio, inclusive se o processo não sair sozinho?",
+  "consulta": "MCP stdio server shutdown SIGTERM SIGKILL",
+  "arquivos": [
+   "modelcontextprotocol/docs/specification/2026-07-28/basic/transports/stdio.mdx",
+   "modelcontextprotocol/docs/specification/2025-11-25/basic/lifecycle.mdx",
+   "modelcontextprotocol/docs/specification/2025-06-18/basic/lifecycle.mdx",
+   "modelcontextprotocol/docs/specification/2025-03-26/basic/lifecycle.mdx",
+   "modelcontextprotocol/docs/specification/2024-11-05/basic/lifecycle.mdx"
+  ]
+ },
+ {
+  "pergunta": "Que proteção um servidor MCP HTTP local precisa ter contra páginas web maliciosas que tentam acessá-lo pelo navegador?",
+  "consulta": "MCP Origin header validation DNS rebinding",
+  "arquivos": [
+   "modelcontextprotocol/docs/specification/2026-07-28/basic/transports/streamable-http.mdx",
+   "modelcontextprotocol/docs/specification/2025-11-25/basic/transports.mdx",
+   "modelcontextprotocol/docs/specification/2025-06-18/basic/transports.mdx",
+   "modelcontextprotocol/docs/specification/2025-03-26/basic/transports.mdx",
+   "modelcontextprotocol/docs/specification/2024-11-05/basic/transports.mdx"
+  ]
+ },
+ {
+  "pergunta": "Que cuidados o servidor deve ter com o estado opaco que o cliente devolve ao repetir uma requisição que pediu entrada adicional?",
+  "consulta": "requestState integrity HMAC InputRequiredResult retry",
+  "arquivos": [
+   "modelcontextprotocol/docs/specification/2026-07-28/basic/patterns/mrtr.mdx"
+  ]
+ },
+ {
+  "pergunta": "Como o cliente MCP amarra o token OAuth ao servidor específico que vai acessar?",
+  "consulta": "OAuth resource indicators RFC 8707 token audience MCP",
+  "arquivos": [
+   "modelcontextprotocol/docs/specification/2026-07-28/basic/authorization/index.mdx",
+   "modelcontextprotocol/docs/specification/2026-07-28/basic/authorization/security-considerations.mdx",
+   "modelcontextprotocol/docs/specification/2025-11-25/basic/authorization.mdx",
+   "modelcontextprotocol/docs/specification/2025-06-18/basic/authorization.mdx"
+  ]
+ },
+ {
+  "pergunta": "Por que uma chamada externa feita antes de pausar o grafo para aprovação humana pode ser executada duas vezes, e como evitar?",
+  "consulta": "interrupt resume node re-runs side effects idempotent",
+  "arquivos": [
+   "docs/src/oss/langgraph/interrupts.mdx",
+   "docs/src/oss/langgraph/graph-api.mdx"
+  ]
+ },
+ {
+  "pergunta": "Como fazer um subagente implementado como subgrafo lembrar das chamadas anteriores na mesma conversa?",
+  "consulta": "subgraph per-thread persistence checkpointer=True",
+  "arquivos": [
+   "docs/src/oss/langgraph/use-subgraphs.mdx"
+  ]
+ },
+ {
+  "pergunta": "Como voltar a um ponto anterior da execução, mudar o estado e seguir por um caminho alternativo?",
+  "consulta": "LangGraph fork from prior checkpoint update_state",
+  "arquivos": [
+   "docs/src/oss/langgraph/use-time-travel.mdx"
+  ]
+ },
+ {
+  "pergunta": "Antes de criar um diretório isolado de trabalho dentro do próprio repositório, o que o agente precisa verificar?",
+  "consulta": "project-local worktree directory git check-ignore",
+  "arquivos": [
+   "superpowers/skills/using-git-worktrees/SKILL.md"
+  ]
+ },
+ {
+  "pergunta": "Como eliminar testes intermitentes causados por sleeps fixos?",
+  "consulta": "flaky tests replace arbitrary timeouts with polling",
+  "arquivos": [
+   "superpowers/skills/systematic-debugging/condition-based-waiting.md"
+  ]
+ },
+ {
+  "pergunta": "Como expor funções Python como ferramentas para o Claude sem subir um processo de servidor separado?",
+  "consulta": "in-process SDK MCP server @tool decorator python",
+  "arquivos": [
+   "claude-agent-sdk-python/README.md",
+   "claude-agent-sdk-python/examples/mcp_calculator.py"
+  ]
+ }
+]

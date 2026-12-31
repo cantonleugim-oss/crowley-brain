@@ -1,0 +1,122 @@
+[
+ {
+  "id": "sap-pedido-a-contabilizacao",
+  "reservado": false,
+  "prompt": "SAP S/4HANA, determinação automática de contas (OBYC), ponta a ponta. Informe as chaves de transação de três letras: (a) a que lança a conta de estoque; (b) a da conta transitória EM/RF (GR/IR) na entrada de mercadoria de um pedido de compra; (c) a da contrapartida de custo na saída de mercadoria de uma entrega de vendas; e (d) o modificador de conta (general modification) padrão usado em (c) quando a ordem do cliente não tem objeto de classificação contábil.",
+  "gabarito": {
+   "chave_estoque": "BSX",
+   "chave_em_rf": "WRX",
+   "chave_custo": "GBB",
+   "modificador_sem_objeto": "VAX"
+  },
+  "conferencia": "Escrito pelo autor da base, sem fonte aberta; conferir em help.sap.com (Automatic Account Assignment). Fica fora da base."
+ },
+ {
+  "id": "btp-cf-gb-memory-faturado",
+  "prompt": "No SAP BTP, Cloud Foundry runtime (modelo consumption-based), uma global account teve no mês apenas este uso de memória de runtime, somando todos os spaces: app A com 3 instâncias de 2 GB por 500 horas; app B com 4 instâncias de 512 MB por 730 horas; app C com 2 instâncias de 4 GB por 80 horas. Considere 1 GB = 1024 MB. Responda: gb_memory_faturado = valor da métrica GB Memory faturada no mês, calculada pela regra oficial da SAP (número inteiro, em GB); cores_garantidos_instancia_6gb = fatia de CPU garantida, em número de cores (decimal com ponto), para uma única instância de aplicação com 6 GB de memória reservada.",
+  "gabarito": {
+   "gb_memory_faturado": 7,
+   "cores_garantidos_instancia_6gb": 1.5
+  },
+  "evidencias": [
+   {
+    "arquivo": "btp-cloud-platform/docs/10-concepts/service-plans-and-metering-for-cloud-foundry-runtime-8d41fa4.md",
+    "linha": 497,
+    "trecho": "calculated as the total hourly usage of Cloud Foundry runtime memory across all spaces in the global account over a calendar month, divided by 730 hours and rounded up to the next full GB."
+   },
+   {
+    "arquivo": "btp-cloud-platform/docs/10-concepts/service-plans-and-metering-for-cloud-foundry-runtime-8d41fa4.md",
+    "linha": 500,
+    "trecho": "applications get a guaranteed CPU share of ¼ core per GB of runtime memory reserved for an application instance."
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "cap-limites-paginacao-precedencia",
+  "prompt": "Num projeto SAP CAP, a configuração global é cds.query.limit = { default: 50, max: 500 }. O serviço CatalogService tem a anotação @cds.query.limit.default: 20. Dentro dele, a entidade Books tem @cds.query.limit.max: 100 e a entidade Authors não tem anotação. Há mais de 5000 registros em cada uma. Quantos registros vêm na primeira página em cada requisição OData? Responda com inteiros: books_sem_top (GET Books sem $top), books_top_1000 (GET Books?$top=1000), authors_sem_top (GET Authors sem $top), authors_top_1000 (GET Authors?$top=1000).",
+  "gabarito": {
+   "books_sem_top": 20,
+   "books_top_1000": 100,
+   "authors_sem_top": 20,
+   "authors_top_1000": 500
+  },
+  "evidencias": [
+   {
+    "arquivo": "capire/guides/services/served-ootb.md",
+    "linha": 476,
+    "trecho": "The closest limit applies, that means, an entity-level limit overrides that of its service, and a service-level limit overrides the global setting."
+   },
+   {
+    "arquivo": "capire/guides/services/served-ootb.md",
+    "linha": 433,
+    "trecho": "The **maximum limit** defines the maximum number of items that can get retrieved, regardless of `$top`."
+   },
+   {
+    "arquivo": "capire/guides/services/served-ootb.md",
+    "linha": 434,
+    "trecho": "The **default limit** defines the number of items that are retrieved if no `$top` was specified."
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "sflight-desconto-com-green-fee",
+  "prompt": "No aplicativo de exemplo SAP cap-sflight (CAP Node.js, TravelService), um usuário edita em draft uma viagem com status Open: liga a opção GoGreen e define BookingFee = 250. A viagem tem dois bookings com FlightPrice 600 e 400 e um único supplement com Price 40. O draft é salvo/ativado e depois um reviewer executa a ação deductDiscount com percent = 20. Segundo a implementação do exemplo, quais são os valores finais da viagem? Responda com números na moeda da viagem: total_price, booking_fee e green_fee.",
+  "gabarito": {
+   "total_price": 1052,
+   "booking_fee": 200,
+   "green_fee": 25
+  },
+  "evidencias": [
+   {
+    "arquivo": "cap-sflight/srv/travel-service.ts",
+    "linha": 71,
+    "trecho": ".set `GreenFee = round(BookingFee * 0.1, 0)`"
+   },
+   {
+    "arquivo": "cap-sflight/srv/travel-service.ts",
+    "linha": 57,
+    "trecho": "await cds.run(`UPDATE ${Travel.drafts} SET TotalPrice = coalesce (BookingFee,0)"
+   },
+   {
+    "arquivo": "cap-sflight/srv/travel-service.ts",
+    "linha": 100,
+    "trecho": ".with `TotalPrice = round (TotalPrice - TotalPrice * ${discount}, 3)`"
+   },
+   {
+    "arquivo": "cap-sflight/srv/travel-service.ts",
+    "linha": 101,
+    "trecho": ".with `BookingFee = round (BookingFee - BookingFee * ${discount}, 3)`"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "abap-autorizacao-limites-anotacao",
+  "prompt": "Em uma revisão de autorizações em ABAP (AUTHORITY-CHECK e CDS view entities), responda: max_campos = número máximo de campos de autorização que um único AUTHORITY-CHECK aceita para o objeto (inteiro); anotacao_ignora_role = valor da anotação @AccessControl.authorizationCheck (com o #) com o qual não deve existir controle de acesso CDS e, se existir um, ele é desconsiderado; subrc_falha = valor de sy-subrc documentado para checagem de autorização não bem-sucedida no caso básico (inteiro).",
+  "gabarito": {
+   "max_campos": 10,
+   "anotacao_ignora_role": "#NOT_ALLOWED",
+   "subrc_falha": 4
+  },
+  "evidencias": [
+   {
+    "arquivo": "abap-cheat-sheets/25_Authorization_Checks.md",
+    "linha": 61,
+    "trecho": "Specifies at least one and a maximum of 10 different authorization fields for the specified authorization object."
+   },
+   {
+    "arquivo": "abap-cheat-sheets/25_Authorization_Checks.md",
+    "linha": 78,
+    "trecho": "`#NOT_ALLOWED`: An access control object must not be present. If one exists, it is disregarded."
+   },
+   {
+    "arquivo": "abap-cheat-sheets/25_Authorization_Checks.md",
+    "linha": 63,
+    "trecho": "4 means that the check is not successful."
+   }
+  ],
+  "reservado": true
+ }
+]

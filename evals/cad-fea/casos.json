@@ -1,0 +1,126 @@
+[
+ {
+  "id": "b123d-sheet-metal-defaults",
+  "prompt": "No build123d (módulo de chapa metálica), um colega abre `with BuildSheet(thickness=2) as sheet:` sem passar bend_radius nem k_factor e cria uma dobra de 90°. As cotas externas do desenho, até as quinas vivas externas, são 40 mm e 60 mm nas duas abas. Usando os valores padrão da biblioteca, informe: raio_interno_mm (raio interno de dobra assumido, em mm), bend_allowance_mm (comprimento de chapa consumido pelo arco, em mm, 2 casas decimais) e comprimento_planificado_mm (comprimento total do blank planificado, em mm, 2 casas decimais).",
+  "gabarito": {
+   "raio_interno_mm": 2,
+   "bend_allowance_mm": 4.71,
+   "comprimento_planificado_mm": 96.71
+  },
+  "evidencias": [
+   {
+    "arquivo": "build123d/docs/how_to/sheet_metal/concepts.rst",
+    "linha": 35,
+    "trecho": "Defaults to the thickness."
+   },
+   {
+    "arquivo": "build123d/docs/how_to/sheet_metal/concepts.rst",
+    "linha": 37,
+    "trecho": "fraction from the inside of the bend. Defaults to 0.5."
+   },
+   {
+    "arquivo": "build123d/docs/how_to/sheet_metal/concepts.rst",
+    "linha": 128,
+    "trecho": "Bend allowance, flat the arc takes   ``θ · (r + k · t)`` with *θ* in radians"
+   },
+   {
+    "arquivo": "build123d/docs/how_to/sheet_metal/concepts.rst",
+    "linha": 129,
+    "trecho": "Bend deduction                       ``2 · outside setback - bend allowance``"
+   },
+   {
+    "arquivo": "build123d/docs/how_to/sheet_metal/concepts.rst",
+    "linha": 127,
+    "trecho": "Outside setback, to the outer sharp  ``(r + t) · tan(θ / 2)``"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "bosl2-cuboid-matriz-arestas",
+  "prompt": "Na biblioteca BOSL2 para OpenSCAD, você precisa escolher as arestas arredondadas de um cuboid() passando em `edges` a matriz 3x4 de 0 e 1 (índices de linha e de coluna começando em 0). Informe: linha_top_fwd e coluna_top_fwd (posição que corresponde à aresta TOP+FWD), linha_fwd_right e coluna_fwd_right (posição da aresta FWD+RIGHT). Todos são números inteiros.",
+  "gabarito": {
+   "linha_top_fwd": 0,
+   "coluna_top_fwd": 2,
+   "linha_fwd_right": 2,
+   "coluna_fwd_right": 1
+  },
+  "evidencias": [
+   {
+    "arquivo": "bosl2/tutorials/Rounding_the_Cube.md",
+    "linha": 85,
+    "trecho": "[Y-Z-, Y+Z-, Y-Z+, Y+Z+],"
+   },
+   {
+    "arquivo": "bosl2/tutorials/Rounding_the_Cube.md",
+    "linha": 87,
+    "trecho": "[X-Y-, X+Y-, X-Y+, X+Y+]"
+   },
+   {
+    "arquivo": "bosl2/tutorials/Rounding_the_Cube.md",
+    "linha": 25,
+    "trecho": "Each of those face names is a vector pointing to the face.  e.g. UP is [0,0,1], and FWD is [0,-1,0]."
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "orca-elephant-foot-densidade",
+  "prompt": "No OrcaSlicer, um perfil usa Elephant foot compensation = 0,3 mm, Elephant foot compensation layers = 6 e Elephant Foot Compensation Density = 70%, com 8 camadas sólidas de fundo. Para a 4ª camada impressa (contando a primeira camada como 1), informe: compensacao_mm (compensação XY aplicada, em mm) e densidade_percent (densidade do preenchimento sólido interno, em %, número sem o símbolo). Informe também compensacao_com_raft_mm: a compensação, em mm, aplicada à primeira camada do objeto se a mesma peça for impressa sobre raft.",
+  "gabarito": {
+   "compensacao_mm": 0.15,
+   "densidade_percent": 80,
+   "compensacao_com_raft_mm": 0
+  },
+  "evidencias": [
+   {
+    "arquivo": "orcaslicer_wiki/print_settings/quality/quality_settings_precision.md",
+    "linha": 145,
+    "trecho": "\\mathrm{compensation} = \\mathrm{input\\_compensation\\_distance} - \\frac{\\mathrm{input\\_compensation\\_distance}}{\\mathrm{input\\_compensation\\_layers}} \\times (\\mathrm{current\\_layer} - 1)"
+   },
+   {
+    "arquivo": "orcaslicer_wiki/print_settings/quality/quality_settings_precision.md",
+    "linha": 192,
+    "trecho": "\\mathrm{effective\\_density} = 1 - (1 - \\mathrm{elefant\\_foot\\_layers\\_density}) \\times \\frac{elefant\\_foot\\_compensation\\_layers - (layer\\_id - 1)}{elefant\\_foot\\_compensation\\_layers}"
+   },
+   {
+    "arquivo": "orcaslicer_wiki/print_settings/quality/quality_settings_precision.md",
+    "linha": 199,
+    "trecho": "- `layer_id` = Layer index, starting from 0 for the bottom layer."
+   },
+   {
+    "arquivo": "orcaslicer_wiki/print_settings/quality/quality_settings_precision.md",
+    "linha": 137,
+    "trecho": "The compensation is only applied when the object is printed directly on the build plate. It is skipped when a [raft](support_settings_raft) is used."
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "b123d-tracejado-svg-dxf",
+  "prompt": "No build123d, um desenho técnico em milímetros tem uma camada de linhas ocultas criada com line_type=LineType.ISO_DASH e line_weight=0.35, e será exportado com ExportSVG e com ExportDXF (sem alterar escalas de tipo de linha). Informe, em mm: traco_svg_mm (comprimento de cada traço no SVG), traco_dxf_mm (comprimento de cada traço no DXF) e traco_dashed_dxf_mm (comprimento do traço no DXF se a camada usasse LineType.DASHED).",
+  "gabarito": {
+   "traco_svg_mm": 4.2,
+   "traco_dxf_mm": 12,
+   "traco_dashed_dxf_mm": 12.7
+  },
+  "evidencias": [
+   {
+    "arquivo": "build123d/docs/how_to/import_export.rst",
+    "linha": 326,
+    "trecho": "ISO 128 defines it. A dash of ``ISO_DASH`` is twelve line weights long:"
+   },
+   {
+    "arquivo": "build123d/docs/how_to/import_export.rst",
+    "linha": 333,
+    "trecho": "millimetre drawing a dash of ``ISO_DASH`` is 12 mm long and one of"
+   },
+   {
+    "arquivo": "build123d/docs/how_to/import_export.rst",
+    "linha": 334,
+    "trecho": "``DASHED`` is 12.7 mm, half an inch. That is coarse for a small part: the"
+   }
+  ],
+  "reservado": true
+ }
+]

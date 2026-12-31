@@ -1,0 +1,119 @@
+[
+ {
+  "id": "mujoco-solmix-solref-combinado",
+  "prompt": "No MuJoCo, um contato é gerado dinamicamente (sem elemento <pair>) entre dois geoms de mesma priority. O geom A tem solref=\"0.02 1\" e o geom B tem solref=\"0.04 1\", e os dois têm o mesmo solmix por geom. Calcule o solref efetivo do contato. Responda com: timeconst_padrao (timeconst em segundos com a opção global option/solmix no valor padrão, 2 casas decimais); timeconst_series (timeconst em segundos com option/solmix=\"series\", 4 casas decimais); dampratio_series (dampratio efetivo com \"series\", número).",
+  "gabarito": {
+   "timeconst_padrao": 0.03,
+   "timeconst_series": 0.0316,
+   "dampratio_series": 1
+  },
+  "evidencias": [
+   {
+    "arquivo": "mujoco/doc/XMLreference.rst",
+    "linha": 573,
+    "trecho": ":at:`solmix`: :at-val:`[average, series], \"average\"`"
+   },
+   {
+    "arquivo": "mujoco/doc/modeling.rst",
+    "linha": 482,
+    "trecho": "For :at:`solref`, uses the element-wise arithmetic average when both geoms use the standard format"
+   },
+   {
+    "arquivo": "mujoco/doc/modeling.rst",
+    "linha": 495,
+    "trecho": "k_i &= \\begin{cases} (\\tau_i \\zeta_i)^{-2} & \\text{standard } (\\tau_i, \\zeta_i) > 0 \\\\ -\\text{solref}_i[0] & \\text{direct } \\le 0 \\end{cases} \\\\"
+   },
+   {
+    "arquivo": "mujoco/doc/modeling.rst",
+    "linha": 502,
+    "trecho": "k = \\frac{2 k_1 k_2}{k_1 + k_2},"
+   },
+   {
+    "arquivo": "mujoco/doc/modeling.rst",
+    "linha": 509,
+    "trecho": ":math:`(\\tau, \\zeta) = (2/b,\\; b / (2\\sqrt{k}))` when both inputs are in standard format (preserving"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "pilz-limites-rotacionais-e-blend",
+  "prompt": "Estou configurando o Pilz Industrial Motion Planner no MoveIt 2 com estes cartesian_limits: max_trans_vel: 0.8, max_trans_acc: 2.0, max_trans_dec: -4.0, max_rot_vel: 1.2. Depois vou enviar uma MotionSequenceRequest com dois objetivos consecutivos distantes 0.20 m entre si, com blend_radius de 0.12 m no primeiro e 0.10 m no segundo. Responda com: aceleracao_rotacional (valor em rad/s² que o planejador usa); desaceleracao_rotacional_modulo (módulo, em rad/s²); combinacao_de_blend_valida (true ou false).",
+  "gabarito": {
+   "aceleracao_rotacional": 3,
+   "desaceleracao_rotacional_modulo": 6,
+   "combinacao_de_blend_valida": false
+  },
+  "evidencias": [
+   {
+    "arquivo": "moveit2_tutorials/doc/how_to_guides/pilz_industrial_motion_planner/pilz_industrial_motion_planner.rst",
+    "linha": 63,
+    "trecho": "calculated as ``max_trans_acc / max_trans_vel * max_rot_vel``"
+   },
+   {
+    "arquivo": "moveit2_tutorials/doc/how_to_guides/pilz_industrial_motion_planner/pilz_industrial_motion_planner.rst",
+    "linha": 64,
+    "trecho": "(and for deceleration accordingly)."
+   },
+   {
+    "arquivo": "moveit2_tutorials/doc/how_to_guides/pilz_industrial_motion_planner/pilz_industrial_motion_planner.rst",
+    "linha": 444,
+    "trecho": "``blend_radius``\\ (i) + ``blend_radius``\\ (i+1) has to be smaller"
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "ros2-domain-id-portas-linux",
+  "prompt": "Em um computador Linux com a faixa de portas efêmeras padrão, vou rodar muitos processos ROS 2 com ROS_DOMAIN_ID=101 (um participante DDS por processo, portas calculadas pelo padrão DDS usado no ROS 2). Responda com: primeira_porta_unicast_do_10o_processo (a menor das duas portas unicast do décimo processo, isto é, participante de índice 9); max_processos_antes_das_efemeras (número máximo de processos sem invadir a faixa efêmera).",
+  "gabarito": {
+   "primeira_porta_unicast_do_10o_processo": 32678,
+   "max_processos_antes_das_efemeras": 54
+  },
+  "evidencias": [
+   {
+    "arquivo": "ros2_documentation/source/ROS-Framework/nodes/About-Domain-ID.rst",
+    "linha": 105,
+    "trecho": "- The zero'th ROS 2 process on the computer will connect to ports 32650, 32651, 32660, and 32661."
+   },
+   {
+    "arquivo": "ros2_documentation/source/ROS-Framework/nodes/About-Domain-ID.rst",
+    "linha": 106,
+    "trecho": "- The first ROS 2 process on the computer will connect to ports 32650, 32651, 32662, and 32663."
+   },
+   {
+    "arquivo": "ros2_documentation/source/ROS-Framework/nodes/About-Domain-ID.rst",
+    "linha": 110,
+    "trecho": "Thus the maximum number of processes that should be created when using domain ID 101 on Linux is 54."
+   }
+  ],
+  "reservado": false
+ },
+ {
+  "id": "pinocchio-porte-3-para-4",
+  "prompt": "Estou portando código do Pinocchio 3 para o Pinocchio 4. Responda com o identificador exato de cada substituto: substituto_previousframe (nome do membro que substitui FrameTpl::previousFrame, sem o prefixo da classe); macro_colisao (macro que substitui PINOCCHIO_WITH_HPP_FCL); funcao_mjcf_root_joint (nome da função Python que substitui a chamada buildModelFromMJCF(filename, root_joint, root_joint_name) quando quero apenas o modelo com root joint, sem as constraints legadas).",
+  "gabarito": {
+   "substituto_previousframe": "parentFrame",
+   "macro_colisao": "PINOCCHIO_WITH_COLLISION",
+   "funcao_mjcf_root_joint": "buildModelFromMJCFAndRootJoint"
+  },
+  "evidencias": [
+   {
+    "arquivo": "pinocchio/doc/_porting/porting-3-to-4.md",
+    "linha": 18,
+    "trecho": "- Replace `FrameTpl::previousFrame` by `FrameTpl::parentFrame`"
+   },
+   {
+    "arquivo": "pinocchio/doc/_porting/porting-3-to-4.md",
+    "linha": 37,
+    "trecho": "- Deprecate `PINOCCHIO_WITH_HPP_FCL` replaced by `PINOCCHIO_WITH_COLLISION`"
+   },
+   {
+    "arquivo": "pinocchio/doc/_porting/porting-3-to-4.md",
+    "linha": 88,
+    "trecho": "- Deprecate `buildModelFromMJCF(filename, root_joint, root_joint_name)` replaced by `buildModelFromMJCFAndRootJoint` and `buildModelAndLegacyConstraintsFromMJCF`"
+   }
+  ],
+  "reservado": true
+ }
+]

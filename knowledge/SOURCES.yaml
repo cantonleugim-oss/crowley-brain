@@ -1,0 +1,663 @@
+[
+ {
+  "dominio": "claude-code",
+  "repo": "obra/superpowers",
+  "dir": ".cache/src/superpowers",
+  "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "licenca": "MIT",
+  "uso": "trecho",
+  "caminhos": [
+   "/skills/**/*.md",
+   "/docs/*.md"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "claude-code",
+  "repo": "langchain-ai/docs",
+  "dir": ".cache/src/docs",
+  "commit": "817a6079db0af50a14e1bfb988c309c11f945fd3",
+  "licenca": "MIT",
+  "uso": "trecho",
+  "caminhos": [
+   "/src/oss/langgraph/**/*.mdx",
+   "/src/oss/langgraph/**/*.md"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "claude-code",
+  "repo": "anthropics/claude-agent-sdk-python",
+  "dir": ".cache/src/claude-agent-sdk-python",
+  "commit": "6194733ee06e0a032d1c34afaafe0363d23aeb1e",
+  "licenca": "MIT",
+  "uso": "trecho",
+  "caminhos": [
+   "/examples/**/*.py",
+   "/*.md",
+   "/src/claude_agent_sdk/types.py"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "claude-code",
+  "repo": "modelcontextprotocol/modelcontextprotocol",
+  "dir": ".cache/src/modelcontextprotocol",
+  "commit": "b01915d4bbce59b39f65a36a89282f40e72921a4",
+  "licenca": "ver LICENSE",
+  "uso": "trecho",
+  "caminhos": [
+   "/docs/specification/**/*.mdx",
+   "/docs/docs/**/*.mdx"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "claude-code",
+  "repo": "humanlayer/12-factor-agents",
+  "dir": ".cache/src/12-factor-agents",
+  "commit": "d20c728368bf9c189d6d7aab704744decb6ec0cc",
+  "licenca": "Apache-2.0 (código), CC-BY-SA-4.0 (texto)",
+  "uso": "conceito",
+  "caminhos": [
+   "/content/*.md"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "dev-ia",
+  "repo": "anthropics/claude-cookbooks",
+  "dir": ".cache/src/claude-cookbooks",
+  "commit": "6456e20168a6041444f863c702f8b742497b27a1",
+  "licenca": "MIT",
+  "uso": "trecho",
+  "caminhos": [
+   "/**/README.md",
+   "/patterns/**/*.ipynb",
+   "/tool_use/**/*.ipynb",
+   "/misc/**/*.ipynb",
+   "/capabilities/**/*.ipynb"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "dev-ia",
+  "repo": "promptfoo/promptfoo",
+  "dir": ".cache/src/promptfoo",
+  "commit": "bf22ee9a08e8c25be5e89d33b63a2e9792b49918",
+  "licenca": "MIT",
+  "uso": "trecho",
+  "caminhos": [
+   "/site/docs/**/*.md"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "cad-fea",
+  "repo": "mozman/ezdxf",
+  "dir": ".cache/src/ezdxf",
+  "commit": "74f590eb5fe091d38dbf1a41dff041a3147770e2",
+  "licenca": "MIT",
+  "uso": "trecho",
+  "caminhos": [
+   "/docs/"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "cad-fea",
+  "repo": "build123d/build123d",
+  "dir": ".cache/src/build123d",
+  "commit": "a57e0e9de57b6760ffa71b47b57fbf4bb48a6002",
+  "licenca": "Apache-2.0",
+  "uso": "trecho",
+  "caminhos": [
+   "/docs/"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "cad-fea",
+  "repo": "BelfrySCAD/BOSL2",
+  "dir": ".cache/src/bosl2",
+  "commit": "e3d33174a6c971cccd78fd3d7913c18387b89a43",
+  "licenca": "BSD-2-Clause",
+  "uso": "trecho",
+  "caminhos": [
+   "/tutorials/*.md",
+   "/*.md"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "cad-fea",
+  "repo": "OrcaSlicer/OrcaSlicer_WIKI",
+  "dir": ".cache/src/orcaslicer_wiki",
+  "commit": "f34cc6b689149e6e10de916561768c7ea96968a4",
+  "licenca": "sem licença declarada",
+  "uso": "conceito",
+  "caminhos": [
+   "/**/*.md"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "saas",
+  "repo": "supabase/supabase",
+  "dir": ".cache/src/supabase",
+  "commit": "18c714d4d54b7b7a6ac77217a416e4643945b880",
+  "licenca": "Apache-2.0",
+  "uso": "trecho",
+  "caminhos": [
+   "/apps/docs/content/guides/auth/**/*.mdx",
+   "/apps/docs/content/guides/database/**/*.mdx",
+   "/apps/docs/content/guides/deployment/**/*.mdx",
+   "/apps/docs/content/guides/queues/**/*.mdx"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "saas",
+  "repo": "donnemartin/system-design-primer",
+  "dir": ".cache/src/system-design-primer",
+  "commit": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+  "licenca": "CC-BY-4.0",
+  "uso": "trecho",
+  "caminhos": [
+   "/README.md",
+   "/solutions/system_design/**/README.md"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "saas",
+  "repo": "OWASP/CheatSheetSeries",
+  "dir": ".cache/src/cheatsheetseries",
+  "commit": "0be0d90458d2123686a0087c728c71474ba30a7e",
+  "licenca": "CC-BY-SA-4.0",
+  "uso": "conceito",
+  "caminhos": [
+   "/cheatsheets/*.md"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "calculo",
+  "repo": "scipy/scipy",
+  "dir": ".cache/src/scipy",
+  "commit": "c8c136b1b166a24080e1e5fa9880344b19c4d67b",
+  "licenca": "BSD-3-Clause",
+  "uso": "trecho",
+  "caminhos": [
+   "/doc/source/tutorial/**/*.rst",
+   "/doc/source/tutorial/**/*.md",
+   "/scipy/integrate/_ivp/*.py",
+   "/scipy/optimize/_root_scalar.py"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "calculo",
+  "repo": "sympy/sympy",
+  "dir": ".cache/src/sympy",
+  "commit": "69d083155e531b0034db2733f41cd7b486a8928b",
+  "licenca": "BSD-3-Clause",
+  "uso": "trecho",
+  "caminhos": [
+   "/doc/src/tutorials/**/*.rst",
+   "/doc/src/guides/**/*.rst",
+   "/doc/src/guides/**/*.md",
+   "/doc/src/explanation/**/*.rst",
+   "/doc/src/explanation/**/*.md"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "calculo",
+  "repo": "hgrecco/pint",
+  "dir": ".cache/src/pint",
+  "commit": "bbbb2451b8ffc5d65f6a1ae90f5e2b7ca7aa2703",
+  "licenca": "BSD-3-Clause",
+  "uso": "trecho",
+  "caminhos": [
+   "/docs/**/*.rst",
+   "/docs/**/*.md",
+   "/docs/**/*.ipynb"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "calculo",
+  "repo": "lmfit/uncertainties",
+  "dir": ".cache/src/uncertainties",
+  "commit": "defa7500b8d7f17b1fd5de29506e3cc56aa31aa9",
+  "licenca": "BSD-3-Clause",
+  "uso": "trecho",
+  "caminhos": [
+   "/doc/*.rst"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "sap",
+  "repo": "SAP-samples/abap-cheat-sheets",
+  "dir": ".cache/src/abap-cheat-sheets",
+  "commit": "b788ac7aba759c262465b6d41ada4cf3c1e8994d",
+  "licenca": "Apache-2.0",
+  "uso": "trecho",
+  "caminhos": [
+   "/*.md"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "sap",
+  "repo": "SAP/styleguides",
+  "dir": ".cache/src/styleguides",
+  "commit": "42dee68d96f2724e6a7f9829a65ea1d080074f98",
+  "licenca": "CC-BY-3.0",
+  "uso": "trecho",
+  "caminhos": [
+   "/clean-abap/CleanABAP.md",
+   "/clean-abap/sub-sections/*.md",
+   "/abap-code-review/*.md"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "sap",
+  "repo": "capire/docs",
+  "dir": ".cache/src/capire",
+  "commit": "892e344311df5f71cd82c302ee179d4e60f6c609",
+  "licenca": "Apache-2.0",
+  "uso": "trecho",
+  "caminhos": [
+   "/guides/**/*.md",
+   "/node.js/**/*.md",
+   "/cds/**/*.md",
+   "/java/**/*.md"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "fiscal-br",
+  "repo": "akretion/nfelib",
+  "dir": ".cache/src/nfelib",
+  "commit": "c157e4bd4396ac3a5068a41150448c6003cdc860",
+  "licenca": "MIT",
+  "uso": "trecho",
+  "caminhos": [
+   "/README.md",
+   "/MIT-LICENSE",
+   "/nfelib/nfe/**/*.py",
+   "/nfelib/nfse/**/*.py",
+   "/nfelib/utils/**/*.py",
+   "/tests/**/*.py"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "fiscal-br",
+  "repo": "nfephp-org/sped-nfe",
+  "dir": ".cache/src/sped-nfe",
+  "commit": "390b142e70b78abf70918ae03d19a0fdf9dc0b49",
+  "licenca": "MIT, LGPL-3.0 ou GPL-3.0",
+  "uso": "trecho",
+  "caminhos": [
+   "/docs/**/*.md",
+   "/README.md"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "fiscal-br",
+  "repo": "OCA/l10n-brazil",
+  "dir": ".cache/src/l10n-brazil",
+  "commit": "f3c390044b8d202d1df1087b5f29aa67d6274bcf",
+  "licenca": "AGPL-3.0",
+  "uso": "conceito",
+  "caminhos": [
+   "/l10n_br_fiscal/README.rst",
+   "/l10n_br_*/readme/*.md",
+   "/l10n_br_*/README.rst"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "aeroespacial",
+  "repo": "RocketPy-Team/RocketPy",
+  "dir": ".cache/src/rocketpy",
+  "commit": "77bdb6eb8585759afa68c336e22d6e64117e8cf0",
+  "licenca": "MIT",
+  "uso": "trecho",
+  "caminhos": [
+   "/docs/**/*.rst"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "aeroespacial",
+  "repo": "nasa/cea",
+  "dir": ".cache/src/cea",
+  "commit": "7640d8fc756a503db60090ede94a7079209ce305",
+  "licenca": "Apache-2.0",
+  "uso": "trecho",
+  "caminhos": [
+   "/README.md",
+   "/docs/**/*.rst",
+   "/docs/**/*.md",
+   "/source/bind/python/**/*.py"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "aeroespacial",
+  "repo": "OpenMDAO/dymos",
+  "dir": ".cache/src/dymos",
+  "commit": "daeee14c451694fc29f0f510457e2d5eac967efc",
+  "licenca": "Apache-2.0",
+  "uso": "trecho",
+  "caminhos": [
+   "/docs/**/*.md",
+   "/docs/**/*.ipynb",
+   "/joss/**/*.md"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "aeroespacial",
+  "repo": "AVSLab/basilisk",
+  "dir": ".cache/src/basilisk",
+  "commit": "6fb01979c5d7749a5450de6a9b56933e6c67ab3d",
+  "licenca": "ISC",
+  "uso": "trecho",
+  "caminhos": [
+   "/docs/source/**/*.rst",
+   "/src/simulation/**/*.rst"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "aeroespacial",
+  "repo": "CoolProp/CoolProp",
+  "dir": ".cache/src/coolprop",
+  "commit": "baea174106fc9c046da2f4c6ca4f435f261f7c45",
+  "licenca": "MIT",
+  "uso": "trecho",
+  "caminhos": [
+   "/Web/**/*.rst"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "aeroespacial",
+  "repo": "python-control/python-control",
+  "dir": ".cache/src/python-control",
+  "commit": "bfe9380eedcfbc6e57c0a7117e77e633575e3a18",
+  "licenca": "BSD-3-Clause",
+  "uso": "trecho",
+  "caminhos": [
+   "/doc/*.rst"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "robotica-eletrica-mecanica",
+  "repo": "ros2/ros2_documentation",
+  "dir": ".cache/src/ros2_documentation",
+  "commit": "1827f22f463f2e0265e586f1b62aa2d357817e4b",
+  "licenca": "CC-BY-4.0",
+  "uso": "trecho",
+  "caminhos": [
+   "/source/ROS-Framework/**/*.rst",
+   "/source/Get-Started/**/*.rst",
+   "/source/Developer-Tools/**/*.rst"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "robotica-eletrica-mecanica",
+  "repo": "moveit/moveit2_tutorials",
+  "dir": ".cache/src/moveit2_tutorials",
+  "commit": "28b2499216bc4707ffd39d389d0a242ae3a61bdc",
+  "licenca": "BSD-3-Clause",
+  "uso": "trecho",
+  "caminhos": [
+   "/doc/**/*.rst"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "robotica-eletrica-mecanica",
+  "repo": "google-deepmind/mujoco",
+  "dir": ".cache/src/mujoco",
+  "commit": "7cc70c801112f1403d0f6bf2c833f93d506524c7",
+  "licenca": "Apache-2.0",
+  "uso": "trecho",
+  "caminhos": [
+   "/doc/*.rst",
+   "/doc/programming/*.rst"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "robotica-eletrica-mecanica",
+  "repo": "stack-of-tasks/pinocchio",
+  "dir": ".cache/src/pinocchio",
+  "commit": "80621ed3260e4c3d86b33bd366139c547a7b9fd1",
+  "licenca": "BSD-2-Clause",
+  "uso": "trecho",
+  "caminhos": [
+   "/doc/**/*.md"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "robotica-eletrica-mecanica",
+  "repo": "PySpice-org/PySpice",
+  "dir": ".cache/src/pyspice",
+  "commit": "fe08718d5a1a9af94576b5aef1fa81910f09b037",
+  "licenca": "GPL-3.0",
+  "uso": "conceito",
+  "caminhos": [
+   "/doc/sphinx/source/**/*.rst",
+   "/examples/**/*.py"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "ciencias",
+  "repo": "rdkit/rdkit",
+  "dir": ".cache/src/rdkit",
+  "commit": "a1fef4de7b288ac50d37ea9acab93ce976681c39",
+  "licenca": "BSD-3-Clause",
+  "uso": "trecho",
+  "caminhos": [
+   "/Docs/Book/*.md",
+   "/Docs/Book/*.rst"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "ciencias",
+  "repo": "Cantera/cantera",
+  "dir": ".cache/src/cantera",
+  "commit": "7473f0364d7f76d719dd130a197f6de47ae4dbbf",
+  "licenca": "BSD-3-Clause",
+  "uso": "trecho",
+  "caminhos": [
+   "/doc/sphinx/**/*.md",
+   "/doc/sphinx/**/*.rst"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "ciencias",
+  "repo": "openmm/openmm",
+  "dir": ".cache/src/openmm",
+  "commit": "08dbd565f07016cd52329d76dba63c5444b2cae0",
+  "licenca": "MIT e LGPL",
+  "uso": "trecho",
+  "caminhos": [
+   "/docs-source/usersguide/**/*.rst",
+   "/docs-source/usersguide/*.rst"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "ciencias",
+  "repo": "Qiskit/documentation",
+  "dir": ".cache/src/documentation",
+  "commit": "6fb5427fb15d41f71282243cab5a8b3db306c50b",
+  "licenca": "Apache-2.0 (código), CC-BY-SA-4.0 (texto)",
+  "uso": "conceito",
+  "caminhos": [
+   "/docs/guides/*.mdx",
+   "/docs/guides/*.ipynb"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "ciencias",
+  "repo": "PennyLaneAI/pennylane",
+  "dir": ".cache/src/pennylane",
+  "commit": "54007322a6f2a287f654e56800922fabe826ddb1",
+  "licenca": "Apache-2.0",
+  "uso": "trecho",
+  "caminhos": [
+   "/doc/introduction/*.rst",
+   "/doc/development/*.rst",
+   "/doc/releases/changelog-0.4*.md"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "ciencias",
+  "repo": "quantumlib/Cirq",
+  "dir": ".cache/src/cirq",
+  "commit": "c4962083ae3bf0a360de4c30ccbbd12499da8d21",
+  "licenca": "Apache-2.0",
+  "uso": "trecho",
+  "caminhos": [
+   "/docs/**/*.md",
+   "/docs/**/*.ipynb"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "sap",
+  "repo": "SAP-docs/btp-cloud-platform",
+  "dir": ".cache/src/btp-cloud-platform",
+  "commit": "418bcbff91cdf0bd43c1e05354facda3106dfff5",
+  "licenca": "CC-BY-4.0",
+  "uso": "trecho",
+  "caminhos": [
+   "/docs/**/*.md"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "sap",
+  "repo": "SAP-samples/cap-sflight",
+  "dir": ".cache/src/cap-sflight",
+  "commit": "91ebcaec1532f55a3a11fbe2515fc188165a30e2",
+  "licenca": "Apache-2.0",
+  "uso": "trecho",
+  "caminhos": [
+   "/README.md",
+   "/db/**/*.cds",
+   "/srv/**/*.cds",
+   "/srv/**/*.js",
+   "/srv/**/*.ts",
+   "/app/**/*.cds"
+  ],
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "fiscal-br",
+  "repo": "lc-214-2025",
+  "url": "https://www2.camara.leg.br/legin/fed/leicom/2025/leicomplementar-214-16-janeiro-2025-796905-normaatualizada-pl.html",
+  "dir": ".cache/src/web-lc-214-2025",
+  "commit": "sha256:1823ae7c9eca7111c75f0b6a2af3485080c844fe7e25399cd6dd75ea5b92bcea",
+  "licenca": "texto oficial (Lei 9.610/1998, art. 8º)",
+  "uso": "trecho",
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "fiscal-br",
+  "repo": "lc-227-2026",
+  "url": "https://www2.camara.leg.br/legin/fed/leicom/2026/leicomplementar-227-13-janeiro-2026-798657-normaatualizada-pl.html",
+  "dir": ".cache/src/web-lc-227-2026",
+  "commit": "sha256:50cd763ad092e7635dad5d888f254cd41f1684f91b1fecaffbb279db29c72d8a",
+  "licenca": "texto oficial (Lei 9.610/1998, art. 8º)",
+  "uso": "trecho",
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "fiscal-br",
+  "repo": "ec-132-2023",
+  "url": "https://www2.camara.leg.br/legin/fed/emecon/2023/emendaconstitucional-132-20-dezembro-2023-795084-publicacaooriginal-170513-pl.html",
+  "dir": ".cache/src/web-ec-132-2023",
+  "commit": "sha256:23eff5575c4cedc997cccfcab34995c10a6dd65b3ee8cab9ad7905d8f8484739",
+  "licenca": "texto oficial (Lei 9.610/1998, art. 8º)",
+  "uso": "trecho",
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ },
+ {
+  "dominio": "fiscal-br",
+  "repo": "nt-2025-002-nfe-v1-61",
+  "url": "https://cgibs.gov.br/upload/arquivos/202612/18063654-acesse-a-nt-2025-002-v1-61-rtc-nf-e-ibs-cbs-is-atc-16-cgibs-e-rfb-1.pdf",
+  "dir": ".cache/src/web-nt-2025-002-nfe-v1-61",
+  "commit": "sha256:acb4931cadff79aaf770efda692682a448e83550e1a997e3327056f74646c1ca",
+  "licenca": "texto oficial (Lei 9.610/1998, art. 8º)",
+  "uso": "trecho",
+  "cadencia": "semanal",
+  "consultado": "2026-12-31"
+ }
+]

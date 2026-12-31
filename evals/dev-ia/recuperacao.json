@@ -1,0 +1,75 @@
+[
+ {
+  "pergunta": "Por quanto tempo o promptfoo mantém respostas em cache e como mudo esse prazo?",
+  "consulta": "promptfoo cache TTL env var",
+  "arquivos": [
+   "promptfoo/site/docs/configuration/caching.md",
+   "promptfoo/site/docs/usage/node-api-quick-reference.md",
+   "promptfoo/site/docs/usage/node-api-reference.md"
+  ]
+ },
+ {
+  "pergunta": "Qual código de saída o eval retorna quando há testes falhando, e como troco esse código no CI?",
+  "consulta": "eval exit code on failed tests override",
+  "arquivos": [
+   "promptfoo/site/docs/usage/command-line.md"
+  ]
+ },
+ {
+  "pergunta": "Como enviar muitas requisições assíncronas ao Claude pagando menos e depois recuperar os resultados?",
+  "consulta": "Claude async bulk requests 50% cheaper",
+  "arquivos": [
+   "claude-cookbooks/misc/batch_processing.ipynb"
+  ]
+ },
+ {
+  "pergunta": "Como criar workspaces e auditar chaves de API da organização por código?",
+  "consulta": "admin API workspaces list api keys",
+  "arquivos": [
+   "claude-cookbooks/misc/admin_api.ipynb"
+  ]
+ },
+ {
+  "pergunta": "Como deixar o Claude chamar minhas ferramentas de dentro da execução de código para reduzir idas e voltas e tokens?",
+  "consulta": "allowed_callers code execution tool calls",
+  "arquivos": [
+   "claude-cookbooks/tool_use/programmatic_tool_calling_ptc.ipynb"
+  ]
+ },
+ {
+  "pergunta": "Como escalar um agente para milhares de ferramentas sem colocar todas as definições no contexto?",
+  "consulta": "dynamic tool discovery defer_loading tool_reference",
+  "arquivos": [
+   "claude-cookbooks/tool_use/tool_search_with_embeddings.ipynb",
+   "claude-cookbooks/tool_use/tool_search_alternate_approaches.ipynb"
+  ]
+ },
+ {
+  "pergunta": "Como melhorar a recuperação em RAG acrescentando a cada chunk o contexto do documento antes de gerar o embedding?",
+  "consulta": "add document context to chunks before embedding",
+  "arquivos": [
+   "claude-cookbooks/capabilities/contextual-embeddings/guide.ipynb"
+  ]
+ },
+ {
+  "pergunta": "Como fazer o Claude apontar os trechos exatos dos documentos que sustentam a resposta?",
+  "consulta": "Claude cite source passages from documents",
+  "arquivos": [
+   "claude-cookbooks/misc/using_citations.ipynb"
+  ]
+ },
+ {
+  "pergunta": "Como reduzir o tempo até o primeiro token aquecendo o cache enquanto o usuário ainda está digitando?",
+  "consulta": "warm prompt cache while user is typing TTFT",
+  "arquivos": [
+   "claude-cookbooks/misc/speculative_prompt_caching.ipynb"
+  ]
+ },
+ {
+  "pergunta": "Como comparar várias saídas lado a lado e deixar um modelo escolher a melhor no promptfoo?",
+  "consulta": "LLM judge pick winner across outputs",
+  "arquivos": [
+   "promptfoo/site/docs/configuration/expected-outputs/model-graded/select-best.md"
+  ]
+ }
+]
