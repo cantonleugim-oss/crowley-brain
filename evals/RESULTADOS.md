@@ -21,10 +21,10 @@
 
 | Critério | Resultado |
 |---|---|
-| Custo fixo até +5% | atingido na medição da versão 1.0.1: +4,6% (65.107 tokens) |
+| Custo fixo até +5% | atingido, no limite: +4,9% (65.283 tokens) |
 | Recuperação de 80% por domínio | atingido: 90% a 100%. Em `fiscal-br` a medida é fraca, porque cada lei é um arquivo só |
 | Acerto igual ou maior em todos | atingido na segunda rodada |
-| Sem aumento de tokens de entrada | **não atingido** em nenhum domínio. O custo por caso caiu em oito dos dez |
+| Sem aumento de tokens de entrada | **não atingido** em nenhum domínio. A média subiu 41%; o custo por caso caiu 16% na média, em sete dos dez |
 | Índice em até 60 s sem rede | atingido: 11 a 22 s |
 
 ## Leitura honesta

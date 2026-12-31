@@ -1,7 +1,7 @@
 # STATE: crowley-brain
 
-**Fase atual:** 2 em 2026-12-31 (adiantada): gerador de prompts, `/crowley` executor, regras globais e busca local prontos. Falta o esqueleto de marketplace.
-**Próximo passo:** fase 1 da onda 1 (casos, gabaritos, `evals/ACEITE.md`).
+**Fase atual:** ondas 1, 2 e 3 concluídas em 2026-12-31. Falta o usuário mesclar o pull request das ondas (ativa a vigia semanal) e testar a nuvem.
+**Próximo passo:** a cada aviso "Fontes para atualizar", seguir a seção Atualização.
 
 O inventário do PC fica fora deste repositório, por ser público.
 
@@ -46,22 +46,29 @@ Leitura: 3 casos não provam ganho. O baseline com web já acerta quase tudo; os
 Tokens subiram em 2 dos 3 casos (uma repetição de 205 mil puxa o cad-tracejado): limitar respostas e número de buscas antes da fase 5.
 O "depois" rodou com as 8 notas, antes de a defeituosa sair.
 
-## Plano enxuto
+## Onde está cada coisa
 
-Consumo da assinatura, em US$ equivalentes de API; não é cobrança. Teto: 80.
+- Aqui: notas, `SOURCES.yaml`, busca, evals (`evals/RESULTADOS.md`), skill da nuvem, vigia semanal.
+- Só no Predator, pasta `privado` ao lado deste repositório: `/crowley`, regras globais, agentes, 10 plugins, `atualizar.ps1`.
+- Política de versão: subir `VERSAO` em `gerar_plugins.py` a cada mudança; sem isso o plugin não atualiza.
 
-| Item | Antes | Agora |
-|---|---|---|
-| Notas por domínio | 30 | 10 |
-| Casos de eval por domínio (3 repetições) | 8 | 4 |
-| Por domínio | 16 a 20 | 6 a 7 (3 a 4 **não medidos**) |
-| Dez domínios e esqueleto | 170 a 215 | 70 a 80 |
-| Atualização semanal | modelo a cada mudança | GitHub Actions sem modelo; notas só sob pedido |
-| Dois casos de aceite (seção 11) | incluídos | só sob pedido, fora do teto |
+## Atualização
+
+1. Apagar de `.cache/src` a pasta das fontes do aviso, limpar o `commit` delas em `SOURCES.yaml`, rodar `scripts/fontes.py`; leis e notas técnicas: `.venv` com `scripts/fontes_web.py`.
+2. Rever as notas que citam os arquivos alterados: `scripts/destilar.py`.
+3. `scripts/buscar.py indexar`, `evals/recuperacao.py`, `evals/rodar.py depois <domínio>`.
+4. Pull request; a mescla é do usuário.
+
+## Descartes e limites
+
+- Fontes descartadas: `abap-atc-cr-cv-s4hc` (sem documentação aproveitável) e `abap-platform-refscen-flight` (o ramo padrão só tem README).
+- Não incluídas por escopo reduzido: LangGraph código, crewAI, FreeCAD, CalculiX, OpenFOAM, SU2, GMAT, Orekit, KiCad (documentação arquivada), PySCF, Qiskit código, ERPNext, Odoo, OFBiz, sped-efd.
+- O Planalto recusou download automático; as leis vêm da Câmara dos Deputados.
+- SAP funcional não tem fonte aberta: a skill manda consultar help.sap.com. Potência, instalações e elementos de máquinas idem, com catálogos.
+- Hook `Stop` não foi criado: os portões ficam no CLAUDE.md global e no `/crowley`.
+- Casos de aceite do foguete e do concorrente do SAP não foram executados.
 
 ## Pendências
 
-- Usuário: mesclar o pull request do gerador e testar uma sessão real na nuvem.
-- Atualizar `references/predator.md` da skill sempre que um domínio ganhar agente ou base.
-- Corrigir as 2 notas com ressalva (`ezdxf-blocos-explode-virtual`, `build123d-api-projecao-e-cores-depreciadas`) e a que está em `_pendentes`.
-- `knowledge/SOURCES.yaml` ainda não existe; o piloto usa `knowledge/fontes-indice.json`.
+- 6 notas em `knowledge/_pendentes`, reprovadas na revisão; fora do índice.
+- SaaS: 94%, com erro ainda aberto em um caso.
