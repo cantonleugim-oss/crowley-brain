@@ -1,0 +1,248 @@
+[
+ {
+  "caso": "mujoco-solmix-solref-combinado",
+  "rep": 0,
+  "acerto": 0.3333333333333333,
+  "campos": {
+   "timeconst_padrao": true,
+   "timeconst_series": false,
+   "dampratio_series": false
+  },
+  "resposta": {
+   "timeconst_padrao": 0.03,
+   "timeconst_series": 0.0556,
+   "dampratio_series": 0.805
+  },
+  "seg": 65.9,
+  "turnos": 9,
+  "usd": 0.1808281,
+  "tok_entrada": 96496,
+  "tok_saida": 3794,
+  "erro": null
+ },
+ {
+  "caso": "pilz-limites-rotacionais-e-blend",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "aceleracao_rotacional": true,
+   "desaceleracao_rotacional_modulo": true,
+   "combinacao_de_blend_valida": true
+  },
+  "resposta": {
+   "aceleracao_rotacional": 3.0,
+   "desaceleracao_rotacional_modulo": 6.0,
+   "combinacao_de_blend_valida": false
+  },
+  "seg": 27.9,
+  "turnos": 6,
+  "usd": 0.09049090000000001,
+  "tok_entrada": 33721,
+  "tok_saida": 2469,
+  "erro": null
+ },
+ {
+  "caso": "ros2-domain-id-portas-linux",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "primeira_porta_unicast_do_10o_processo": true,
+   "max_processos_antes_das_efemeras": true
+  },
+  "resposta": {
+   "primeira_porta_unicast_do_10o_processo": 32678,
+   "max_processos_antes_das_efemeras": 54
+  },
+  "seg": 8.4,
+  "turnos": 1,
+  "usd": 0.0238075,
+  "tok_entrada": 8679,
+  "tok_saida": 647,
+  "erro": null
+ },
+ {
+  "caso": "pinocchio-porte-3-para-4",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "substituto_previousframe": true,
+   "macro_colisao": true,
+   "funcao_mjcf_root_joint": true
+  },
+  "resposta": {
+   "substituto_previousframe": "parentFrame",
+   "macro_colisao": "PINOCCHIO_WITH_COLLISION",
+   "funcao_mjcf_root_joint": "buildModelFromMJCFAndRootJoint"
+  },
+  "seg": 25.2,
+  "turnos": 3,
+  "usd": 0.0517993,
+  "tok_entrada": 29022,
+  "tok_saida": 1097,
+  "erro": null
+ },
+ {
+  "caso": "mujoco-solmix-solref-combinado",
+  "rep": 1,
+  "acerto": 0.3333333333333333,
+  "campos": {
+   "timeconst_padrao": true,
+   "timeconst_series": false,
+   "dampratio_series": false
+  },
+  "resposta": {
+   "timeconst_padrao": 0.03,
+   "timeconst_series": 0.06,
+   "dampratio_series": 0.7454
+  },
+  "seg": 96.9,
+  "turnos": 9,
+  "usd": 0.1924576,
+  "tok_entrada": 113168,
+  "tok_saida": 4600,
+  "erro": null
+ },
+ {
+  "caso": "pilz-limites-rotacionais-e-blend",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "aceleracao_rotacional": true,
+   "desaceleracao_rotacional_modulo": true,
+   "combinacao_de_blend_valida": true
+  },
+  "resposta": {
+   "aceleracao_rotacional": 3.0,
+   "desaceleracao_rotacional_modulo": 6.0,
+   "combinacao_de_blend_valida": false
+  },
+  "seg": 23.6,
+  "turnos": 1,
+  "usd": 0.022337299999999997,
+  "tok_entrada": 8747,
+  "tok_saida": 1174,
+  "erro": null
+ },
+ {
+  "caso": "ros2-domain-id-portas-linux",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "primeira_porta_unicast_do_10o_processo": true,
+   "max_processos_antes_das_efemeras": true
+  },
+  "resposta": {
+   "primeira_porta_unicast_do_10o_processo": 32678,
+   "max_processos_antes_das_efemeras": 54
+  },
+  "seg": 21.4,
+  "turnos": 1,
+  "usd": 0.018730500000000004,
+  "tok_entrada": 8679,
+  "tok_saida": 814,
+  "erro": null
+ },
+ {
+  "caso": "pinocchio-porte-3-para-4",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "substituto_previousframe": true,
+   "macro_colisao": true,
+   "funcao_mjcf_root_joint": true
+  },
+  "resposta": {
+   "substituto_previousframe": "parentFrame",
+   "macro_colisao": "PINOCCHIO_WITH_COLLISION",
+   "funcao_mjcf_root_joint": "buildModelFromMJCFAndRootJoint"
+  },
+  "seg": 47.1,
+  "turnos": 2,
+  "usd": 0.0299401,
+  "tok_entrada": 18412,
+  "tok_saida": 816,
+  "erro": null
+ },
+ {
+  "caso": "mujoco-solmix-solref-combinado",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "timeconst_padrao": true,
+   "timeconst_series": true,
+   "dampratio_series": true
+  },
+  "resposta": {
+   "timeconst_padrao": 0.03,
+   "timeconst_series": 0.0316,
+   "dampratio_series": 1
+  },
+  "seg": 70.9,
+  "turnos": 7,
+  "usd": 0.1102733,
+  "tok_entrada": 59800,
+  "tok_saida": 2675,
+  "erro": null
+ },
+ {
+  "caso": "pilz-limites-rotacionais-e-blend",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "aceleracao_rotacional": true,
+   "desaceleracao_rotacional_modulo": true,
+   "combinacao_de_blend_valida": true
+  },
+  "resposta": {
+   "aceleracao_rotacional": 3.0,
+   "desaceleracao_rotacional_modulo": 6.0,
+   "combinacao_de_blend_valida": false
+  },
+  "seg": 38.2,
+  "turnos": 3,
+  "usd": 0.0563233,
+  "tok_entrada": 30683,
+  "tok_saida": 1916,
+  "erro": null
+ },
+ {
+  "caso": "ros2-domain-id-portas-linux",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "primeira_porta_unicast_do_10o_processo": true,
+   "max_processos_antes_das_efemeras": true
+  },
+  "resposta": {
+   "primeira_porta_unicast_do_10o_processo": 32678,
+   "max_processos_antes_das_efemeras": 54
+  },
+  "seg": 23.8,
+  "turnos": 1,
+  "usd": 0.0166505,
+  "tok_entrada": 8679,
+  "tok_saida": 606,
+  "erro": null
+ },
+ {
+  "caso": "pinocchio-porte-3-para-4",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "substituto_previousframe": true,
+   "macro_colisao": true,
+   "funcao_mjcf_root_joint": true
+  },
+  "resposta": {
+   "substituto_previousframe": "parentFrame",
+   "macro_colisao": "PINOCCHIO_WITH_COLLISION",
+   "funcao_mjcf_root_joint": "buildModelFromMJCFAndRootJoint"
+  },
+  "seg": 41.9,
+  "turnos": 3,
+  "usd": 0.044541899999999995,
+  "tok_entrada": 28851,
+  "tok_saida": 1094,
+  "erro": null
+ }
+]

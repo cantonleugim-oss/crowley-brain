@@ -1,0 +1,254 @@
+[
+ {
+  "caso": "supabase-pgnet-fila-webhooks",
+  "rep": 0,
+  "acerto": 0.6666666666666666,
+  "campos": {
+   "timeout_padrao_ms": false,
+   "tempo_minimo_minutos": true,
+   "retencao_respostas_horas": true
+  },
+  "resposta": {
+   "timeout_padrao_ms": 5000,
+   "tempo_minimo_minutos": 7.5,
+   "retencao_respostas_horas": 6
+  },
+  "seg": 51.1,
+  "turnos": 5,
+  "usd": 0.0764767,
+  "tok_entrada": 42349,
+  "tok_saida": 1546,
+  "erro": null
+ },
+ {
+  "caso": "supabase-auth-http-hook-retry",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "max_retentativas": true,
+   "orcamento_total_segundos": true,
+   "cabecalho_obrigatorio": true
+  },
+  "resposta": {
+   "max_retentativas": 3,
+   "orcamento_total_segundos": 5,
+   "cabecalho_obrigatorio": "retry-after"
+  },
+  "seg": 41.9,
+  "turnos": 3,
+  "usd": 0.047810200000000004,
+  "tok_entrada": 28556,
+  "tok_saida": 778,
+  "erro": null
+ },
+ {
+  "caso": "owasp-hash-senha-parametros",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "argon2_iteracoes": true,
+   "argon2_m_kib": true,
+   "pbkdf2_iteracoes": true
+  },
+  "resposta": {
+   "argon2_iteracoes": 3,
+   "argon2_m_kib": 12288,
+   "pbkdf2_iteracoes": 220000
+  },
+  "seg": 43.1,
+  "turnos": 3,
+  "usd": 0.05302520000000001,
+  "tok_entrada": 29642,
+  "tok_saida": 882,
+  "erro": null
+ },
+ {
+  "caso": "owasp-politica-tamanho-senha",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "minimo_so_senha": true,
+   "minimo_com_mfa": true,
+   "piso_do_limite_maximo": true
+  },
+  "resposta": {
+   "minimo_so_senha": 15,
+   "minimo_com_mfa": 8,
+   "piso_do_limite_maximo": 64
+  },
+  "seg": 41.4,
+  "turnos": 3,
+  "usd": 0.0492534,
+  "tok_entrada": 29021,
+  "tok_saida": 887,
+  "erro": null
+ },
+ {
+  "caso": "supabase-pgnet-fila-webhooks",
+  "rep": 1,
+  "acerto": 0.6666666666666666,
+  "campos": {
+   "timeout_padrao_ms": false,
+   "tempo_minimo_minutos": true,
+   "retencao_respostas_horas": true
+  },
+  "resposta": {
+   "timeout_padrao_ms": 5000,
+   "tempo_minimo_minutos": 7.5,
+   "retencao_respostas_horas": 6
+  },
+  "seg": 53.9,
+  "turnos": 5,
+  "usd": 0.08277480000000001,
+  "tok_entrada": 44452,
+  "tok_saida": 1311,
+  "erro": null
+ },
+ {
+  "caso": "supabase-auth-http-hook-retry",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "max_retentativas": true,
+   "orcamento_total_segundos": true,
+   "cabecalho_obrigatorio": true
+  },
+  "resposta": {
+   "max_retentativas": 3,
+   "orcamento_total_segundos": 5,
+   "cabecalho_obrigatorio": "retry-after"
+  },
+  "seg": 41.0,
+  "turnos": 3,
+  "usd": 0.040900099999999995,
+  "tok_entrada": 28779,
+  "tok_saida": 731,
+  "erro": null
+ },
+ {
+  "caso": "owasp-hash-senha-parametros",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "argon2_iteracoes": true,
+   "argon2_m_kib": true,
+   "pbkdf2_iteracoes": true
+  },
+  "resposta": {
+   "argon2_iteracoes": 3,
+   "argon2_m_kib": 12288,
+   "pbkdf2_iteracoes": 220000
+  },
+  "seg": 42.6,
+  "turnos": 3,
+  "usd": 0.046424400000000005,
+  "tok_entrada": 29477,
+  "tok_saida": 1045,
+  "erro": null
+ },
+ {
+  "caso": "owasp-politica-tamanho-senha",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "minimo_so_senha": true,
+   "minimo_com_mfa": true,
+   "piso_do_limite_maximo": true
+  },
+  "resposta": {
+   "minimo_so_senha": 15,
+   "minimo_com_mfa": 8,
+   "piso_do_limite_maximo": 64
+  },
+  "seg": 40.0,
+  "turnos": 3,
+  "usd": 0.043119500000000005,
+  "tok_entrada": 28858,
+  "tok_saida": 986,
+  "erro": null
+ },
+ {
+  "caso": "supabase-pgnet-fila-webhooks",
+  "rep": 2,
+  "acerto": 0.6666666666666666,
+  "campos": {
+   "timeout_padrao_ms": false,
+   "tempo_minimo_minutos": true,
+   "retencao_respostas_horas": true
+  },
+  "resposta": {
+   "timeout_padrao_ms": 5000,
+   "tempo_minimo_minutos": 7.5,
+   "retencao_respostas_horas": 6
+  },
+  "seg": 48.9,
+  "turnos": 5,
+  "usd": 0.06783549999999999,
+  "tok_entrada": 42423,
+  "tok_saida": 1420,
+  "erro": null
+ },
+ {
+  "caso": "supabase-auth-http-hook-retry",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "max_retentativas": true,
+   "orcamento_total_segundos": true,
+   "cabecalho_obrigatorio": true
+  },
+  "resposta": {
+   "max_retentativas": 3,
+   "orcamento_total_segundos": 5,
+   "cabecalho_obrigatorio": "retry-after"
+  },
+  "seg": 37.0,
+  "turnos": 3,
+  "usd": 0.0408887,
+  "tok_entrada": 28741,
+  "tok_saida": 712,
+  "erro": null
+ },
+ {
+  "caso": "owasp-hash-senha-parametros",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "argon2_iteracoes": true,
+   "argon2_m_kib": true,
+   "pbkdf2_iteracoes": true
+  },
+  "resposta": {
+   "argon2_iteracoes": 3,
+   "argon2_m_kib": 12288,
+   "pbkdf2_iteracoes": 220000
+  },
+  "seg": 36.3,
+  "turnos": 3,
+  "usd": 0.045154,
+  "tok_entrada": 29464,
+  "tok_saida": 889,
+  "erro": null
+ },
+ {
+  "caso": "owasp-politica-tamanho-senha",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "minimo_so_senha": true,
+   "minimo_com_mfa": true,
+   "piso_do_limite_maximo": true
+  },
+  "resposta": {
+   "minimo_so_senha": 15,
+   "minimo_com_mfa": 8,
+   "piso_do_limite_maximo": 64
+  },
+  "seg": 33.0,
+  "turnos": 3,
+  "usd": 0.0405084,
+  "tok_entrada": 28648,
+  "tok_saida": 801,
+  "erro": null
+ }
+]

@@ -1,0 +1,25 @@
+name: Vigia semanal das fontes
+on:
+  schedule:
+    - cron: "0 5 * * 6" # sábado, 02:00 em São Paulo
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: pip install --quiet pypdf==7.4.2
+      - run: python scripts/vigia.py > aviso.md
+      - name: Abrir ou atualizar o aviso
+        run: |
+          [ -s aviso.md ] || { echo "Sem mudança."; exit 0; }
+          n=$(gh issue list --search 'in:title "Fontes para atualizar"' --state open --json number --jq '.[0].number // empty')
+          if [ -n "$n" ]; then gh issue edit "$n" --body-file aviso.md; else gh issue create --title "Fontes para atualizar" --body-file aviso.md; fi

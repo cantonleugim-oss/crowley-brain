@@ -1,0 +1,65 @@
+[
+ {
+  "caso": "lacuna-uuid",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "rfc": true,
+   "versao": true,
+   "bits_tempo": true
+  },
+  "resposta": {
+   "rfc": 9562,
+   "versao": 7,
+   "bits_tempo": 48
+  },
+  "seg": 4.4,
+  "turnos": 1,
+  "usd": 0.0198715,
+  "tok_entrada": 8550,
+  "tok_saida": 305,
+  "erro": null
+ },
+ {
+  "caso": "lacuna-uuid",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "rfc": true,
+   "versao": true,
+   "bits_tempo": true
+  },
+  "resposta": {
+   "rfc": 9562,
+   "versao": 7,
+   "bits_tempo": 48
+  },
+  "seg": 5.3,
+  "turnos": 1,
+  "usd": 0.013017599999999999,
+  "tok_entrada": 8550,
+  "tok_saida": 244,
+  "erro": null
+ },
+ {
+  "caso": "lacuna-uuid",
+  "rep": 2,
+  "acerto": 0.6666666666666666,
+  "campos": {
+   "rfc": false,
+   "versao": true,
+   "bits_tempo": true
+  },
+  "resposta": {
+   "rfc": "RFC 9562",
+   "versao": 7,
+   "bits_tempo": 48
+  },
+  "seg": 7.3,
+  "turnos": 1,
+  "usd": 0.0143276,
+  "tok_entrada": 8550,
+  "tok_saida": 375,
+  "erro": null
+ }
+]
