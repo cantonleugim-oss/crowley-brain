@@ -44,9 +44,9 @@
  {
   "caso": "lacuna-uuid",
   "rep": 2,
-  "acerto": 0.6666666666666666,
+  "acerto": 1.0,
   "campos": {
-   "rfc": false,
+   "rfc": true,
    "versao": true,
    "bits_tempo": true
   },

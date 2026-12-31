@@ -1,0 +1,323 @@
+[
+ {
+  "caso": "sap-pedido-a-contabilizacao",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "chave_estoque": true,
+   "chave_em_rf": true,
+   "chave_custo": true,
+   "modificador_sem_objeto": true
+  },
+  "resposta": {
+   "chave_estoque": "BSX",
+   "chave_em_rf": "WRX",
+   "chave_custo": "GBB",
+   "modificador_sem_objeto": "VAX"
+  },
+  "seg": 7.1,
+  "turnos": 2,
+  "usd": 0.0250954,
+  "tok_entrada": 18340,
+  "tok_saida": 515,
+  "erro": null
+ },
+ {
+  "caso": "btp-cf-gb-memory-faturado",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "gb_memory_faturado": true,
+   "cores_garantidos_instancia_6gb": true
+  },
+  "resposta": {
+   "gb_memory_faturado": 7,
+   "cores_garantidos_instancia_6gb": 1.5
+  },
+  "seg": 22.6,
+  "turnos": 4,
+  "usd": 0.07503880000000002,
+  "tok_entrada": 42706,
+  "tok_saida": 1331,
+  "erro": null
+ },
+ {
+  "caso": "cap-limites-paginacao-precedencia",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "books_sem_top": true,
+   "books_top_1000": true,
+   "authors_sem_top": true,
+   "authors_top_1000": true
+  },
+  "resposta": {
+   "books_sem_top": 20,
+   "books_top_1000": 100,
+   "authors_sem_top": 20,
+   "authors_top_1000": 500
+  },
+  "seg": 8.6,
+  "turnos": 3,
+  "usd": 0.0285503,
+  "tok_entrada": 28096,
+  "tok_saida": 628,
+  "erro": null
+ },
+ {
+  "caso": "sflight-desconto-com-green-fee",
+  "rep": 0,
+  "acerto": 0.6666666666666666,
+  "campos": {
+   "total_price": false,
+   "booking_fee": true,
+   "green_fee": true
+  },
+  "resposta": {
+   "total_price": 1240,
+   "booking_fee": 200,
+   "green_fee": 25
+  },
+  "seg": 44.3,
+  "turnos": 11,
+  "usd": 0.14211859999999998,
+  "tok_entrada": 120517,
+  "tok_saida": 4801,
+  "erro": null
+ },
+ {
+  "caso": "abap-autorizacao-limites-anotacao",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "max_campos": true,
+   "anotacao_ignora_role": true,
+   "subrc_falha": true
+  },
+  "resposta": {
+   "max_campos": 10,
+   "anotacao_ignora_role": "#NOT_ALLOWED",
+   "subrc_falha": 4
+  },
+  "seg": 17.7,
+  "turnos": 5,
+  "usd": 0.0557499,
+  "tok_entrada": 31086,
+  "tok_saida": 1031,
+  "erro": null
+ },
+ {
+  "caso": "sap-pedido-a-contabilizacao",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "chave_estoque": true,
+   "chave_em_rf": true,
+   "chave_custo": true,
+   "modificador_sem_objeto": true
+  },
+  "resposta": {
+   "chave_estoque": "BSX",
+   "chave_em_rf": "WRX",
+   "chave_custo": "GBB",
+   "modificador_sem_objeto": "VAX"
+  },
+  "seg": 6.6,
+  "turnos": 2,
+  "usd": 0.0171944,
+  "tok_entrada": 18279,
+  "tok_saida": 424,
+  "erro": null
+ },
+ {
+  "caso": "btp-cf-gb-memory-faturado",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "gb_memory_faturado": true,
+   "cores_garantidos_instancia_6gb": true
+  },
+  "resposta": {
+   "gb_memory_faturado": 7,
+   "cores_garantidos_instancia_6gb": 1.5
+  },
+  "seg": 14.1,
+  "turnos": 3,
+  "usd": 0.0425396,
+  "tok_entrada": 29965,
+  "tok_saida": 836,
+  "erro": null
+ },
+ {
+  "caso": "cap-limites-paginacao-precedencia",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "books_sem_top": true,
+   "books_top_1000": true,
+   "authors_sem_top": true,
+   "authors_top_1000": true
+  },
+  "resposta": {
+   "books_sem_top": 20,
+   "books_top_1000": 100,
+   "authors_sem_top": 20,
+   "authors_top_1000": 500
+  },
+  "seg": 10.8,
+  "turnos": 4,
+  "usd": 0.0264195,
+  "tok_entrada": 38386,
+  "tok_saida": 789,
+  "erro": null
+ },
+ {
+  "caso": "sflight-desconto-com-green-fee",
+  "rep": 1,
+  "acerto": 0.6666666666666666,
+  "campos": {
+   "total_price": false,
+   "booking_fee": true,
+   "green_fee": true
+  },
+  "resposta": {
+   "total_price": 1265,
+   "booking_fee": 200,
+   "green_fee": 25
+  },
+  "seg": 29.8,
+  "turnos": 10,
+  "usd": 0.1114636,
+  "tok_entrada": 98298,
+  "tok_saida": 2999,
+  "erro": null
+ },
+ {
+  "caso": "abap-autorizacao-limites-anotacao",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "max_campos": true,
+   "anotacao_ignora_role": true,
+   "subrc_falha": true
+  },
+  "resposta": {
+   "max_campos": 10,
+   "anotacao_ignora_role": "#NOT_ALLOWED",
+   "subrc_falha": 4
+  },
+  "seg": 16.5,
+  "turnos": 6,
+  "usd": 0.0505963,
+  "tok_entrada": 40851,
+  "tok_saida": 1185,
+  "erro": null
+ },
+ {
+  "caso": "sap-pedido-a-contabilizacao",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "chave_estoque": true,
+   "chave_em_rf": true,
+   "chave_custo": true,
+   "modificador_sem_objeto": true
+  },
+  "resposta": {
+   "chave_estoque": "BSX",
+   "chave_em_rf": "WRX",
+   "chave_custo": "GBB",
+   "modificador_sem_objeto": "VAX"
+  },
+  "seg": 7.0,
+  "turnos": 2,
+  "usd": 0.018592400000000002,
+  "tok_entrada": 18336,
+  "tok_saida": 541,
+  "erro": null
+ },
+ {
+  "caso": "btp-cf-gb-memory-faturado",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "gb_memory_faturado": true,
+   "cores_garantidos_instancia_6gb": true
+  },
+  "resposta": {
+   "gb_memory_faturado": 7,
+   "cores_garantidos_instancia_6gb": 1.5
+  },
+  "seg": 15.0,
+  "turnos": 4,
+  "usd": 0.047054399999999996,
+  "tok_entrada": 30792,
+  "tok_saida": 934,
+  "erro": null
+ },
+ {
+  "caso": "cap-limites-paginacao-precedencia",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "books_sem_top": true,
+   "books_top_1000": true,
+   "authors_sem_top": true,
+   "authors_top_1000": true
+  },
+  "resposta": {
+   "books_sem_top": 20,
+   "books_top_1000": 100,
+   "authors_sem_top": 20,
+   "authors_top_1000": 500
+  },
+  "seg": 18.2,
+  "turnos": 4,
+  "usd": 0.045951000000000006,
+  "tok_entrada": 39805,
+  "tok_saida": 1054,
+  "erro": null
+ },
+ {
+  "caso": "sflight-desconto-com-green-fee",
+  "rep": 2,
+  "acerto": 0.6666666666666666,
+  "campos": {
+   "total_price": false,
+   "booking_fee": true,
+   "green_fee": true
+  },
+  "resposta": {
+   "total_price": 1265,
+   "booking_fee": 200,
+   "green_fee": 25
+  },
+  "seg": 31.0,
+  "turnos": 12,
+  "usd": 0.11863320000000001,
+  "tok_entrada": 119604,
+  "tok_saida": 2888,
+  "erro": null
+ },
+ {
+  "caso": "abap-autorizacao-limites-anotacao",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "max_campos": true,
+   "anotacao_ignora_role": true,
+   "subrc_falha": true
+  },
+  "resposta": {
+   "max_campos": 10,
+   "anotacao_ignora_role": "#NOT_ALLOWED",
+   "subrc_falha": 4
+  },
+  "seg": 9.6,
+  "turnos": 5,
+  "usd": 0.0312109,
+  "tok_entrada": 30017,
+  "tok_saida": 908,
+  "erro": null
+ }
+]

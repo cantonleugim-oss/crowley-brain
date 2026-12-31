@@ -25,7 +25,7 @@ def igual(esperado, obtido):
         return esperado is obtido
     if isinstance(esperado, (int, float)):
         try:
-            return abs(float(obtido) - esperado) <= 0.02 * abs(esperado)
+            return abs(float(re.sub(r"^[A-Za-z ]+", "", str(obtido))) - esperado) <= 0.02 * abs(esperado)
         except (TypeError, ValueError):
             return False
     def norm(s):
@@ -52,7 +52,7 @@ def rodar(caso, fase, rep, vazio):
     cmd = [
         shutil.which("claude"), "-p", "--model", MODELO, "--output-format", "json",
         "--no-session-persistence", "--max-budget-usd", TETO_USD, "--tools", "WebSearch,WebFetch",
-        "--allowedTools", "WebSearch,WebFetch,mcp__brain__buscar",
+        "--allowedTools", "WebSearch,WebFetch,mcp__brain__buscar,mcp__brain__abrir",
         "--strict-mcp-config", "--mcp-config", json.dumps({"mcpServers": servidores}),
     ]
     formato = "\n\nTermine com um único objeto JSON, sem aninhamento, com as chaves: " + ", ".join(caso["gabarito"])

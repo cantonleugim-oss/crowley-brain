@@ -1,0 +1,248 @@
+[
+ {
+  "caso": "ibm-quantum-migracao-ru",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "versao_minima_api": true,
+   "unidade_usage_antigo": true,
+   "limite_padrao_minutos": true
+  },
+  "resposta": {
+   "versao_minima_api": "2026-04-15",
+   "unidade_usage_antigo": "ms",
+   "limite_padrao_minutos": 10
+  },
+  "seg": 16.5,
+  "turnos": 6,
+  "usd": 0.0666207,
+  "tok_entrada": 50654,
+  "tok_saida": 921,
+  "erro": null
+ },
+ {
+  "caso": "cantera-terceiro-corpo",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "razao_m_efetivo": true,
+   "comportamento_padrao": true
+  },
+  "resposta": {
+   "razao_m_efetivo": 1.61,
+   "comportamento_padrao": "aviso"
+  },
+  "seg": 27.2,
+  "turnos": 7,
+  "usd": 0.089738,
+  "tok_entrada": 57923,
+  "tok_saida": 1762,
+  "erro": null
+ },
+ {
+  "caso": "rdkit-padroes-cartucho-estereo",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "raio_morgan_padrao": true,
+   "limiar_tanimoto_padrao": true,
+   "estereo_legado_ligado": true
+  },
+  "resposta": {
+   "raio_morgan_padrao": 2,
+   "limiar_tanimoto_padrao": 0.5,
+   "estereo_legado_ligado": true
+  },
+  "seg": 32.3,
+  "turnos": 8,
+  "usd": 0.12142850000000001,
+  "tok_entrada": 68519,
+  "tok_saida": 1695,
+  "erro": null
+ },
+ {
+  "caso": "pennylane-045-migracao-id",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "funcao_marcacao": true,
+   "argumento_midmeasure": true,
+   "versao_remocao": true
+  },
+  "resposta": {
+   "funcao_marcacao": "qp.fourier.mark",
+   "argumento_midmeasure": "meas_uid",
+   "versao_remocao": "0.46"
+  },
+  "seg": 13.3,
+  "turnos": 8,
+  "usd": 0.0616308,
+  "tok_entrada": 57360,
+  "tok_saida": 1289,
+  "erro": null
+ },
+ {
+  "caso": "ibm-quantum-migracao-ru",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "versao_minima_api": true,
+   "unidade_usage_antigo": true,
+   "limite_padrao_minutos": true
+  },
+  "resposta": {
+   "versao_minima_api": "2026-04-15",
+   "unidade_usage_antigo": "ms",
+   "limite_padrao_minutos": 10
+  },
+  "seg": 50.5,
+  "turnos": 10,
+  "usd": 0.1646062,
+  "tok_entrada": 106922,
+  "tok_saida": 2495,
+  "erro": null
+ },
+ {
+  "caso": "cantera-terceiro-corpo",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "razao_m_efetivo": true,
+   "comportamento_padrao": true
+  },
+  "resposta": {
+   "razao_m_efetivo": 1.61,
+   "comportamento_padrao": "aviso"
+  },
+  "seg": 23.4,
+  "turnos": 6,
+  "usd": 0.0688357,
+  "tok_entrada": 55892,
+  "tok_saida": 1328,
+  "erro": null
+ },
+ {
+  "caso": "rdkit-padroes-cartucho-estereo",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "raio_morgan_padrao": true,
+   "limiar_tanimoto_padrao": true,
+   "estereo_legado_ligado": true
+  },
+  "resposta": {
+   "raio_morgan_padrao": 2,
+   "limiar_tanimoto_padrao": 0.5,
+   "estereo_legado_ligado": true
+  },
+  "seg": 31.3,
+  "turnos": 17,
+  "usd": 0.1224697,
+  "tok_entrada": 167637,
+  "tok_saida": 2885,
+  "erro": null
+ },
+ {
+  "caso": "pennylane-045-migracao-id",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "funcao_marcacao": true,
+   "argumento_midmeasure": true,
+   "versao_remocao": true
+  },
+  "resposta": {
+   "funcao_marcacao": "qp.fourier.mark",
+   "argumento_midmeasure": "meas_uid",
+   "versao_remocao": "0.46"
+  },
+  "seg": 35.9,
+  "turnos": 11,
+  "usd": 0.1264,
+  "tok_entrada": 117802,
+  "tok_saida": 2042,
+  "erro": null
+ },
+ {
+  "caso": "ibm-quantum-migracao-ru",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "versao_minima_api": true,
+   "unidade_usage_antigo": true,
+   "limite_padrao_minutos": true
+  },
+  "resposta": {
+   "versao_minima_api": "2026-04-15",
+   "unidade_usage_antigo": "ms",
+   "limite_padrao_minutos": 10
+  },
+  "seg": 16.3,
+  "turnos": 6,
+  "usd": 0.058443800000000004,
+  "tok_entrada": 49591,
+  "tok_saida": 944,
+  "erro": null
+ },
+ {
+  "caso": "cantera-terceiro-corpo",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "razao_m_efetivo": true,
+   "comportamento_padrao": true
+  },
+  "resposta": {
+   "razao_m_efetivo": 1.61,
+   "comportamento_padrao": "aviso"
+  },
+  "seg": 17.9,
+  "turnos": 5,
+  "usd": 0.048388,
+  "tok_entrada": 41072,
+  "tok_saida": 1252,
+  "erro": null
+ },
+ {
+  "caso": "rdkit-padroes-cartucho-estereo",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "raio_morgan_padrao": true,
+   "limiar_tanimoto_padrao": true,
+   "estereo_legado_ligado": true
+  },
+  "resposta": {
+   "raio_morgan_padrao": 2,
+   "limiar_tanimoto_padrao": 0.5,
+   "estereo_legado_ligado": true
+  },
+  "seg": 37.3,
+  "turnos": 19,
+  "usd": 0.13918460000000002,
+  "tok_entrada": 148528,
+  "tok_saida": 3268,
+  "erro": null
+ },
+ {
+  "caso": "pennylane-045-migracao-id",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "funcao_marcacao": true,
+   "argumento_midmeasure": true,
+   "versao_remocao": true
+  },
+  "resposta": {
+   "funcao_marcacao": "qp.fourier.mark",
+   "argumento_midmeasure": "meas_uid",
+   "versao_remocao": "0.46"
+  },
+  "seg": 13.5,
+  "turnos": 8,
+  "usd": 0.053031199999999994,
+  "tok_entrada": 56896,
+  "tok_saida": 1326,
+  "erro": null
+ }
+]

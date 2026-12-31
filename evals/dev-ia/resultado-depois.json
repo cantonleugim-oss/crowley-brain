@@ -1,0 +1,266 @@
+[
+ {
+  "caso": "promptfoo-score-ponderado-limiar",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "score_final": true,
+   "teste_passa": true
+  },
+  "resposta": {
+   "score_final": 0.4,
+   "teste_passa": true
+  },
+  "seg": 28.4,
+  "turnos": 1,
+  "usd": 0.0227784,
+  "tok_entrada": 9077,
+  "tok_saida": 560,
+  "erro": null
+ },
+ {
+  "caso": "promptfoo-retry-duas-camadas",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "retentativas_scheduler": true,
+   "retentativas_http": true,
+   "backoff_base_http_ms": true,
+   "concorrencia_apos_2_limites": true
+  },
+  "resposta": {
+   "retentativas_scheduler": 3,
+   "retentativas_http": 4,
+   "backoff_base_http_ms": 5000,
+   "concorrencia_apos_2_limites": 5
+  },
+  "seg": 46.2,
+  "turnos": 5,
+  "usd": 0.0443615,
+  "tok_entrada": 52268,
+  "tok_saida": 923,
+  "erro": null
+ },
+ {
+  "caso": "claude-api-context-editing-padroes",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "gatilho_padrao_clearing_tokens": true,
+   "tool_uses_mantidos_padrao": true,
+   "gatilho_padrao_compaction_tokens": true,
+   "gatilho_minimo_compaction_tokens": true
+  },
+  "resposta": {
+   "gatilho_padrao_clearing_tokens": 100000,
+   "tool_uses_mantidos_padrao": 3,
+   "gatilho_padrao_compaction_tokens": 150000,
+   "gatilho_minimo_compaction_tokens": 50000
+  },
+  "seg": 47.9,
+  "turnos": 6,
+  "usd": 0.041417999999999996,
+  "tok_entrada": 40639,
+  "tok_saida": 1140,
+  "erro": null
+ },
+ {
+  "caso": "promptfoo-anthropic-padroes-por-modelo",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "effort_padrao_opus_5_5": true,
+   "effort_padrao_sonnet_5_5": true,
+   "max_tokens_padrao_opus_5": true,
+   "maior_effort_com_thinking_disabled_opus_5": true
+  },
+  "resposta": {
+   "effort_padrao_opus_5_5": "medium",
+   "effort_padrao_sonnet_5_5": "high",
+   "max_tokens_padrao_opus_5": 2048,
+   "maior_effort_com_thinking_disabled_opus_5": "high"
+  },
+  "seg": 55.4,
+  "turnos": 7,
+  "usd": 0.056460899999999994,
+  "tok_entrada": 66510,
+  "tok_saida": 1473,
+  "erro": null
+ },
+ {
+  "caso": "promptfoo-score-ponderado-limiar",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "score_final": true,
+   "teste_passa": true
+  },
+  "resposta": {
+   "score_final": 0.4,
+   "teste_passa": true
+  },
+  "seg": 39.7,
+  "turnos": 3,
+  "usd": 0.0255715,
+  "tok_entrada": 28980,
+  "tok_saida": 886,
+  "erro": null
+ },
+ {
+  "caso": "promptfoo-retry-duas-camadas",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "retentativas_scheduler": true,
+   "retentativas_http": true,
+   "backoff_base_http_ms": true,
+   "concorrencia_apos_2_limites": true
+  },
+  "resposta": {
+   "retentativas_scheduler": 3,
+   "retentativas_http": 4,
+   "backoff_base_http_ms": 5000,
+   "concorrencia_apos_2_limites": 5
+  },
+  "seg": 53.7,
+  "turnos": 6,
+  "usd": 0.043439500000000006,
+  "tok_entrada": 64233,
+  "tok_saida": 1162,
+  "erro": null
+ },
+ {
+  "caso": "claude-api-context-editing-padroes",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "gatilho_padrao_clearing_tokens": true,
+   "tool_uses_mantidos_padrao": true,
+   "gatilho_padrao_compaction_tokens": true,
+   "gatilho_minimo_compaction_tokens": true
+  },
+  "resposta": {
+   "gatilho_padrao_clearing_tokens": 100000,
+   "tool_uses_mantidos_padrao": 3,
+   "gatilho_padrao_compaction_tokens": 150000,
+   "gatilho_minimo_compaction_tokens": 50000
+  },
+  "seg": 35.5,
+  "turnos": 3,
+  "usd": 0.0272986,
+  "tok_entrada": 21203,
+  "tok_saida": 445,
+  "erro": null
+ },
+ {
+  "caso": "promptfoo-anthropic-padroes-por-modelo",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "effort_padrao_opus_5_5": true,
+   "effort_padrao_sonnet_5_5": true,
+   "max_tokens_padrao_opus_5": true,
+   "maior_effort_com_thinking_disabled_opus_5": true
+  },
+  "resposta": {
+   "effort_padrao_opus_5_5": "medium",
+   "effort_padrao_sonnet_5_5": "high",
+   "max_tokens_padrao_opus_5": 2048,
+   "maior_effort_com_thinking_disabled_opus_5": "high"
+  },
+  "seg": 61.2,
+  "turnos": 7,
+  "usd": 0.0721239,
+  "tok_entrada": 71882,
+  "tok_saida": 1717,
+  "erro": null
+ },
+ {
+  "caso": "promptfoo-score-ponderado-limiar",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "score_final": true,
+   "teste_passa": true
+  },
+  "resposta": {
+   "score_final": 0.4,
+   "teste_passa": true
+  },
+  "seg": 27.7,
+  "turnos": 1,
+  "usd": 0.0160463,
+  "tok_entrada": 9120,
+  "tok_saida": 540,
+  "erro": null
+ },
+ {
+  "caso": "promptfoo-retry-duas-camadas",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "retentativas_scheduler": true,
+   "retentativas_http": true,
+   "backoff_base_http_ms": true,
+   "concorrencia_apos_2_limites": true
+  },
+  "resposta": {
+   "retentativas_scheduler": 3,
+   "retentativas_http": 4,
+   "backoff_base_http_ms": 5000,
+   "concorrencia_apos_2_limites": 5
+  },
+  "seg": 43.4,
+  "turnos": 5,
+  "usd": 0.037030900000000005,
+  "tok_entrada": 52174,
+  "tok_saida": 896,
+  "erro": null
+ },
+ {
+  "caso": "claude-api-context-editing-padroes",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "gatilho_padrao_clearing_tokens": true,
+   "tool_uses_mantidos_padrao": true,
+   "gatilho_padrao_compaction_tokens": true,
+   "gatilho_minimo_compaction_tokens": true
+  },
+  "resposta": {
+   "gatilho_padrao_clearing_tokens": 100000,
+   "tool_uses_mantidos_padrao": 3,
+   "gatilho_padrao_compaction_tokens": 150000,
+   "gatilho_minimo_compaction_tokens": 50000
+  },
+  "seg": 44.5,
+  "turnos": 6,
+  "usd": 0.0347453,
+  "tok_entrada": 40621,
+  "tok_saida": 1187,
+  "erro": null
+ },
+ {
+  "caso": "promptfoo-anthropic-padroes-por-modelo",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "effort_padrao_opus_5_5": true,
+   "effort_padrao_sonnet_5_5": true,
+   "max_tokens_padrao_opus_5": true,
+   "maior_effort_com_thinking_disabled_opus_5": true
+  },
+  "resposta": {
+   "effort_padrao_opus_5_5": "medium",
+   "effort_padrao_sonnet_5_5": "high",
+   "max_tokens_padrao_opus_5": 2048,
+   "maior_effort_com_thinking_disabled_opus_5": "high"
+  },
+  "seg": 64.4,
+  "turnos": 9,
+  "usd": 0.072826,
+  "tok_entrada": 71039,
+  "tok_saida": 1703,
+  "erro": null
+ }
+]

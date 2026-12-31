@@ -1,0 +1,260 @@
+[
+ {
+  "caso": "b123d-sheet-metal-defaults",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "raio_interno_mm": true,
+   "bend_allowance_mm": true,
+   "comprimento_planificado_mm": true
+  },
+  "resposta": {
+   "raio_interno_mm": 2,
+   "bend_allowance_mm": 4.71,
+   "comprimento_planificado_mm": 96.71
+  },
+  "seg": 8.6,
+  "turnos": 2,
+  "usd": 0.0486067,
+  "tok_entrada": 19738,
+  "tok_saida": 479,
+  "erro": null
+ },
+ {
+  "caso": "bosl2-cuboid-matriz-arestas",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "linha_top_fwd": true,
+   "coluna_top_fwd": true,
+   "linha_fwd_right": true,
+   "coluna_fwd_right": true
+  },
+  "resposta": {
+   "linha_top_fwd": 0,
+   "coluna_top_fwd": 2,
+   "linha_fwd_right": 2,
+   "coluna_fwd_right": 1
+  },
+  "seg": 9.1,
+  "turnos": 2,
+  "usd": 0.051267400000000005,
+  "tok_entrada": 20184,
+  "tok_saida": 546,
+  "erro": null
+ },
+ {
+  "caso": "orca-elephant-foot-densidade",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "compensacao_mm": true,
+   "densidade_percent": true,
+   "compensacao_com_raft_mm": true
+  },
+  "resposta": {
+   "compensacao_mm": 0.15,
+   "densidade_percent": 80,
+   "compensacao_com_raft_mm": 0
+  },
+  "seg": 29.5,
+  "turnos": 8,
+  "usd": 0.0897962,
+  "tok_entrada": 48261,
+  "tok_saida": 2040,
+  "erro": null
+ },
+ {
+  "caso": "b123d-tracejado-svg-dxf",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "traco_svg_mm": true,
+   "traco_dxf_mm": true,
+   "traco_dashed_dxf_mm": true
+  },
+  "resposta": {
+   "traco_svg_mm": 4.2,
+   "traco_dxf_mm": 12,
+   "traco_dashed_dxf_mm": 12.7
+  },
+  "seg": 7.0,
+  "turnos": 2,
+  "usd": 0.0322123,
+  "tok_entrada": 19943,
+  "tok_saida": 589,
+  "erro": null
+ },
+ {
+  "caso": "b123d-sheet-metal-defaults",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "raio_interno_mm": true,
+   "bend_allowance_mm": true,
+   "comprimento_planificado_mm": true
+  },
+  "resposta": {
+   "raio_interno_mm": 2,
+   "bend_allowance_mm": 4.71,
+   "comprimento_planificado_mm": 96.71
+  },
+  "seg": 7.3,
+  "turnos": 2,
+  "usd": 0.0243438,
+  "tok_entrada": 19763,
+  "tok_saida": 582,
+  "erro": null
+ },
+ {
+  "caso": "bosl2-cuboid-matriz-arestas",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "linha_top_fwd": true,
+   "coluna_top_fwd": true,
+   "linha_fwd_right": true,
+   "coluna_fwd_right": true
+  },
+  "resposta": {
+   "linha_top_fwd": 0,
+   "coluna_top_fwd": 2,
+   "linha_fwd_right": 2,
+   "coluna_fwd_right": 1
+  },
+  "seg": 6.6,
+  "turnos": 2,
+  "usd": 0.0236832,
+  "tok_entrada": 19832,
+  "tok_saida": 447,
+  "erro": null
+ },
+ {
+  "caso": "orca-elephant-foot-densidade",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "compensacao_mm": true,
+   "densidade_percent": true,
+   "compensacao_com_raft_mm": true
+  },
+  "resposta": {
+   "compensacao_mm": 0.15,
+   "densidade_percent": 80,
+   "compensacao_com_raft_mm": 0
+  },
+  "seg": 26.5,
+  "turnos": 6,
+  "usd": 0.0766739,
+  "tok_entrada": 44628,
+  "tok_saida": 1567,
+  "erro": null
+ },
+ {
+  "caso": "b123d-tracejado-svg-dxf",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "traco_svg_mm": true,
+   "traco_dxf_mm": true,
+   "traco_dashed_dxf_mm": true
+  },
+  "resposta": {
+   "traco_svg_mm": 4.2,
+   "traco_dxf_mm": 12,
+   "traco_dashed_dxf_mm": 12.7
+  },
+  "seg": 34.9,
+  "turnos": 9,
+  "usd": 0.09874739999999999,
+  "tok_entrada": 83721,
+  "tok_saida": 2300,
+  "erro": null
+ },
+ {
+  "caso": "b123d-sheet-metal-defaults",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "raio_interno_mm": true,
+   "bend_allowance_mm": true,
+   "comprimento_planificado_mm": true
+  },
+  "resposta": {
+   "raio_interno_mm": 2,
+   "bend_allowance_mm": 4.71,
+   "comprimento_planificado_mm": 96.71
+  },
+  "seg": 6.9,
+  "turnos": 2,
+  "usd": 0.023701800000000002,
+  "tok_entrada": 19740,
+  "tok_saida": 527,
+  "erro": null
+ },
+ {
+  "caso": "bosl2-cuboid-matriz-arestas",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "linha_top_fwd": true,
+   "coluna_top_fwd": true,
+   "linha_fwd_right": true,
+   "coluna_fwd_right": true
+  },
+  "resposta": {
+   "linha_top_fwd": 0,
+   "coluna_top_fwd": 2,
+   "linha_fwd_right": 2,
+   "coluna_fwd_right": 1
+  },
+  "seg": 6.8,
+  "turnos": 2,
+  "usd": 0.0241192,
+  "tok_entrada": 19651,
+  "tok_saida": 563,
+  "erro": null
+ },
+ {
+  "caso": "orca-elephant-foot-densidade",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "compensacao_mm": true,
+   "densidade_percent": true,
+   "compensacao_com_raft_mm": true
+  },
+  "resposta": {
+   "compensacao_mm": 0.15,
+   "densidade_percent": 80,
+   "compensacao_com_raft_mm": 0
+  },
+  "seg": 28.7,
+  "turnos": 8,
+  "usd": 0.0875514,
+  "tok_entrada": 59270,
+  "tok_saida": 2044,
+  "erro": null
+ },
+ {
+  "caso": "b123d-tracejado-svg-dxf",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "traco_svg_mm": true,
+   "traco_dxf_mm": true,
+   "traco_dashed_dxf_mm": true
+  },
+  "resposta": {
+   "traco_svg_mm": 4.2,
+   "traco_dxf_mm": 12,
+   "traco_dashed_dxf_mm": 12.7
+  },
+  "seg": 15.9,
+  "turnos": 7,
+  "usd": 0.04916310000000001,
+  "tok_entrada": 76257,
+  "tok_saida": 1354,
+  "erro": null
+ }
+]

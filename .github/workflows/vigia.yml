@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: "0 5 * * 6" # sábado, 02:00 em São Paulo
   workflow_dispatch:
+  pull_request:
+    paths: [scripts/vigia.py, scripts/fontes_web.py, .github/workflows/vigia.yml]
 permissions:
   contents: read
   issues: write
@@ -18,7 +20,9 @@ jobs:
           persist-credentials: false
       - run: pip install --quiet pypdf==7.4.2
       - run: python scripts/vigia.py > aviso.md
+      - run: cat aviso.md
       - name: Abrir ou atualizar o aviso
+        if: github.event_name != 'pull_request'
         run: |
           [ -s aviso.md ] || { echo "Sem mudança."; exit 0; }
           n=$(gh issue list --search 'in:title "Fontes para atualizar"' --state open --json number --jq '.[0].number // empty')

@@ -1,0 +1,254 @@
+[
+ {
+  "caso": "langgraph-retry-backoff-teto",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "quantidade_de_esperas": true,
+   "maior_espera_s": true,
+   "soma_esperas_s": true
+  },
+  "resposta": {
+   "quantidade_de_esperas": 11,
+   "maior_espera_s": 128,
+   "soma_esperas_s": 511.5
+  },
+  "seg": 17.5,
+  "turnos": 5,
+  "usd": 0.0637404,
+  "tok_entrada": 44834,
+  "tok_saida": 1321,
+  "erro": null
+ },
+ {
+  "caso": "mcp-prazos-recursos-depreciados",
+  "rep": 0,
+  "acerto": 0.6666666666666666,
+  "campos": {
+   "remocao_http_sse": false,
+   "remocao_roots": true,
+   "janela_minima_roots_meses": true
+  },
+  "resposta": {
+   "remocao_http_sse": "2026-08-18",
+   "remocao_roots": "2027-07-28",
+   "janela_minima_roots_meses": 12
+  },
+  "seg": 71.6,
+  "turnos": 20,
+  "usd": 0.24778970000000003,
+  "tok_entrada": 205463,
+  "tok_saida": 4639,
+  "erro": null
+ },
+ {
+  "caso": "agent-sdk-espera-subagentes-background",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "teto_padrao_ms": true,
+   "versao_minima_claude_code": true,
+   "espera_bash_em_background": true
+  },
+  "resposta": {
+   "teto_padrao_ms": 600000,
+   "versao_minima_claude_code": "2.1.284",
+   "espera_bash_em_background": false
+  },
+  "seg": 47.0,
+  "turnos": 13,
+  "usd": 0.1687478,
+  "tok_entrada": 175762,
+  "tok_saida": 2713,
+  "erro": null
+ },
+ {
+  "caso": "superpowers-loop-de-correcao",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "max_rodadas": true,
+   "primeira_rodada_implementador_novo": true,
+   "minor_entra_no_loop": true
+  },
+  "resposta": {
+   "max_rodadas": 5,
+   "primeira_rodada_implementador_novo": 4,
+   "minor_entra_no_loop": false
+  },
+  "seg": 17.7,
+  "turnos": 4,
+  "usd": 0.0541814,
+  "tok_entrada": 39917,
+  "tok_saida": 1136,
+  "erro": null
+ },
+ {
+  "caso": "langgraph-retry-backoff-teto",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "quantidade_de_esperas": true,
+   "maior_espera_s": true,
+   "soma_esperas_s": true
+  },
+  "resposta": {
+   "quantidade_de_esperas": 11,
+   "maior_espera_s": 128,
+   "soma_esperas_s": 511.5
+  },
+  "seg": 16.4,
+  "turnos": 5,
+  "usd": 0.054838300000000006,
+  "tok_entrada": 44378,
+  "tok_saida": 1144,
+  "erro": null
+ },
+ {
+  "caso": "mcp-prazos-recursos-depreciados",
+  "rep": 1,
+  "acerto": 0.6666666666666666,
+  "campos": {
+   "remocao_http_sse": false,
+   "remocao_roots": true,
+   "janela_minima_roots_meses": true
+  },
+  "resposta": {
+   "remocao_http_sse": "2026-08-18",
+   "remocao_roots": "2027-07-28",
+   "janela_minima_roots_meses": 12
+  },
+  "seg": 37.9,
+  "turnos": 8,
+  "usd": 0.10983520000000001,
+  "tok_entrada": 77893,
+  "tok_saida": 2174,
+  "erro": null
+ },
+ {
+  "caso": "agent-sdk-espera-subagentes-background",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "teto_padrao_ms": true,
+   "versao_minima_claude_code": true,
+   "espera_bash_em_background": true
+  },
+  "resposta": {
+   "teto_padrao_ms": 600000,
+   "versao_minima_claude_code": "2.1.284",
+   "espera_bash_em_background": false
+  },
+  "seg": 29.5,
+  "turnos": 9,
+  "usd": 0.1022306,
+  "tok_entrada": 92995,
+  "tok_saida": 2027,
+  "erro": null
+ },
+ {
+  "caso": "superpowers-loop-de-correcao",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "max_rodadas": true,
+   "primeira_rodada_implementador_novo": true,
+   "minor_entra_no_loop": true
+  },
+  "resposta": {
+   "max_rodadas": 5,
+   "primeira_rodada_implementador_novo": 4,
+   "minor_entra_no_loop": false
+  },
+  "seg": 10.4,
+  "turnos": 4,
+  "usd": 0.029037200000000003,
+  "tok_entrada": 38843,
+  "tok_saida": 898,
+  "erro": null
+ },
+ {
+  "caso": "langgraph-retry-backoff-teto",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "quantidade_de_esperas": true,
+   "maior_espera_s": true,
+   "soma_esperas_s": true
+  },
+  "resposta": {
+   "quantidade_de_esperas": 11,
+   "maior_espera_s": 128,
+   "soma_esperas_s": 511.5
+  },
+  "seg": 15.5,
+  "turnos": 5,
+  "usd": 0.0522505,
+  "tok_entrada": 43991,
+  "tok_saida": 1050,
+  "erro": null
+ },
+ {
+  "caso": "mcp-prazos-recursos-depreciados",
+  "rep": 2,
+  "acerto": 0.6666666666666666,
+  "campos": {
+   "remocao_http_sse": false,
+   "remocao_roots": true,
+   "janela_minima_roots_meses": true
+  },
+  "resposta": {
+   "remocao_http_sse": "2026-08-18",
+   "remocao_roots": "2027-07-28",
+   "janela_minima_roots_meses": 12
+  },
+  "seg": 71.9,
+  "turnos": 13,
+  "usd": 0.2107967,
+  "tok_entrada": 157830,
+  "tok_saida": 3492,
+  "erro": null
+ },
+ {
+  "caso": "agent-sdk-espera-subagentes-background",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "teto_padrao_ms": true,
+   "versao_minima_claude_code": true,
+   "espera_bash_em_background": true
+  },
+  "resposta": {
+   "teto_padrao_ms": 600000,
+   "versao_minima_claude_code": "2.1.284",
+   "espera_bash_em_background": false
+  },
+  "seg": 52.4,
+  "turnos": 12,
+  "usd": 0.15708310000000003,
+  "tok_entrada": 129253,
+  "tok_saida": 2906,
+  "erro": null
+ },
+ {
+  "caso": "superpowers-loop-de-correcao",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "max_rodadas": true,
+   "primeira_rodada_implementador_novo": true,
+   "minor_entra_no_loop": true
+  },
+  "resposta": {
+   "max_rodadas": 5,
+   "primeira_rodada_implementador_novo": 4,
+   "minor_entra_no_loop": false
+  },
+  "seg": 9.5,
+  "turnos": 4,
+  "usd": 0.0274497,
+  "tok_entrada": 38578,
+  "tok_saida": 777,
+  "erro": null
+ }
+]

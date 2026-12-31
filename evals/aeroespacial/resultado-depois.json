@@ -1,0 +1,248 @@
+[
+ {
+  "caso": "basilisk-gate-visibilidade-optica",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "device_status_padrao": true,
+   "device_status_limiar_iluminacao_zero": true,
+   "fracao_iluminacao_minima_padrao": true
+  },
+  "resposta": {
+   "device_status_padrao": 0,
+   "device_status_limiar_iluminacao_zero": 1,
+   "fracao_iluminacao_minima_padrao": 0.99
+  },
+  "seg": 52.7,
+  "turnos": 3,
+  "usd": 0.0378328,
+  "tok_entrada": 31941,
+  "tok_saida": 730,
+  "erro": null
+ },
+ {
+  "caso": "rocketpy-assinatura-gatilho-paraquedas",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "objeto_recebido_no_quarto_argumento": true,
+   "indice_az_em_u_dot": true
+  },
+  "resposta": {
+   "objeto_recebido_no_quarto_argumento": "sensors",
+   "indice_az_em_u_dot": 5
+  },
+  "seg": 35.5,
+  "turnos": 2,
+  "usd": 0.03835,
+  "tok_entrada": 19549,
+  "tok_saida": 431,
+  "erro": null
+ },
+ {
+  "caso": "coolprop-tabelas-bicubicas-dimensionamento",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "fator_memoria_e_tempo": true,
+   "tamanho_diretorio_que_gera_erro_gb": true,
+   "resolucoes_mantidas_em_disco_por_fluido": true
+  },
+  "resposta": {
+   "fator_memoria_e_tempo": 8,
+   "tamanho_diretorio_que_gera_erro_gb": 6.0,
+   "resolucoes_mantidas_em_disco_por_fluido": 1
+  },
+  "seg": 70.9,
+  "turnos": 7,
+  "usd": 0.0693203,
+  "tok_entrada": 54809,
+  "tok_saida": 1774,
+  "erro": null
+ },
+ {
+  "caso": "python-control-nyquist-padroes",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "raio_indentacao": true,
+   "direcao_indentacao": true,
+   "deslocamento_absoluto_curva": true
+  },
+  "resposta": {
+   "raio_indentacao": 0.0001,
+   "direcao_indentacao": "right",
+   "deslocamento_absoluto_curva": 0.4
+  },
+  "seg": 59.4,
+  "turnos": 5,
+  "usd": 0.0887387,
+  "tok_entrada": 58707,
+  "tok_saida": 2159,
+  "erro": null
+ },
+ {
+  "caso": "basilisk-gate-visibilidade-optica",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "device_status_padrao": true,
+   "device_status_limiar_iluminacao_zero": true,
+   "fracao_iluminacao_minima_padrao": true
+  },
+  "resposta": {
+   "device_status_padrao": 0,
+   "device_status_limiar_iluminacao_zero": 1,
+   "fracao_iluminacao_minima_padrao": 0.99
+  },
+  "seg": 36.8,
+  "turnos": 3,
+  "usd": 0.0319933,
+  "tok_entrada": 32445,
+  "tok_saida": 703,
+  "erro": null
+ },
+ {
+  "caso": "rocketpy-assinatura-gatilho-paraquedas",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "objeto_recebido_no_quarto_argumento": true,
+   "indice_az_em_u_dot": true
+  },
+  "resposta": {
+   "objeto_recebido_no_quarto_argumento": "sensors",
+   "indice_az_em_u_dot": 5
+  },
+  "seg": 34.0,
+  "turnos": 2,
+  "usd": 0.0236329,
+  "tok_entrada": 19784,
+  "tok_saida": 577,
+  "erro": null
+ },
+ {
+  "caso": "coolprop-tabelas-bicubicas-dimensionamento",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "fator_memoria_e_tempo": true,
+   "tamanho_diretorio_que_gera_erro_gb": true,
+   "resolucoes_mantidas_em_disco_por_fluido": true
+  },
+  "resposta": {
+   "fator_memoria_e_tempo": 8,
+   "tamanho_diretorio_que_gera_erro_gb": 6.0,
+   "resolucoes_mantidas_em_disco_por_fluido": 1
+  },
+  "seg": 52.6,
+  "turnos": 5,
+  "usd": 0.0545985,
+  "tok_entrada": 42050,
+  "tok_saida": 1491,
+  "erro": null
+ },
+ {
+  "caso": "python-control-nyquist-padroes",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "raio_indentacao": true,
+   "direcao_indentacao": true,
+   "deslocamento_absoluto_curva": true
+  },
+  "resposta": {
+   "raio_indentacao": 0.0001,
+   "direcao_indentacao": "right",
+   "deslocamento_absoluto_curva": 0.4
+  },
+  "seg": 57.4,
+  "turnos": 5,
+  "usd": 0.0825648,
+  "tok_entrada": 58411,
+  "tok_saida": 2142,
+  "erro": null
+ },
+ {
+  "caso": "basilisk-gate-visibilidade-optica",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "device_status_padrao": true,
+   "device_status_limiar_iluminacao_zero": true,
+   "fracao_iluminacao_minima_padrao": true
+  },
+  "resposta": {
+   "device_status_padrao": 0,
+   "device_status_limiar_iluminacao_zero": 1,
+   "fracao_iluminacao_minima_padrao": 0.99
+  },
+  "seg": 36.2,
+  "turnos": 3,
+  "usd": 0.029090500000000002,
+  "tok_entrada": 31941,
+  "tok_saida": 580,
+  "erro": null
+ },
+ {
+  "caso": "rocketpy-assinatura-gatilho-paraquedas",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "objeto_recebido_no_quarto_argumento": true,
+   "indice_az_em_u_dot": true
+  },
+  "resposta": {
+   "objeto_recebido_no_quarto_argumento": "sensors",
+   "indice_az_em_u_dot": 5
+  },
+  "seg": 33.1,
+  "turnos": 2,
+  "usd": 0.0207366,
+  "tok_entrada": 19413,
+  "tok_saida": 419,
+  "erro": null
+ },
+ {
+  "caso": "coolprop-tabelas-bicubicas-dimensionamento",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "fator_memoria_e_tempo": true,
+   "tamanho_diretorio_que_gera_erro_gb": true,
+   "resolucoes_mantidas_em_disco_por_fluido": true
+  },
+  "resposta": {
+   "fator_memoria_e_tempo": 8,
+   "tamanho_diretorio_que_gera_erro_gb": 6.0,
+   "resolucoes_mantidas_em_disco_por_fluido": 1
+  },
+  "seg": 57.0,
+  "turnos": 6,
+  "usd": 0.076841,
+  "tok_entrada": 55791,
+  "tok_saida": 1669,
+  "erro": null
+ },
+ {
+  "caso": "python-control-nyquist-padroes",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "raio_indentacao": true,
+   "direcao_indentacao": true,
+   "deslocamento_absoluto_curva": true
+  },
+  "resposta": {
+   "raio_indentacao": 0.0001,
+   "direcao_indentacao": "right",
+   "deslocamento_absoluto_curva": 0.4
+  },
+  "seg": 59.6,
+  "turnos": 5,
+  "usd": 0.0875792,
+  "tok_entrada": 59526,
+  "tok_saida": 2306,
+  "erro": null
+ }
+]

@@ -17,7 +17,7 @@ FONTES = RAIZ / "knowledge" / "SOURCES.yaml"  # YAML em sintaxe JSON
 TIPOS = {".rst", ".md", ".mdx", ".py", ".ipynb", ".cds", ".js", ".ts"}
 DOMINIOS = ["claude-code", "dev-ia", "cad-fea", "saas", "calculo", "sap", "fiscal-br", "aeroespacial",
             "robotica-eletrica-mecanica", "ciencias"]
-MAX_LINHAS, MAX_BLOCO, MAX_CHARS = 45, 1800, 1100
+MAX_LINHAS, MAX_BLOCO, MAX_CHARS, MAX_ABRIR = 45, 1500, 2000, 7000
 
 
 def blocos(texto):
@@ -68,7 +68,7 @@ def indexar():
         base = RAIZ / pasta
         for arq in sorted(base.rglob("*")):
             rel = arq.relative_to(base).as_posix()
-            if arq.suffix not in TIPOS or ".git" in arq.parts or not arq.is_file():
+            if arq.suffix not in TIPOS or arq.name in {"AGENTS.md", "CLAUDE.md"} or ".git" in arq.parts or not arq.is_file():
                 continue
             for linha, corpo in blocos(ler(arq)):
                 fonte = f"{repo}@{commit[:14]}:{rel}#L{linha}" if commit else f"{pasta}/{rel}#L{linha}"
@@ -80,7 +80,7 @@ def indexar():
     print(f"{total} trechos em {time.time() - t:.1f}s")
 
 
-def buscar(consulta, n=4, dominio=None):
+def buscar(consulta, n=3, dominio=None):
     termos = [x for x in re.findall(r"\w+", consulta) if len(x) > 2 or x.isdigit()]
     if not termos:
         return []
@@ -96,18 +96,42 @@ def buscar(consulta, n=4, dominio=None):
     return [{"fonte": f, "licenca": l, "trecho": c[:MAX_CHARS]} for f, l, c in linhas]
 
 
-FERRAMENTA = {
+def abrir(fonte, linhas=80):
+    """Lê o arquivo de uma `fonte` devolvida pela busca, a partir da linha dela."""
+    m = re.fullmatch(r"(?:(?P<repo>[^@]+)@[^:]+(?::[0-9a-f]+)?:)?(?P<rel>.+?)(?:#L(?P<n>\d+))?", fonte.strip())
+    fontes = {f["repo"]: f["dir"] for f in json.loads(FONTES.read_text("utf-8"))}
+    if not m or (m["repo"] and m["repo"] not in fontes):
+        raise ValueError("fonte desconhecida; use o campo `fonte` devolvido por `buscar`")
+    base = (RAIZ / (fontes[m["repo"]] if m["repo"] else "knowledge")).resolve()
+    arq = (base / m["rel"] if m["repo"] else RAIZ / m["rel"]).resolve()
+    if not arq.is_relative_to(base) or not arq.is_file():
+        raise ValueError("arquivo fora da base")
+    ini = max(1, int(m["n"] or 1))
+    trecho = "\n".join(ler(arq).splitlines()[ini - 1:ini - 1 + max(1, min(int(linhas), 300))])
+    return trecho[:MAX_ABRIR] + ("\n[cortado]" if len(trecho) > MAX_ABRIR else "")
+
+
+FERRAMENTAS = [{
     "name": "buscar",
-    "description": "Busca na base local curada (documentação técnica com fonte e commit). "
-    "Use antes de navegar na web. Uma ou duas consultas curtas bastam: termos em inglês e nomes de API; "
-    "em fiscal-br, em português, com o número do artigo se souber. Informe o domínio.",
+    "description": "Busca na base local curada (documentação técnica com fonte e commit). Use antes de navegar na web. "
+    "Consulta curta, com nomes de API e termos em inglês; em fiscal-br, em português, com o artigo se souber. Informe o "
+    "domínio. Achou o arquivo certo mas falta um detalhe: use `abrir`, não repita a busca.",
     "inputSchema": {
         "type": "object",
-        "properties": {"consulta": {"type": "string"}, "n": {"type": "integer", "default": 4},
+        "properties": {"consulta": {"type": "string"}, "n": {"type": "integer", "default": 3},
                        "dominio": {"type": "string", "enum": DOMINIOS}},
         "required": ["consulta"],
     },
-}
+}, {
+    "name": "abrir",
+    "description": "Abre o arquivo de uma `fonte` devolvida por `buscar`, a partir da linha indicada. Mude o número depois "
+    "de #L para ler outra parte.",
+    "inputSchema": {
+        "type": "object",
+        "properties": {"fonte": {"type": "string"}, "linhas": {"type": "integer", "default": 80}},
+        "required": ["fonte"],
+    },
+}]
 
 
 def mcp():
@@ -126,11 +150,16 @@ def mcp():
                 "serverInfo": {"name": "brain", "version": "0.1.0"},
             }
         elif metodo == "tools/list":
-            resp["result"] = {"tools": [FERRAMENTA]}
+            resp["result"] = {"tools": FERRAMENTAS}
         elif metodo == "tools/call":
             a = p.get("arguments") or {}
             try:
-                txt, erro = json.dumps(buscar(a["consulta"], a.get("n", 4), a.get("dominio")), ensure_ascii=False), False
+                if p.get("name") == "abrir":
+                    txt = abrir(a["fonte"], a.get("linhas", 80))
+                else:
+                    achados = buscar(a["consulta"], a.get("n", 3), a.get("dominio"))
+                    txt = "\n\n".join(f"### {x['fonte']} ({x['licenca']})\n{x['trecho']}" for x in achados) or "nada encontrado"
+                erro = False
             except Exception as e:
                 txt, erro = f"erro: {e}", True
             resp["result"] = {"content": [{"type": "text", "text": txt}], "isError": erro}
@@ -148,7 +177,7 @@ if __name__ == "__main__":
         indexar()
     elif cmd == "buscar":
         sys.stdout.reconfigure(encoding="utf-8")  # type: ignore[attr-defined]
-        for r in buscar(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 4):
+        for r in buscar(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 3):
             print(f"## {r['fonte']} ({r['licenca']})\n{r['trecho']}\n")
     elif cmd == "mcp":
         mcp()

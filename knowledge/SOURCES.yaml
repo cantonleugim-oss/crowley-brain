@@ -50,7 +50,7 @@
   "licenca": "ver LICENSE",
   "uso": "trecho",
   "caminhos": [
-   "/docs/specification/**/*.mdx",
+   "/docs/specification/2026-07-28/**/*.mdx",
    "/docs/docs/**/*.mdx"
   ],
   "cadencia": "semanal",

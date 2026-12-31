@@ -1,0 +1,260 @@
+[
+ {
+  "caso": "lc227-multa-importacao",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "multa_antes_reducao": true,
+   "multa_a_pagar": true
+  },
+  "resposta": {
+   "multa_antes_reducao": 15000,
+   "multa_a_pagar": 6000
+  },
+  "seg": 40.4,
+  "turnos": 14,
+  "usd": 0.1408467,
+  "tok_entrada": 118650,
+  "tok_saida": 3116,
+  "erro": null
+ },
+ {
+  "caso": "nt2025-002-diferimento-reducao",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "pAliqEfet": true,
+   "vDif": true,
+   "vIBSUF": true
+  },
+  "resposta": {
+   "pAliqEfet": 0.04,
+   "vDif": 30.0,
+   "vIBSUF": 65.0
+  },
+  "seg": 8.5,
+  "turnos": 3,
+  "usd": 0.0372759,
+  "tok_entrada": 30008,
+  "tok_saida": 742,
+  "erro": null
+ },
+ {
+  "caso": "nfelib-nfeclient-padroes",
+  "rep": 0,
+  "acerto": 0.75,
+  "campos": {
+   "ind_sinc_padrao": true,
+   "envio_sincrono_padrao": true,
+   "espera_tmed_4": false,
+   "espera_sem_tmed": true
+  },
+  "resposta": {
+   "ind_sinc_padrao": 1,
+   "envio_sincrono_padrao": false,
+   "espera_tmed_4": null,
+   "espera_sem_tmed": 2.0
+  },
+  "seg": 33.6,
+  "turnos": 13,
+  "usd": 0.1122197,
+  "tok_entrada": 150013,
+  "tok_saida": 3011,
+  "erro": null
+ },
+ {
+  "caso": "spednfe-sae-nfce-limites",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "dias_retroativos": true,
+   "max_chaves": true,
+   "cstat_lista_incompleta": true,
+   "tpamb_padrao": true
+  },
+  "resposta": {
+   "dias_retroativos": 100,
+   "max_chaves": 2000,
+   "cstat_lista_incompleta": 101,
+   "tpamb_padrao": 2
+  },
+  "seg": 19.9,
+  "turnos": 6,
+  "usd": 0.0647724,
+  "tok_entrada": 56940,
+  "tok_saida": 1089,
+  "erro": null
+ },
+ {
+  "caso": "lc227-multa-importacao",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "multa_antes_reducao": true,
+   "multa_a_pagar": true
+  },
+  "resposta": {
+   "multa_antes_reducao": 15000,
+   "multa_a_pagar": 6000
+  },
+  "seg": 45.1,
+  "turnos": 16,
+  "usd": 0.1638628,
+  "tok_entrada": 169591,
+  "tok_saida": 3894,
+  "erro": null
+ },
+ {
+  "caso": "nt2025-002-diferimento-reducao",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "pAliqEfet": true,
+   "vDif": true,
+   "vIBSUF": true
+  },
+  "resposta": {
+   "pAliqEfet": 0.04,
+   "vDif": 30.0,
+   "vIBSUF": 65.0
+  },
+  "seg": 11.5,
+  "turnos": 4,
+  "usd": 0.0392069,
+  "tok_entrada": 42002,
+  "tok_saida": 1087,
+  "erro": null
+ },
+ {
+  "caso": "nfelib-nfeclient-padroes",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "ind_sinc_padrao": true,
+   "envio_sincrono_padrao": true,
+   "espera_tmed_4": true,
+   "espera_sem_tmed": true
+  },
+  "resposta": {
+   "ind_sinc_padrao": 1,
+   "envio_sincrono_padrao": false,
+   "espera_tmed_4": 5.2,
+   "espera_sem_tmed": 2.0
+  },
+  "seg": 36.1,
+  "turnos": 13,
+  "usd": 0.1137673,
+  "tok_entrada": 137588,
+  "tok_saida": 3402,
+  "erro": null
+ },
+ {
+  "caso": "spednfe-sae-nfce-limites",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "dias_retroativos": true,
+   "max_chaves": true,
+   "cstat_lista_incompleta": true,
+   "tpamb_padrao": true
+  },
+  "resposta": {
+   "dias_retroativos": 100,
+   "max_chaves": 2000,
+   "cstat_lista_incompleta": 101,
+   "tpamb_padrao": 2
+  },
+  "seg": 8.9,
+  "turnos": 3,
+  "usd": 0.0359414,
+  "tok_entrada": 33283,
+  "tok_saida": 685,
+  "erro": null
+ },
+ {
+  "caso": "lc227-multa-importacao",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "multa_antes_reducao": true,
+   "multa_a_pagar": true
+  },
+  "resposta": {
+   "multa_antes_reducao": 15000,
+   "multa_a_pagar": 6000
+  },
+  "seg": 35.8,
+  "turnos": 15,
+  "usd": 0.1273334,
+  "tok_entrada": 154089,
+  "tok_saida": 3241,
+  "erro": null
+ },
+ {
+  "caso": "nt2025-002-diferimento-reducao",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "pAliqEfet": true,
+   "vDif": true,
+   "vIBSUF": true
+  },
+  "resposta": {
+   "pAliqEfet": 0.04,
+   "vDif": 30.0,
+   "vIBSUF": 65.0
+  },
+  "seg": 7.2,
+  "turnos": 2,
+  "usd": 0.019371,
+  "tok_entrada": 18420,
+  "tok_saida": 611,
+  "erro": null
+ },
+ {
+  "caso": "nfelib-nfeclient-padroes",
+  "rep": 2,
+  "acerto": 0.75,
+  "campos": {
+   "ind_sinc_padrao": true,
+   "envio_sincrono_padrao": true,
+   "espera_tmed_4": false,
+   "espera_sem_tmed": true
+  },
+  "resposta": {
+   "ind_sinc_padrao": 1,
+   "envio_sincrono_padrao": false,
+   "espera_tmed_4": null,
+   "espera_sem_tmed": 2.0
+  },
+  "seg": 35.0,
+  "turnos": 13,
+  "usd": 0.117652,
+  "tok_entrada": 129731,
+  "tok_saida": 3302,
+  "erro": null
+ },
+ {
+  "caso": "spednfe-sae-nfce-limites",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "dias_retroativos": true,
+   "max_chaves": true,
+   "cstat_lista_incompleta": true,
+   "tpamb_padrao": true
+  },
+  "resposta": {
+   "dias_retroativos": 100,
+   "max_chaves": 2000,
+   "cstat_lista_incompleta": 101,
+   "tpamb_padrao": 2
+  },
+  "seg": 27.4,
+  "turnos": 8,
+  "usd": 0.08639970000000001,
+  "tok_entrada": 73723,
+  "tok_saida": 1513,
+  "erro": null
+ }
+]

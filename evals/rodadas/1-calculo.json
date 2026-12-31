@@ -1,0 +1,242 @@
+[
+ {
+  "caso": "scipy-rk45-passo-rejeitado",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "h_retentativa": true,
+   "h_proximo": true,
+   "rtol_efetivo": true
+  },
+  "resposta": {
+   "h_retentativa": 0.02,
+   "h_proximo": 0.02,
+   "rtol_efetivo": 2.22e-14
+  },
+  "seg": 12.0,
+  "turnos": 4,
+  "usd": 0.0393082,
+  "tok_entrada": 29927,
+  "tok_saida": 1322,
+  "erro": null
+ },
+ {
+  "caso": "scipy-root-scalar-metodo-automatico",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "metodo_a": true,
+   "metodo_b": true,
+   "metodo_c": true
+  },
+  "resposta": {
+   "metodo_a": "brentq",
+   "metodo_b": "newton",
+   "metodo_c": "secant"
+  },
+  "seg": 10.5,
+  "turnos": 3,
+  "usd": 0.032972999999999995,
+  "tok_entrada": 28717,
+  "tok_saida": 926,
+  "erro": null
+ },
+ {
+  "caso": "pint-autoconvert-ordem-operacoes",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "magnitude_a": true,
+   "magnitude_b": true
+  },
+  "resposta": {
+   "magnitude_a": 80,
+   "magnitude_b": 353.15
+  },
+  "seg": 7.9,
+  "turnos": 1,
+  "usd": 0.0260794,
+  "tok_entrada": 8929,
+  "tok_saida": 883,
+  "erro": null
+ },
+ {
+  "caso": "uncertainties-std-score-atalho",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "escore": true,
+   "texto_curto": true
+  },
+  "resposta": {
+   "escore": -2.5,
+   "texto_curto": "10.00(4)"
+  },
+  "seg": 5.6,
+  "turnos": 1,
+  "usd": 0.0211794,
+  "tok_entrada": 8874,
+  "tok_saida": 415,
+  "erro": null
+ },
+ {
+  "caso": "scipy-rk45-passo-rejeitado",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "h_retentativa": true,
+   "h_proximo": true,
+   "rtol_efetivo": true
+  },
+  "resposta": {
+   "h_retentativa": 0.02,
+   "h_proximo": 0.02,
+   "rtol_efetivo": 2.22e-14
+  },
+  "seg": 10.3,
+  "turnos": 3,
+  "usd": 0.028675400000000004,
+  "tok_entrada": 19308,
+  "tok_saida": 1219,
+  "erro": null
+ },
+ {
+  "caso": "scipy-root-scalar-metodo-automatico",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "metodo_a": true,
+   "metodo_b": true,
+   "metodo_c": true
+  },
+  "resposta": {
+   "metodo_a": "brentq",
+   "metodo_b": "newton",
+   "metodo_c": "secant"
+  },
+  "seg": 10.9,
+  "turnos": 4,
+  "usd": 0.029692499999999997,
+  "tok_entrada": 38585,
+  "tok_saida": 947,
+  "erro": null
+ },
+ {
+  "caso": "pint-autoconvert-ordem-operacoes",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "magnitude_a": true,
+   "magnitude_b": true
+  },
+  "resposta": {
+   "magnitude_a": 80,
+   "magnitude_b": 353.15
+  },
+  "seg": 9.3,
+  "turnos": 1,
+  "usd": 0.0222011,
+  "tok_entrada": 8929,
+  "tok_saida": 1157,
+  "erro": null
+ },
+ {
+  "caso": "uncertainties-std-score-atalho",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "escore": true,
+   "texto_curto": true
+  },
+  "resposta": {
+   "escore": -2.5,
+   "texto_curto": "10.00(4)"
+  },
+  "seg": 5.4,
+  "turnos": 1,
+  "usd": 0.014455599999999999,
+  "tok_entrada": 8874,
+  "tok_saida": 383,
+  "erro": null
+ },
+ {
+  "caso": "scipy-rk45-passo-rejeitado",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "h_retentativa": true,
+   "h_proximo": true,
+   "rtol_efetivo": true
+  },
+  "resposta": {
+   "h_retentativa": 0.02,
+   "h_proximo": 0.02,
+   "rtol_efetivo": 2.22e-14
+  },
+  "seg": 12.5,
+  "turnos": 4,
+  "usd": 0.0397997,
+  "tok_entrada": 31671,
+  "tok_saida": 1397,
+  "erro": null
+ },
+ {
+  "caso": "scipy-root-scalar-metodo-automatico",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "metodo_a": true,
+   "metodo_b": true,
+   "metodo_c": true
+  },
+  "resposta": {
+   "metodo_a": "brentq",
+   "metodo_b": "newton",
+   "metodo_c": "secant"
+  },
+  "seg": 17.0,
+  "turnos": 4,
+  "usd": 0.0491082,
+  "tok_entrada": 39943,
+  "tok_saida": 1204,
+  "erro": null
+ },
+ {
+  "caso": "pint-autoconvert-ordem-operacoes",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "magnitude_a": true,
+   "magnitude_b": true
+  },
+  "resposta": {
+   "magnitude_a": 80,
+   "magnitude_b": 353.15
+  },
+  "seg": 7.5,
+  "turnos": 1,
+  "usd": 0.018771100000000002,
+  "tok_entrada": 8929,
+  "tok_saida": 814,
+  "erro": null
+ },
+ {
+  "caso": "uncertainties-std-score-atalho",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "escore": true,
+   "texto_curto": true
+  },
+  "resposta": {
+   "escore": -2.5,
+   "texto_curto": "10.00(4)"
+  },
+  "seg": 4.9,
+  "turnos": 1,
+  "usd": 0.0135056,
+  "tok_entrada": 8874,
+  "tok_saida": 288,
+  "erro": null
+ }
+]
