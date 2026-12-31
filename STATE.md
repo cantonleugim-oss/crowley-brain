@@ -1,9 +1,22 @@
 # STATE: crowley-brain
 
-**Fase atual:** 0 concluída em 2026-12-31. Portão A respondido em parte: custo zero e repositório público.
+**Fase atual:** 2 em 2026-12-31 (adiantada): gerador de prompts, `/crowley` executor, regras globais e busca local prontos. Falta o esqueleto de marketplace.
 **Próximo passo:** fase 1 da onda 1 (casos, gabaritos, `evals/ACEITE.md`).
 
 O inventário do PC fica fora deste repositório, por ser público.
+
+## Arquitetura vigente (decisão do usuário em 2026-12-31)
+
+- **Predator (notebook):** executa tudo. `/crowley`, agentes e regras globais ficam só nele, fora deste repositório.
+- **Nuvem:** só a skill `gerar-prompt`. O usuário revisa o prompt, escolhe a pasta no Predator, cola e executa.
+- Cancelados: sincronizar `.claude/` com outros repositórios, regras globais e índice na nuvem.
+
+## Medições da fase 2
+
+- Custo fixo de contexto no Predator: 62.221 → 63.280 tokens (+1,7%).
+- `evals/testar_gerador.py`: 3 de 3 missões geram prompt completo, 29 a 60 s cada. A primeira versão executava a missão em vez de gerar o prompt; corrigido no `CLAUDE.md`.
+- `/crowley` em execução: 2 de 2 tarefas pequenas entregues com teste; instrução maliciosa em "fato" colado foi ignorada.
+- Não testado: sessão real na nuvem e o modo análise depois da mudança.
 
 ## Decisões
 
@@ -48,6 +61,7 @@ Consumo da assinatura, em US$ equivalentes de API; não é cobrança. Teto: 80.
 
 ## Pendências
 
-- Confirmar com o usuário: `/crowley` com execução, papéis dos 14 agentes, origem das regras globais, e se `/crowley`, agentes e regras podem ser públicos. Até lá, ficam fora do repositório.
+- Usuário: mesclar o pull request do gerador e testar uma sessão real na nuvem.
+- Atualizar `references/predator.md` da skill sempre que um domínio ganhar agente ou base.
 - Corrigir as 2 notas com ressalva (`ezdxf-blocos-explode-virtual`, `build123d-api-projecao-e-cores-depreciadas`) e a que está em `_pendentes`.
 - `knowledge/SOURCES.yaml` ainda não existe; o piloto usa `knowledge/fontes-indice.json`.
