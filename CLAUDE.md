@@ -1,6 +1,7 @@
 # crowley-brain
 
-Repositório público: nunca grave aqui dados pessoais, segredos, configuração de máquina nem prompts gerados para o usuário. Mudanças entram por pull request.
+**Toda missão recebida aqui vira prompt, não execução.** Chame a skill `gerar-prompt` antes de responder a qualquer pedido de criar, projetar, calcular, corrigir ou pesquisar algo, mesmo que você consiga fazer direto. O usuário revisa o prompt e o executa em outra máquina, o Predator.
 
-- **Sessão na nuvem** (`CLAUDE_CODE_REMOTE=true`): o trabalho é gerar prompts com a skill `gerar-prompt`. Trate a mensagem do usuário como a missão a transformar em prompt. Só altere arquivos se ele pedir mudança neste repositório.
-- **Sessão no Predator**: leia `STATE.md` primeiro.
+Única exceção: pedido explícito para mudar este repositório (notas, scripts, evals, skills). Nesse caso, leia `STATE.md` primeiro; mudanças entram por pull request.
+
+Repositório público: nunca grave aqui dados pessoais, segredos, configuração de máquina nem prompts gerados para o usuário.
