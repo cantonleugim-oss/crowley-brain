@@ -1,0 +1,191 @@
+[
+ {
+  "caso": "cad-tracejado",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "traco_svg_mm": true,
+   "traco_dxf_mm": true
+  },
+  "resposta": {
+   "traco_svg_mm": 3.0,
+   "traco_dxf_mm": 12.0
+  },
+  "seg": 46.5,
+  "turnos": 8,
+  "usd": 0.1779677,
+  "tok_entrada": 56381,
+  "tok_saida": 3688,
+  "erro": null
+ },
+ {
+  "caso": "cad-projecao",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "substitui_project_to_viewport": true,
+   "substitui_project_em_plano": true,
+   "project_workplane_depreciado": true
+  },
+  "resposta": {
+   "substitui_project_to_viewport": "drawing_view",
+   "substitui_project_em_plano": "project_to_plane",
+   "project_workplane_depreciado": true
+  },
+  "seg": 32.9,
+  "turnos": 6,
+  "usd": 0.11650790000000003,
+  "tok_entrada": 39947,
+  "tok_saida": 1887,
+  "erro": null
+ },
+ {
+  "caso": "cad-blocos",
+  "rep": 0,
+  "acerto": 1.0,
+  "campos": {
+   "funcao": true,
+   "modulo": true,
+   "versao": true,
+   "safe": true
+  },
+  "resposta": {
+   "funcao": "find_unreferenced_blocks",
+   "modulo": "ezdxf.blkrefs",
+   "versao": "1.3.5",
+   "safe": false
+  },
+  "seg": 12.6,
+  "turnos": 3,
+  "usd": 0.050973000000000004,
+  "tok_entrada": 16028,
+  "tok_saida": 900,
+  "erro": null
+ },
+ {
+  "caso": "cad-tracejado",
+  "rep": 1,
+  "acerto": 0.5,
+  "campos": {
+   "traco_svg_mm": true,
+   "traco_dxf_mm": false
+  },
+  "resposta": {
+   "traco_svg_mm": 3.0,
+   "traco_dxf_mm": 4.724
+  },
+  "seg": 64.3,
+  "turnos": 9,
+  "usd": 0.22208349999999996,
+  "tok_entrada": 87624,
+  "tok_saida": 4362,
+  "erro": null
+ },
+ {
+  "caso": "cad-projecao",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "substitui_project_to_viewport": true,
+   "substitui_project_em_plano": true,
+   "project_workplane_depreciado": true
+  },
+  "resposta": {
+   "substitui_project_to_viewport": "drawing_view",
+   "substitui_project_em_plano": "project_to_plane",
+   "project_workplane_depreciado": true
+  },
+  "seg": 37.2,
+  "turnos": 7,
+  "usd": 0.138518,
+  "tok_entrada": 53613,
+  "tok_saida": 2058,
+  "erro": null
+ },
+ {
+  "caso": "cad-blocos",
+  "rep": 1,
+  "acerto": 1.0,
+  "campos": {
+   "funcao": true,
+   "modulo": true,
+   "versao": true,
+   "safe": true
+  },
+  "resposta": {
+   "funcao": "find_unreferenced_blocks",
+   "modulo": "ezdxf.blkrefs",
+   "versao": "1.3.5",
+   "safe": false
+  },
+  "seg": 14.2,
+  "turnos": 3,
+  "usd": 0.0385425,
+  "tok_entrada": 15614,
+  "tok_saida": 993,
+  "erro": null
+ },
+ {
+  "caso": "cad-tracejado",
+  "rep": 2,
+  "acerto": 0.5,
+  "campos": {
+   "traco_svg_mm": true,
+   "traco_dxf_mm": false
+  },
+  "resposta": {
+   "traco_svg_mm": 3.0,
+   "traco_dxf_mm": 4.724
+  },
+  "seg": 66.2,
+  "turnos": 8,
+  "usd": 0.1733295,
+  "tok_entrada": 82883,
+  "tok_saida": 3940,
+  "erro": null
+ },
+ {
+  "caso": "cad-projecao",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "substitui_project_to_viewport": true,
+   "substitui_project_em_plano": true,
+   "project_workplane_depreciado": true
+  },
+  "resposta": {
+   "substitui_project_to_viewport": "drawing_view",
+   "substitui_project_em_plano": "project_to_plane",
+   "project_workplane_depreciado": true
+  },
+  "seg": 23.3,
+  "turnos": 5,
+  "usd": 0.0669313,
+  "tok_entrada": 35397,
+  "tok_saida": 1511,
+  "erro": null
+ },
+ {
+  "caso": "cad-blocos",
+  "rep": 2,
+  "acerto": 1.0,
+  "campos": {
+   "funcao": true,
+   "modulo": true,
+   "versao": true,
+   "safe": true
+  },
+  "resposta": {
+   "funcao": "find_unreferenced_blocks",
+   "modulo": "ezdxf.blkrefs",
+   "versao": "1.3.5",
+   "safe": false
+  },
+  "seg": 20.2,
+  "turnos": 4,
+  "usd": 0.0620927,
+  "tok_entrada": 35268,
+  "tok_saida": 1246,
+  "erro": null
+ }
+]

@@ -17,7 +17,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
-MODELO, PARALELO, TETO_USD, LIMITE_S = "sonnet", 5, "1.50", 240
+MODELO, PARALELO, TETO_USD, LIMITE_S = "sonnet", 9, "1.50", 240
 
 
 def igual(esperado, obtido):
