@@ -1,0 +1,4 @@
+[
+ {"dir": ".cache/src/ezdxf", "repo": "mozman/ezdxf", "commit": "74f590eb5fe091d38dbf1a41dff041a3147770e2", "licenca": "MIT"},
+ {"dir": ".cache/src/build123d", "repo": "build123d/build123d", "commit": "a57e0e9de57b6760ffa71b47b57fbf4bb48a6002", "licenca": "Apache-2.0"}
+]

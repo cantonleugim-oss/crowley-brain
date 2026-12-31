@@ -1,0 +1,14 @@
+[
+ {"id": "cad-tracejado",
+  "prompt": "No build123d (ramo de desenvolvimento, dezembro de 2026), exporto o mesmo desenho em milímetros, escala 1, com uma camada em line_type=LineType.ISO_DASH e line_weight=0.25. Qual o comprimento nominal, em mm, de um traço (dash) no arquivo do ExportSVG e no do ExportDXF?",
+  "gabarito": {"traco_svg_mm": 3.0, "traco_dxf_mm": 12.0},
+  "conferencia": "build123d@a57e0e9 src/build123d/exporters.py: iso_pattern(12, -3); ltscale do SVG multiplica por line_weight; DXF não"},
+ {"id": "cad-projecao",
+  "prompt": "No build123d (ramo de desenvolvimento, dezembro de 2026), alguns nomes de projeção foram substituídos. Qual método de Shape substitui project_to_viewport, qual operação genérica substitui a forma de project() que projetava sobre um plano, e project_workplane está depreciado (true/false)?",
+  "gabarito": {"substitui_project_to_viewport": "drawing_view", "substitui_project_em_plano": "project_to_plane", "project_workplane_depreciado": true},
+  "conferencia": "build123d@a57e0e9 src/build123d/topology/three_d.py:857,894; operations_generic.py:911; operations_part.py:700"},
+ {"id": "cad-blocos",
+  "prompt": "No ezdxf, quero apagar todas as definições de bloco sem referência usando a API pronta da biblioteca. Qual função devolve os nomes desses blocos, em qual módulo ela está, em qual versão entrou, e qual valor do argumento safe a documentação usa em delete_block nesse laço (true/false)?",
+  "gabarito": {"funcao": "find_unreferenced_blocks", "modulo": "blkrefs", "versao": "1.3.5", "safe": false},
+  "conferencia": "ezdxf@74f590e src/ezdxf/blkrefs.py:213; notes/pages/CHANGELOG.md:326-328; docs/source/tasks/delete_layouts.rst"}
+]
