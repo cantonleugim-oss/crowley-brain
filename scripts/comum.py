@@ -31,8 +31,15 @@ def limpa(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
+def relativo(caminho):
+    """Recusa absoluto, UNC, unidade e `..` sem tocar o disco."""
+    return not re.search(r"[\\:]|^/|//|(^|/)\.\.(/|$)", caminho)
+
+
 def confere(base, c):
     """Linha real do trecho citado, ou None. Em notebook, aceita o trecho em qualquer linha."""
+    if not relativo(c["arquivo"]):
+        return None
     arq = (base / c["arquivo"]).resolve()
     if not arq.is_relative_to(base.resolve()) or not arq.is_file():
         return None

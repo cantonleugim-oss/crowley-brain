@@ -68,7 +68,7 @@ def indexar():
         base = RAIZ / pasta
         for arq in sorted(base.rglob("*")):
             rel = arq.relative_to(base).as_posix()
-            if arq.suffix not in TIPOS or arq.name in {"AGENTS.md", "CLAUDE.md"} or ".git" in arq.parts or not arq.is_file():
+            if arq.suffix not in TIPOS or arq.name in {"AGENTS.md", "CLAUDE.md"} or ".git" in arq.parts or arq.is_symlink() or not arq.is_file():
                 continue
             for linha, corpo in blocos(ler(arq)):
                 fonte = f"{repo}@{commit[:14]}:{rel}#L{linha}" if commit else f"{pasta}/{rel}#L{linha}"
@@ -100,6 +100,8 @@ def abrir(fonte, linhas=80):
     """Lê o arquivo de uma `fonte` devolvida pela busca, a partir da linha dela."""
     m = re.fullmatch(r"(?:(?P<repo>[^@]+)@[^:]+(?::[0-9a-f]+)?:)?(?P<rel>.+?)(?:#L(?P<n>\d+))?", fonte.strip())
     fontes = {f["repo"]: f["dir"] for f in json.loads(FONTES.read_text("utf-8"))}
+    if m and (re.search(r"[\\:]|^/|(^|/)\.\.(/|$)", m["rel"]) or "//" in m["rel"]):  # antes de tocar o disco: absoluto, UNC, ..
+        raise ValueError("caminho recusado")
     if not m or (m["repo"] and m["repo"] not in fontes):
         raise ValueError("fonte desconhecida; use o campo `fonte` devolvido por `buscar`")
     base = (RAIZ / (fontes[m["repo"]] if m["repo"] else "knowledge")).resolve()

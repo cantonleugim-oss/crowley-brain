@@ -12,18 +12,20 @@ jobs:
   vigia:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    env:
-      GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
       - run: pip install --quiet pypdf==7.4.2
       - run: python scripts/vigia.py > aviso.md
+        env:
+          GH_TOKEN: ${{ github.token }}
       - run: cat aviso.md
       - name: Abrir ou atualizar o aviso
         if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           [ -s aviso.md ] || { echo "Sem mudança."; exit 0; }
-          n=$(gh issue list --search 'in:title "Fontes para atualizar"' --state open --json number --jq '.[0].number // empty')
+          n=$(gh issue list --app github-actions --search 'in:title "Fontes para atualizar"' --state open --json number --jq '.[0].number // empty')
           if [ -n "$n" ]; then gh issue edit "$n" --body-file aviso.md; else gh issue create --title "Fontes para atualizar" --body-file aviso.md; fi

@@ -23,7 +23,9 @@ def um(item):
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
         p = subprocess.run([shutil.which("claude"), "-p", "--agent", agente, "--output-format", "json", "--no-session-persistence",
                             "--max-budget-usd", "1", "--permission-mode", "acceptEdits", "--allowedTools",
-                            "Bash(python *),PowerShell(python *),WebSearch,WebFetch,mcp__brain__buscar,mcp__brain__abrir"],
+                            # Python só para quem escreve código, e sem web, para conteúdo externo não virar execução
+                            "Bash(python *),PowerShell(python *)" if agente == "cb-dev-ia:dev-ia"
+                            else "WebSearch,WebFetch,mcp__brain__buscar,mcp__brain__abrir"],
                            input=tarefa + " Responda curto.", capture_output=True, text=True, encoding="utf-8", cwd=d, timeout=280)
     r = json.loads(p.stdout)
     r = [x for x in r if x.get("type") == "result"][-1] if isinstance(r, list) else r

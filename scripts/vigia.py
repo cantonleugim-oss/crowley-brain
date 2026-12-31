@@ -44,7 +44,7 @@ def ver(f):
         if not arqs and not cheio:
             return None
         n = f"{len(arqs)} arquivo(s) monitorado(s)" + (" ou mais (comparação cortada em 300 pelo GitHub)" if cheio else "")
-        return f"- **{f['dominio']}** [{f['repo']}]({d['html_url']}): {n}" + "".join(f"\n  - `{a}`" for a in arqs[:5])
+        return f"- **{f['dominio']}** [{f['repo']}]({d['html_url']}): {n}" + "".join(f"\n  - `{a}`" for a in arqs if re.fullmatch(r"[\w./+-]{1,150}", a))[:900]
     except Exception as e:
         return f"- **{f['dominio']}** {f['repo']}: não foi possível conferir ({type(e).__name__})"
 

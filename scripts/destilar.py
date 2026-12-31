@@ -60,6 +60,9 @@ def um(d, n):
         return f"{d} | ERRO {type(e).__name__} {e}"[:250]
     parecer = {p["slug"]: p for p in rev["pareceres"]}
     ok, motivos = 0, []
+    if r["suspeitos"]:
+        with (RAIZ / ".cache/suspeitos.txt").open("a", encoding="utf-8") as g:
+            g.write(f"{d}: {json.dumps(r['suspeitos'], ensure_ascii=False)}\n")
     for nota in r["notas"]:
         linhas = [confere(base, c) for c in nota["citacoes"]]
         p = parecer.get(nota["slug"], {"aprovada": False, "motivo": "sem parecer"})
@@ -84,7 +87,7 @@ def um(d, n):
         ok += not motivo
         if motivo:
             motivos.append(f"{nota['slug']}: {motivo}")
-    return f"{d} | aprovadas {ok}/{len(r['notas'])} | US$ {usd + usd2:.2f} | suspeitos {len(r['suspeitos'])} | {'; '.join(motivos)}"
+    return f"{d} | aprovadas {ok}/{len(r['notas'])} | US$ {usd + usd2:.2f} | suspeitos {len(r['suspeitos'])} (.cache/suspeitos.txt) | {'; '.join(motivos)}"
 
 
 if __name__ == "__main__":

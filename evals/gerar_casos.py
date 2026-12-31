@@ -8,7 +8,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
-from comum import CITACAO, RAIZ, confere, do_dominio, modelo  # noqa: E402
+from comum import CITACAO, RAIZ, confere, do_dominio, modelo, relativo  # noqa: E402
 
 ESQ = {"type": "object", "required": ["casos", "perguntas"], "properties": {
     "casos": {"type": "array", "items": {"type": "object", "required": ["id", "prompt", "gabarito", "evidencias"], "properties": {
@@ -43,7 +43,7 @@ def um(d):
     except Exception as e:
         return f"{d} | ERRO {type(e).__name__} {e}"[:250]
     casos = [c for c in r["casos"] if c["gabarito"] and all(confere(base, e) for e in c["evidencias"])]
-    perg = [p for p in r["perguntas"] if all((base / a).is_file() for a in p["arquivos"])]
+    perg = [p for p in r["perguntas"] if all(relativo(a) and (base / a).is_file() for a in p["arquivos"])]
     pasta = RAIZ / "evals" / d
     pasta.mkdir(exist_ok=True)
     (pasta / "candidatos.json").write_text(json.dumps({"casos": casos, "perguntas": perg}, indent=1, ensure_ascii=False), "utf-8", newline="\n")
